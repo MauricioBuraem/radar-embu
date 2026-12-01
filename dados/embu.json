@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-25T12:01-03:00",
+ "gerado_em": "2026-12-01T15:01-03:00",
  "fonte": "https://nopapercloud.cmembu.sp.gov.br/spl/",
  "posse": "2025-01-01",
  "salario": {
@@ -9,15 +9,15 @@
  },
  "cadeiras": 21,
  "temas": {
-  "asf": 262,
+  "asf": 264,
   "agu": 99,
   "laz": 221,
   "lim": 51,
   "luz": 87,
   "seg": 40,
-  "sau": 190,
+  "sau": 193,
   "bus": 45,
-  "edu": 106,
+  "edu": 108,
   "tra": 71,
   "cal": 26
  },
@@ -40,12 +40,12 @@
    "cat": {
     "b": 127,
     "h": 36,
-    "o": 28,
+    "o": 30,
     "c": 19,
     "l": 35
    },
-   "P": 64,
-   "F": 6,
+   "P": 63,
+   "F": 7,
    "sessoes": 70,
    "sim": 78,
    "nao": 11,
@@ -129,13 +129,13 @@
     "h": 11,
     "c": 21,
     "l": 36,
-    "o": 39
+    "o": 40
    },
    "P": 63,
    "F": 5,
    "sessoes": 68,
-   "sim": 314,
-   "nao": 53,
+   "sim": 310,
+   "nao": 48,
    "abst": 6,
    "outros_votos": {},
    "naos": [
@@ -350,31 +350,6 @@
      "voto": "abstencao"
     },
     {
-     "data": "2025-04-16",
-     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO PROJETO DE LEI COMPLEMENTAR Nº. 05/2025",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-16",
-     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO PROJETO DE LEI COMPLEMENTAR Nº. 06/2025",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-16",
-     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO PROJETO DE LEI 51/2025",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-16",
-     "titulo": "PROJETO DE LEI COMPLEMENTAR Nº 06/2025 DE AUTORIA DO PREFEITO HUGO PRADO \"Altera a estrutura organizacional e administrativa da Prefeitura Municipal da Estância Turística de Embu das Artes e dá outras providências.\"",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-16",
-     "titulo": "PROJETO DE LEI Nº 51/2025 DE AUTORIA DO PREFEITO HUGO PRADO \"Dispõe sobre alteração da Lei nº 2365 de 17 de dezembro de 2008 e dá outras providências.\"",
-     "voto": "nao"
-    },
-    {
      "data": "2025-04-02",
      "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3858/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao autógrafo nº3858 referente ao Projeto de Lei 22/2025 que teria como matéria \"Autoriza a criação da escola de formação de Educadores da Rede de ensino Municipal de Embu das Artes e dá outras providências\", de autoria do eminente Vereador Abidan Henrique da Silva.",
      "voto": "nao"
@@ -480,10 +455,10 @@
    "mesa_ultima": "",
    "mesa_fim": "",
    "chave": "aline santos",
-   "em_exercicio": true,
+   "em_exercicio": false,
    "cat": {
     "b": 115,
-    "o": 23,
+    "o": 24,
     "h": 26,
     "c": 1,
     "l": 11
@@ -589,10 +564,10 @@
     "l": 5,
     "o": 3
    },
-   "P": 51,
+   "P": 52,
    "F": 0,
-   "sessoes": 51,
-   "sim": 514,
+   "sessoes": 52,
+   "sim": 545,
    "nao": 22,
    "abst": 0,
    "outros_votos": {},
@@ -734,7 +709,7 @@
    "P": 69,
    "F": 1,
    "sessoes": 70,
-   "sim": 613,
+   "sim": 633,
    "nao": 13,
    "abst": 0,
    "outros_votos": {},
@@ -826,10 +801,10 @@
     "h": 7,
     "l": 1
    },
-   "P": 15,
+   "P": 16,
    "F": 0,
-   "sessoes": 15,
-   "sim": 214,
+   "sessoes": 16,
+   "sim": 245,
    "nao": 0,
    "abst": 0,
    "outros_votos": {},
@@ -851,25 +826,20 @@
    "chave": "diego paixao",
    "em_exercicio": true,
    "cat": {
-    "b": 135,
+    "b": 137,
     "h": 10,
     "c": 20,
     "l": 30,
-    "o": 23
+    "o": 24
    },
    "P": 69,
    "F": 0,
    "sessoes": 69,
-   "sim": 764,
-   "nao": 13,
+   "sim": 787,
+   "nao": 12,
    "abst": 0,
    "outros_votos": {},
    "naos": [
-    {
-     "data": "2025-04-16",
-     "titulo": "PROJETO DE LEI COMPLEMENTAR Nº 06/2025 DE AUTORIA DO PREFEITO HUGO PRADO \"Altera a estrutura organizacional e administrativa da Prefeitura Municipal da Estância Turística de Embu das Artes e dá outras providências.\"",
-     "voto": "nao"
-    },
     {
      "data": "2025-04-02",
      "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3858/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao autógrafo nº3858 referente ao Projeto de Lei 22/2025 que teria como matéria \"Autoriza a criação da escola de formação de Educadores da Rede de ensino Municipal de Embu das Artes e dá outras providências\", de autoria do eminente Vereador Abidan Henrique da Silva.",
@@ -952,12 +922,12 @@
     "h": 30,
     "c": 19,
     "l": 32,
-    "o": 22
+    "o": 23
    },
    "P": 58,
    "F": 1,
    "sessoes": 59,
-   "sim": 651,
+   "sim": 656,
    "nao": 13,
    "abst": 0,
    "outros_votos": {},
@@ -1053,7 +1023,7 @@
    "P": 63,
    "F": 0,
    "sessoes": 63,
-   "sim": 735,
+   "sim": 753,
    "nao": 18,
    "abst": 0,
    "outros_votos": {},
@@ -1168,14 +1138,14 @@
    "cat": {
     "b": 66,
     "h": 27,
-    "o": 23,
+    "o": 24,
     "c": 20,
     "l": 32
    },
    "P": 70,
    "F": 0,
    "sessoes": 70,
-   "sim": 762,
+   "sim": 783,
    "nao": 11,
    "abst": 0,
    "outros_votos": {},
@@ -1261,7 +1231,7 @@
    "P": 54,
    "F": 2,
    "sessoes": 56,
-   "sim": 559,
+   "sim": 578,
    "nao": 20,
    "abst": 0,
    "outros_votos": {},
@@ -1384,7 +1354,7 @@
    "chave": "juneca",
    "em_exercicio": true,
    "cat": {
-    "b": 131,
+    "b": 132,
     "h": 16,
     "c": 21,
     "l": 25,
@@ -1393,7 +1363,7 @@
    "P": 66,
    "F": 0,
    "sessoes": 66,
-   "sim": 704,
+   "sim": 695,
    "nao": 12,
    "abst": 0,
    "outros_votos": {},
@@ -1476,7 +1446,7 @@
    "chave": "leo novais",
    "em_exercicio": true,
    "cat": {
-    "b": 108,
+    "b": 109,
     "o": 5,
     "h": 10,
     "c": 19,
@@ -1485,7 +1455,7 @@
    "P": 65,
    "F": 0,
    "sessoes": 65,
-   "sim": 733,
+   "sim": 735,
    "nao": 12,
    "abst": 0,
    "outros_votos": {},
@@ -1573,10 +1543,10 @@
     "h": 4,
     "o": 2
    },
-   "P": 57,
+   "P": 58,
    "F": 0,
-   "sessoes": 57,
-   "sim": 679,
+   "sessoes": 58,
+   "sim": 708,
    "nao": 0,
    "abst": 1,
    "outros_votos": {},
@@ -1606,12 +1576,13 @@
    "cat": {
     "b": 37,
     "o": 6,
-    "h": 2
+    "h": 2,
+    "l": 1
    },
-   "P": 15,
+   "P": 16,
    "F": 0,
-   "sessoes": 15,
-   "sim": 181,
+   "sessoes": 16,
+   "sim": 212,
    "nao": 0,
    "abst": 0,
    "outros_votos": {},
@@ -1642,7 +1613,7 @@
    "P": 36,
    "F": 0,
    "sessoes": 36,
-   "sim": 305,
+   "sim": 296,
    "nao": 12,
    "abst": 0,
    "outros_votos": {},
@@ -1725,16 +1696,16 @@
    "chave": "rochinha",
    "em_exercicio": true,
    "cat": {
-    "b": 337,
+    "b": 340,
     "h": 46,
-    "o": 8,
-    "c": 1,
-    "l": 19
+    "o": 9,
+    "c": 2,
+    "l": 21
    },
    "P": 64,
    "F": 2,
    "sessoes": 66,
-   "sim": 719,
+   "sim": 738,
    "nao": 23,
    "abst": 3,
    "outros_votos": {},
@@ -1887,16 +1858,16 @@
    "chave": "sandra manente",
    "em_exercicio": true,
    "cat": {
-    "b": 80,
-    "h": 34,
+    "b": 85,
+    "h": 35,
     "o": 8,
     "c": 1,
-    "l": 31
+    "l": 32
    },
    "P": 65,
    "F": 0,
    "sessoes": 65,
-   "sim": 746,
+   "sim": 762,
    "nao": 29,
    "abst": 2,
    "outros_votos": {},
@@ -2074,8 +2045,8 @@
    "chave": "vanessa silva",
    "em_exercicio": true,
    "cat": {
-    "b": 81,
-    "h": 38,
+    "b": 82,
+    "h": 39,
     "o": 9,
     "c": 2,
     "l": 40
@@ -2083,7 +2054,7 @@
    "P": 60,
    "F": 0,
    "sessoes": 60,
-   "sim": 706,
+   "sim": 725,
    "nao": 30,
    "abst": 4,
    "outros_votos": {},
@@ -2285,7 +2256,7 @@
    "P": 68,
    "F": 1,
    "sessoes": 69,
-   "sim": 819,
+   "sim": 834,
    "nao": 12,
    "abst": 0,
    "outros_votos": {},
@@ -2372,10 +2343,10 @@
     "l": 2,
     "h": 1
    },
-   "P": 11,
+   "P": 10,
    "F": 0,
-   "sessoes": 11,
-   "sim": 85,
+   "sessoes": 10,
+   "sim": 73,
    "nao": 18,
    "abst": 0,
    "outros_votos": {},
@@ -2492,10 +2463,10 @@
     "h": 2,
     "l": 2
    },
-   "P": 10,
+   "P": 9,
    "F": 0,
-   "sessoes": 10,
-   "sim": 86,
+   "sessoes": 9,
+   "sim": 76,
    "nao": 25,
    "abst": 1,
    "outros_votos": {},
@@ -2653,10 +2624,10 @@
     "o": 3,
     "l": 3
    },
-   "P": 48,
+   "P": 47,
    "F": 0,
-   "sessoes": 48,
-   "sim": 529,
+   "sessoes": 47,
+   "sim": 517,
    "nao": 33,
    "abst": 0,
    "outros_votos": {},
@@ -2941,8 +2912,8 @@
    "P": 64,
    "F": 0,
    "sessoes": 64,
-   "sim": 682,
-   "nao": 57,
+   "sim": 683,
+   "nao": 52,
    "abst": 16,
    "outros_votos": {},
    "naos": [
@@ -3225,31 +3196,6 @@
      "data": "2025-05-07",
      "titulo": "INDICAÇÕES Nº. 426 A 429/2025 E 431, 434, 436, 437 E 438/2025 DE AUTORIA DO VEREADOR DEDÉ Indicação Nº. 426/2025 de autoria dos Vereadores José de Sousa Santos e Ricardo Almeida dos Santos – “Indicam ao Chefe do Poder Executivo Municipal que seja realizado estudos para a implantação de ponto de ônibus (ponto de ônibus com cobertura) no conjunto habitacional FAMA, R. José Salgueiro - Jardim São Lui",
      "voto": "abstencao"
-    },
-    {
-     "data": "2025-04-16",
-     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO PROJETO DE LEI COMPLEMENTAR Nº. 05/2025",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-16",
-     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO PROJETO DE LEI COMPLEMENTAR Nº. 06/2025",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-16",
-     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO PROJETO DE LEI 51/2025",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-16",
-     "titulo": "PROJETO DE LEI COMPLEMENTAR Nº 06/2025 DE AUTORIA DO PREFEITO HUGO PRADO \"Altera a estrutura organizacional e administrativa da Prefeitura Municipal da Estância Turística de Embu das Artes e dá outras providências.\"",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-16",
-     "titulo": "PROJETO DE LEI Nº 51/2025 DE AUTORIA DO PREFEITO HUGO PRADO \"Dispõe sobre alteração da Lei nº 2365 de 17 de dezembro de 2008 e dá outras providências.\"",
-     "voto": "nao"
     },
     {
      "data": "2025-04-02",
@@ -39308,6 +39254,339 @@
    ]
   },
   {
+   "id": "34540",
+   "processo": "2655",
+   "tipo": "Indicação",
+   "numero": "715",
+   "ano": "2026",
+   "ementa": "O Vereador Léo Novais, indica a implantação de um sistema digital municipal de reuso de bens públicos, destinado à consulta, oferta e solicitação de móveis, equipamentos e materiais disponíveis para reutilização entre os órgãos e unidades da administração municipal.",
+   "protocolo": "2824",
+   "autores": [
+    "Leo Novais"
+   ],
+   "data": "2026-11-30",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 715/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34540",
+   "grupo": "b",
+   "tema": "",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "90"
+   ]
+  },
+  {
+   "id": "34541",
+   "processo": "2652",
+   "tipo": "Indicação",
+   "numero": "714",
+   "ano": "2026",
+   "ementa": "O Vereador Diego Paixão, no uso das atribuições que lhe confere o artigo 133 do regimento interno INDICA ao Chefe do Poder Executivo Municipal o estudo, a construção e funcionalidade de um Centro Poliesportivo no bairro Jardim Pinheiros, neste município.",
+   "protocolo": "2821",
+   "autores": [
+    "Diego Paixão"
+   ],
+   "data": "2026-11-30",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 714/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34541",
+   "grupo": "b",
+   "tema": "",
+   "ruas": [],
+   "bairros": [
+    "Jardim Pinheiros"
+   ],
+   "vereadores": [
+    "88"
+   ]
+  },
+  {
+   "id": "34542",
+   "processo": "2651",
+   "tipo": "Indicação",
+   "numero": "713",
+   "ano": "2026",
+   "ementa": "O Vereador Diego Paixão, no uso das atribuições que lhe confere o artigo 133 do regimento interno INDICA ao Chefe do Poder Executivo Municipal a Construção de uma Creche no bairro Jardim Pinheiros, neste município.",
+   "protocolo": "2820",
+   "autores": [
+    "Diego Paixão"
+   ],
+   "data": "2026-11-30",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 713/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34542",
+   "grupo": "b",
+   "tema": "edu",
+   "ruas": [],
+   "bairros": [
+    "Jardim Pinheiros"
+   ],
+   "vereadores": [
+    "88"
+   ]
+  },
+  {
+   "id": "34522",
+   "processo": "2636",
+   "tipo": "Indicação",
+   "numero": "712",
+   "ano": "2026",
+   "ementa": "Indica ao Poder Executivo Municipal a promoção de ações de conscientização, orientação e apoio às pessoas com esquizofrenia, seus familiares e cuidadores em Embu das Artes/SP.",
+   "protocolo": "2801",
+   "autores": [
+    "Sandra Manente"
+   ],
+   "data": "2026-11-26",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 712/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34522",
+   "grupo": "b",
+   "tema": "",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "85"
+   ]
+  },
+  {
+   "id": "34521",
+   "processo": "2635",
+   "tipo": "Indicação",
+   "numero": "711",
+   "ano": "2026",
+   "ementa": "Indica ao Poder Executivo Municipal a realização de oficinas de conscientização sobre inclusão e acessibilidade para estudantes e servidores da rede municipal de ensino de Embu das Artes/SP.",
+   "protocolo": "2800",
+   "autores": [
+    "Sandra Manente"
+   ],
+   "data": "2026-11-26",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 711/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34521",
+   "grupo": "b",
+   "tema": "",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "85"
+   ]
+  },
+  {
+   "id": "34520",
+   "processo": "2634",
+   "tipo": "Indicação",
+   "numero": "710",
+   "ano": "2026",
+   "ementa": "Indica ao Poder Executivo Municipal a adoção de medidas para divulgação e garantia do direito da mulher a acompanhante de sua livre escolha nos atendimentos realizados na rede municipal de saúde de Embu das Artes/SP",
+   "protocolo": "2799",
+   "autores": [
+    "Sandra Manente"
+   ],
+   "data": "2026-11-26",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 710/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34520",
+   "grupo": "b",
+   "tema": "sau",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "85"
+   ]
+  },
+  {
+   "id": "34519",
+   "processo": "2633",
+   "tipo": "Indicação",
+   "numero": "709",
+   "ano": "2026",
+   "ementa": "Indica ao Poder Executivo Municipal a realização de estudos para implantação de áreas de embarque e desembarque destinadas exclusivamente aos estudantes com Transtorno do Espectro Autista (TEA) nas unidades da rede municipal de ensino de Embu das Artes/SP",
+   "protocolo": "2798",
+   "autores": [
+    "Sandra Manente"
+   ],
+   "data": "2026-11-26",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 709/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34519",
+   "grupo": "b",
+   "tema": "",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "85"
+   ]
+  },
+  {
+   "id": "34514",
+   "processo": "2631",
+   "tipo": "Indicação",
+   "numero": "708",
+   "ano": "2026",
+   "ementa": "“O Vereador Reginaldo Rocha Santana (Rochinha), no uso de suas atribuições previstas no artigo 132 do Regimento Interno desta Casa Legislativa, INDICA ao Excelentíssimo Senhor Prefeito de Embu das Artes que solicite aos setores competentes a realização de estudos visando à ampliação e ao fortalecimento da presença de cuidadores sociais nos serviços da rede socioassistencial municipal que atendam pessoas que necessitem de apoio nas atividades da vida diária.”",
+   "protocolo": "2796",
+   "autores": [
+    "Rochinha"
+   ],
+   "data": "2026-11-26",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 708/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34514",
+   "grupo": "b",
+   "tema": "",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "83"
+   ]
+  },
+  {
+   "id": "34515",
+   "processo": "2630",
+   "tipo": "Indicação",
+   "numero": "707",
+   "ano": "2026",
+   "ementa": "“O Vereador Reginaldo Rocha Santana (Rochinha), no uso de suas atribuições previstas no artigo 132 do Regimento Interno desta Casa Legislativa, INDICA ao Excelentíssimo Senhor Prefeito de Embu das Artes que solicite aos setores competentes a realização de estudos visando à divulgação, nas unidades de saúde da rede municipal e no sítio eletrônico da Prefeitura, de informações sobre o direito ao Tratamento Fora do Domicílio (TFD), previsto nos artigos 19-X e 19-Y da Lei federal nº 8.080/1990, incluídos pela Lei federal nº 15.390/2026.”",
+   "protocolo": "2795",
+   "autores": [
+    "Rochinha"
+   ],
+   "data": "2026-11-26",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 707/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34515",
+   "grupo": "b",
+   "tema": "sau",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "83"
+   ]
+  },
+  {
+   "id": "34508",
+   "processo": "2623",
+   "tipo": "Indicação",
+   "numero": "706",
+   "ano": "2026",
+   "ementa": "Indica ao Chefe do Poder Executivo Municipal a realização de estudos técnicos e orçamentários que viabilizem a reforma geral de todas as dependências das Escolas Municipais Jequitibá, Jornalista José Ramos e Jossei Toda, incluindo seus respectivos anexos, quando existentes.",
+   "protocolo": "2788",
+   "autores": [
+    "Sandra Manente"
+   ],
+   "data": "2026-11-26",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 706/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34508",
+   "grupo": "b",
+   "tema": "edu",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "85"
+   ]
+  },
+  {
+   "id": "34488",
+   "processo": "2605",
+   "tipo": "Indicação",
+   "numero": "705",
+   "ano": "2026",
+   "ementa": "“O Vereador Reginaldo Rocha Santana (Rochinha), no uso de suas atribuições previstas no artigo 132 do Regimento Interno desta Casa Legislativa, INDICA ao Excelentíssimo Senhor Prefeito Municipal de Embu das Artes que, por meio da Secretaria Municipal de Saúde, estude a possibilidade de implantar um Programa Municipal de Orientação e Capacitação em Primeiros Socorros para Gestantes, Pais e Familiares de Bebês e Crianças, preferencialmente durante o acompanhamento pré-natal realizado nas Unidades Básicas de Saúde (UBSs) do Município.”",
+   "protocolo": "2770",
+   "autores": [
+    "Rochinha"
+   ],
+   "data": "2026-11-25",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 705/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34488",
+   "grupo": "b",
+   "tema": "sau",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "83"
+   ]
+  },
+  {
+   "id": "34484",
+   "processo": "2604",
+   "tipo": "Indicação",
+   "numero": "704",
+   "ano": "2026",
+   "ementa": "Indica ao Chefe do Poder Executivo Municipal a realização de estudos de desenvolvimento e implantação de uma Rede de Proteção e Combate à Violência contra a Mulher nos Condomínios Residenciais no âmbito do Município de Embu das Artes.",
+   "protocolo": "2769",
+   "autores": [
+    "Vanessa Silva"
+   ],
+   "data": "2026-11-25",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 704/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34484",
+   "grupo": "b",
+   "tema": "",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "87"
+   ]
+  },
+  {
+   "id": "34480",
+   "processo": "2603",
+   "tipo": "Indicação",
+   "numero": "703",
+   "ano": "2026",
+   "ementa": "O Vereador Edivaldo Floriano dos Santos Filho (Juneca), no uso das atribuições que lhe conferem o artigo 132 do Regimento Interno desta Casa Legislativa, INDICA ao Chefe do Poder Executivo Municipal o recapeamento asfáltico de toda a extensão da Rua Água Branca, localizada no bairro Jardim Santa Tereza, em Embu das Artes, São Paulo.",
+   "protocolo": "2768",
+   "autores": [
+    "Juneca"
+   ],
+   "data": "2026-11-25",
+   "fase": "Verificação da Propositura",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 703/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34480",
+   "grupo": "b",
+   "tema": "asf",
+   "ruas": [
+    "Rua Água Branca"
+   ],
+   "bairros": [
+    "Jardim Santa Tereza"
+   ],
+   "vereadores": [
+    "84"
+   ]
+  },
+  {
    "id": "34335",
    "processo": "2596",
    "tipo": "Indicação",
@@ -39319,8 +39598,8 @@
     "Betinho Souza"
    ],
    "data": "2026-11-25",
-   "fase": "Verificação da Propositura",
-   "setor": "Diretoria de Serviços Legislativos",
+   "fase": "Verificar Duplicidade",
+   "setor": "Gabinete Vereador Betinho Souza",
    "situacao": "Tramitando",
    "codigo": "Indicação 702/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34335",
@@ -39348,7 +39627,7 @@
     "Betinho Souza"
    ],
    "data": "2026-11-25",
-   "fase": "Verificação da Propositura",
+   "fase": "Reunião da Comissão",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 701/2026",
@@ -39373,7 +39652,7 @@
     "Betinho Souza"
    ],
    "data": "2026-11-25",
-   "fase": "Verificação da Propositura",
+   "fase": "Reunião da Comissão",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 700/2026",
@@ -39399,7 +39678,7 @@
     "Índio Silva"
    ],
    "data": "2026-11-25",
-   "fase": "Verificação da Propositura",
+   "fase": "Reunião da Comissão",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 699/2026",
@@ -39429,8 +39708,8 @@
     "Rochinha"
    ],
    "data": "2026-11-25",
-   "fase": "Verificação da Propositura",
-   "setor": "Diretoria de Serviços Legislativos",
+   "fase": "Verificar Duplicidade",
+   "setor": "Gabinete Vereador Rochinha",
    "situacao": "Tramitando",
    "codigo": "Indicação 698/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34455",
@@ -39458,8 +39737,8 @@
     "Aline Santos"
    ],
    "data": "2026-11-24",
-   "fase": "Verificação da Propositura",
-   "setor": "Diretoria de Serviços Legislativos",
+   "fase": "Verificar Duplicidade",
+   "setor": "Gabinete Vereadora Aline Santos",
    "situacao": "Tramitando",
    "codigo": "Indicação 697/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34449",
@@ -39485,7 +39764,7 @@
     "Rochinha"
    ],
    "data": "2026-11-24",
-   "fase": "Verificação da Propositura",
+   "fase": "Reunião da Comissão",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 696/2026",
@@ -39514,7 +39793,7 @@
     "Rochinha"
    ],
    "data": "2026-11-23",
-   "fase": "Verificação da Propositura",
+   "fase": "Reunião da Comissão",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 695/2026",
@@ -39543,7 +39822,7 @@
     "Vanessa Silva"
    ],
    "data": "2026-11-19",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 694/2026",
@@ -39622,7 +39901,7 @@
     "Vanessa Silva"
    ],
    "data": "2026-11-18",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 691/2026",
@@ -39647,7 +39926,7 @@
     "Diego Paixão"
    ],
    "data": "2026-11-18",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 690/2026",
@@ -39674,7 +39953,7 @@
     "Diego Paixão"
    ],
    "data": "2026-11-18",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 689/2026",
@@ -40010,7 +40289,7 @@
     "Vanessa Silva"
    ],
    "data": "2026-11-17",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 676/2026",
@@ -40334,9 +40613,9 @@
     "Diego Paixão"
    ],
    "data": "2026-11-16",
-   "fase": "Votação do Processo",
-   "setor": "Plenário",
-   "situacao": "Tramitando",
+   "fase": "Arquivamento do Processo",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Arquivado",
    "codigo": "Indicação 664/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34333",
    "grupo": "b",
@@ -40364,9 +40643,9 @@
     "Bobilel Castilho"
    ],
    "data": "2026-11-16",
-   "fase": "Votação do Processo",
-   "setor": "Plenário",
-   "situacao": "Tramitando",
+   "fase": "Arquivamento do Processo",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Arquivado",
    "codigo": "Indicação 663/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34327",
    "grupo": "b",
@@ -40389,9 +40668,9 @@
     "Bobilel Castilho"
    ],
    "data": "2026-11-16",
-   "fase": "Votação do Processo",
-   "setor": "Plenário",
-   "situacao": "Tramitando",
+   "fase": "Arquivamento do Processo",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Arquivado",
    "codigo": "Indicação 662/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34328",
    "grupo": "b",
@@ -40524,9 +40803,9 @@
     "Juneca"
    ],
    "data": "2026-11-11",
-   "fase": "Votação do Processo",
-   "setor": "Plenário",
-   "situacao": "Tramitando",
+   "fase": "Arquivamento do Processo",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Arquivado",
    "codigo": "Indicação 657/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34303",
    "grupo": "b",
@@ -40551,9 +40830,9 @@
     "Diego Paixão"
    ],
    "data": "2026-11-11",
-   "fase": "Votação do Processo",
-   "setor": "Plenário",
-   "situacao": "Tramitando",
+   "fase": "Arquivamento do Processo",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Arquivado",
    "codigo": "Indicação 656/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34298",
    "grupo": "b",
@@ -40746,7 +41025,7 @@
     "Rochinha"
    ],
    "data": "2026-11-06",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 649/2026",
@@ -40771,7 +41050,7 @@
     "Rochinha"
    ],
    "data": "2026-11-06",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 648/2026",
@@ -40875,9 +41154,9 @@
     "Betinho Souza"
    ],
    "data": "2026-11-05",
-   "fase": "Votação do Processo",
-   "setor": "Plenário",
-   "situacao": "Tramitando",
+   "fase": "Arquivamento do Processo",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Arquivado",
    "codigo": "Indicação 644/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34220",
    "grupo": "b",
@@ -41109,7 +41388,7 @@
     "Rochinha"
    ],
    "data": "2026-10-29",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 636/2026",
@@ -41159,7 +41438,7 @@
     "Rochinha"
    ],
    "data": "2026-10-29",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 634/2026",
@@ -41184,9 +41463,9 @@
     "Rochinha"
    ],
    "data": "2026-10-29",
-   "fase": "Votação do Processo",
-   "setor": "Plenário",
-   "situacao": "Tramitando",
+   "fase": "Arquivamento do Processo",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Arquivado",
    "codigo": "Indicação 633/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34120",
    "grupo": "b",
@@ -41667,9 +41946,9 @@
     "Leo Novais"
    ],
    "data": "2026-10-22",
-   "fase": "Votação do Processo",
-   "setor": "Plenário",
-   "situacao": "Tramitando",
+   "fase": "Arquivamento do Processo",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Arquivado",
    "codigo": "Indicação 615/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34077",
    "grupo": "b",
@@ -41717,9 +41996,9 @@
     "Leo Novais"
    ],
    "data": "2026-10-21",
-   "fase": "Votação do Processo",
-   "setor": "Plenário",
-   "situacao": "Tramitando",
+   "fase": "Arquivamento do Processo",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Arquivado",
    "codigo": "Indicação 613/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34063",
    "grupo": "b",
@@ -41940,9 +42219,9 @@
     "Rochinha"
    ],
    "data": "2026-10-16",
-   "fase": "Votação do Processo",
-   "setor": "Plenário",
-   "situacao": "Tramitando",
+   "fase": "Arquivamento do Processo",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Arquivado",
    "codigo": "Indicação 605/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34003",
    "grupo": "b",
@@ -42036,9 +42315,9 @@
     "Aline Santos"
    ],
    "data": "2026-10-16",
-   "fase": "Votação do Processo",
-   "setor": "Plenário",
-   "situacao": "Tramitando",
+   "fase": "Arquivamento do Processo",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Arquivado",
    "codigo": "Indicação 602/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34005",
    "grupo": "b",
@@ -42254,9 +42533,9 @@
     "Rochinha"
    ],
    "data": "2026-10-14",
-   "fase": "Votação do Processo",
-   "setor": "Plenário",
-   "situacao": "Tramitando",
+   "fase": "Arquivamento do Processo",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Arquivado",
    "codigo": "Indicação 594/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=33973",
    "grupo": "b",
@@ -42801,9 +43080,9 @@
     "Aline Santos"
    ],
    "data": "2026-09-29",
-   "fase": "Votação do Processo",
-   "setor": "Plenário",
-   "situacao": "Tramitando",
+   "fase": "Arquivamento do Processo",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Arquivado",
    "codigo": "Indicação 574/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=33806",
    "grupo": "b",
@@ -42957,9 +43236,9 @@
     "Aline Santos"
    ],
    "data": "2026-09-29",
-   "fase": "Votação do Processo",
-   "setor": "Plenário",
-   "situacao": "Tramitando",
+   "fase": "Arquivamento do Processo",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Arquivado",
    "codigo": "Indicação 568/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=33789",
    "grupo": "b",
@@ -42987,9 +43266,9 @@
     "Aline Santos"
    ],
    "data": "2026-09-29",
-   "fase": "Votação do Processo",
-   "setor": "Plenário",
-   "situacao": "Tramitando",
+   "fase": "Arquivamento do Processo",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Arquivado",
    "codigo": "Indicação 567/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=33788",
    "grupo": "b",
@@ -43017,9 +43296,9 @@
     "Aline Santos"
    ],
    "data": "2026-09-29",
-   "fase": "Votação do Processo",
-   "setor": "Plenário",
-   "situacao": "Tramitando",
+   "fase": "Arquivamento do Processo",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Arquivado",
    "codigo": "Indicação 566/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=33787",
    "grupo": "b",
@@ -43836,9 +44115,9 @@
     "Rochinha"
    ],
    "data": "2026-09-18",
-   "fase": "Votação do Processo",
-   "setor": "Plenário",
-   "situacao": "Tramitando",
+   "fase": "Arquivamento do Processo",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Arquivado",
    "codigo": "Indicação 537/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=33691",
    "grupo": "b",
@@ -52370,8 +52649,8 @@
     "Vanessa Silva"
    ],
    "data": "2026-04-29",
-   "fase": "Verificar Duplicidade",
-   "setor": "Gabinete Vereadora Vanessa Silva",
+   "fase": "Arquivamento do Processo",
+   "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 230/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=32396",
@@ -58862,6 +59141,89 @@
    ]
   },
   {
+   "id": "34558",
+   "processo": "2668",
+   "tipo": "Moção",
+   "numero": "98",
+   "ano": "2026",
+   "ementa": "EMENTA: Manifesta veemente APELO ao Ministério da Justiça e Segurança Pública (MJSP), à Polícia Rodoviária Federal (PRF), ao Ministério dos Transportes, ao Governo do Estado de São Paulo e à Agência Nacional de Transportes Terrestres (ANTT), para que adotem providências urgentes e coordenadas de recuperação asfáltica emergencial, fiscalização contratual, reforço de segurança e socorro mecânico imediato na Rodovia Régis Bittencourt (BR-116), especialmente no trecho entre Embu das Artes, Itapecerica da Serra, Juquitiba e a ligação ao Rodoanel Mário Covas.",
+   "protocolo": "2838",
+   "autores": [
+    "Abel Arantes"
+   ],
+   "data": "2026-12-01",
+   "fase": "Verificação da Propositura",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Moção 98/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34558",
+   "grupo": "o",
+   "tema": "",
+   "ruas": [
+    "Rodovia Régis Bittencourt"
+   ],
+   "bairros": [],
+   "vereadores": [
+    "62"
+   ]
+  },
+  {
+   "id": "34537",
+   "processo": "2650",
+   "tipo": "Moção",
+   "numero": "97",
+   "ano": "2026",
+   "ementa": "“O Vereador Reginaldo Rocha Santana (Rochinha), no uso das atribuições que lhe confere o artigo 133 do Regimento Interno desta Casa Legislativa, apresenta ao egrégio Plenário a presente MOÇÃO DE APELO à Companhia de Saneamento Básico do Estado de São Paulo (SABESP), para que sejam adotadas medidas urgentes visando à resolução dos problemas ocasionados por suas obras na Avenida Indústria Paulista, Rua Metalurgia e Rua Tinturaria, nos bairros Chácaras Santa Maria e Jardim Ferreira (conhecidos como Jardim Santa Rita).”",
+   "protocolo": "2819",
+   "autores": [
+    "Rochinha"
+   ],
+   "data": "2026-11-30",
+   "fase": "Verificação da Propositura",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Moção 97/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34537",
+   "grupo": "o",
+   "tema": "",
+   "ruas": [
+    "Avenida Indústria Paulista",
+    "Rua Metalurgia e Rua Tinturaria"
+   ],
+   "bairros": [
+    "Chácaras Santa Maria e Jardim Ferreira",
+    "Jardim Santa Rita"
+   ],
+   "vereadores": [
+    "83"
+   ]
+  },
+  {
+   "id": "34489",
+   "processo": "2607",
+   "tipo": "Moção",
+   "numero": "96",
+   "ano": "2026",
+   "ementa": "Moção de Repúdio a quaisquer atos de violência sexual contra crianças e adolescentes, em face das notícias veiculadas sobre suposta conduta de professor de inglês em escola municipal de Taboão da Serra, e apelo às autoridades competentes para apuração rigorosa dos fatos, com preservação das vítimas e observância da presunção de inocência.",
+   "protocolo": "2772",
+   "autores": [
+    "Aline Santos"
+   ],
+   "data": "2026-11-25",
+   "fase": "Verificação da Propositura",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Moção 96/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34489",
+   "grupo": "o",
+   "tema": "",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "66"
+   ]
+  },
+  {
    "id": "34465",
    "processo": "2599",
    "tipo": "Moção",
@@ -58873,9 +59235,9 @@
     "Marcio Kleison de Sa"
    ],
    "data": "2026-11-25",
-   "fase": "Verificação da Propositura",
+   "fase": "Arquivamento do Processo",
    "setor": "Diretoria de Serviços Legislativos",
-   "situacao": "Tramitando",
+   "situacao": "Arquivado",
    "codigo": "Moção 95/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34465",
    "grupo": "o",
@@ -58902,9 +59264,9 @@
     "Marcio Kleison de Sa"
    ],
    "data": "2026-11-25",
-   "fase": "Verificação da Propositura",
+   "fase": "Arquivamento do Processo",
    "setor": "Diretoria de Serviços Legislativos",
-   "situacao": "Tramitando",
+   "situacao": "Arquivado",
    "codigo": "Moção 94/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34466",
    "grupo": "o",
@@ -58931,9 +59293,9 @@
     "Marcio Kleison de Sa"
    ],
    "data": "2026-11-25",
-   "fase": "Verificação da Propositura",
+   "fase": "Arquivamento do Processo",
    "setor": "Diretoria de Serviços Legislativos",
-   "situacao": "Tramitando",
+   "situacao": "Arquivado",
    "codigo": "Moção 93/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34467",
    "grupo": "o",
@@ -58954,15 +59316,15 @@
    "tipo": "Moção",
    "numero": "92",
    "ano": "2026",
-   "ementa": "OO Vereador MARCIO KLEISON DE SA, O Vereador MARCIO KLEISON DE SÁ, no uso de suas atribuições legais e regimentais, submete à apreciação do Egrégio Plenário a presente MOÇÃO DE APELO À ENEL DISTRIBUIÇÃO SÃO PAULO, solicitando a realização de vistoria técnica e a adoção de providências urgentes para a ampliação da rede de distribuição de energia elétrica, bem como para a manutenção, substituição e modernização da infraestrutura existente na Rua Anésia Molino Ribeiro, bairro Chácaras Maria Alice, Embu das Artes – SP, conforme as necessidades identificadas no local.",
+   "ementa": "O Vereador MARCIO KLEISON DE SÁ, no uso de suas atribuições legais e regimentais, submete à apreciação do Egrégio Plenário a presente MOÇÃO DE APELO À ENEL DISTRIBUIÇÃO SÃO PAULO, solicitando a realização de vistoria técnica e a adoção de providências urgentes para a ampliação da rede de distribuição de energia elétrica, bem como para a manutenção, substituição e modernização da infraestrutura existente na Rua Anésia Molino Ribeiro, bairro Chácaras Maria Alice, Embu das Artes – SP, conforme as necessidades identificadas no local.",
    "protocolo": "2759",
    "autores": [
     "Marcio Kleison de Sa"
    ],
    "data": "2026-11-25",
-   "fase": "Verificação da Propositura",
+   "fase": "Arquivamento do Processo",
    "setor": "Diretoria de Serviços Legislativos",
-   "situacao": "Tramitando",
+   "situacao": "Arquivado",
    "codigo": "Moção 92/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34408",
    "grupo": "o",
@@ -58989,9 +59351,9 @@
     "Rochinha"
    ],
    "data": "2026-11-25",
-   "fase": "Verificação da Propositura",
+   "fase": "Arquivamento do Processo",
    "setor": "Diretoria de Serviços Legislativos",
-   "situacao": "Tramitando",
+   "situacao": "Arquivado",
    "codigo": "Moção 91/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34463",
    "grupo": "h",
@@ -59014,9 +59376,9 @@
     "Rochinha"
    ],
    "data": "2026-11-23",
-   "fase": "Verificação da Propositura",
+   "fase": "Arquivamento do Processo",
    "setor": "Diretoria de Serviços Legislativos",
-   "situacao": "Tramitando",
+   "situacao": "Arquivado",
    "codigo": "Moção 90/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34429",
    "grupo": "h",
@@ -59039,9 +59401,9 @@
     "Aline Santos"
    ],
    "data": "2026-11-18",
-   "fase": "Inclusão na Ordem do Dia",
+   "fase": "Arquivamento do Processo",
    "setor": "Diretoria de Serviços Legislativos",
-   "situacao": "Tramitando",
+   "situacao": "Arquivado",
    "codigo": "Moção 89/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34413",
    "grupo": "o",
@@ -59066,9 +59428,9 @@
     "Aline Santos"
    ],
    "data": "2026-11-18",
-   "fase": "Inclusão na Ordem do Dia",
+   "fase": "Arquivamento do Processo",
    "setor": "Diretoria de Serviços Legislativos",
-   "situacao": "Tramitando",
+   "situacao": "Arquivado",
    "codigo": "Moção 88/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34410",
    "grupo": "o",
@@ -61340,8 +61702,8 @@
     "Betinho Souza"
    ],
    "data": "2026-11-25",
-   "fase": "Verificação da Propositura",
-   "setor": "Diretoria de Serviços Legislativos",
+   "fase": "Promulgar Decreto",
+   "setor": "Gabinete da Presidência",
    "situacao": "Tramitando",
    "codigo": "Projeto de Decreto Legislativo 66/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34479",
@@ -61365,8 +61727,8 @@
     "Betinho Souza"
    ],
    "data": "2026-11-25",
-   "fase": "Verificação da Propositura",
-   "setor": "Diretoria de Serviços Legislativos",
+   "fase": "Promulgar Decreto",
+   "setor": "Gabinete da Presidência",
    "situacao": "Tramitando",
    "codigo": "Projeto de Decreto Legislativo 65/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34478",
@@ -61390,8 +61752,8 @@
     "Vanessa Silva"
    ],
    "data": "2026-11-25",
-   "fase": "Verificação da Propositura",
-   "setor": "Diretoria de Serviços Legislativos",
+   "fase": "Promulgar Decreto",
+   "setor": "Gabinete da Presidência",
    "situacao": "Tramitando",
    "codigo": "Projeto de Decreto Legislativo 64/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34477",
@@ -61415,8 +61777,8 @@
     "Aline Santos"
    ],
    "data": "2026-11-25",
-   "fase": "Verificação da Propositura",
-   "setor": "Diretoria de Serviços Legislativos",
+   "fase": "Promulgar Decreto",
+   "setor": "Gabinete da Presidência",
    "situacao": "Tramitando",
    "codigo": "Projeto de Decreto Legislativo 63/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34476",
@@ -61440,8 +61802,8 @@
     "Rochinha"
    ],
    "data": "2026-11-25",
-   "fase": "Verificação da Propositura",
-   "setor": "Diretoria de Serviços Legislativos",
+   "fase": "Promulgar Decreto",
+   "setor": "Gabinete da Presidência",
    "situacao": "Tramitando",
    "codigo": "Projeto de Decreto Legislativo 62/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34475",
@@ -61465,8 +61827,8 @@
     "Abel Arantes"
    ],
    "data": "2026-11-24",
-   "fase": "Verificação da Propositura",
-   "setor": "Diretoria de Serviços Legislativos",
+   "fase": "Promulgar Decreto",
+   "setor": "Gabinete da Presidência",
    "situacao": "Tramitando",
    "codigo": "Projeto de Decreto Legislativo 61/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34451",
@@ -61515,8 +61877,8 @@
     "Rochinha"
    ],
    "data": "2026-11-17",
-   "fase": "Discussão e Votação",
-   "setor": "Plenário",
+   "fase": "Promulgar Decreto",
+   "setor": "Gabinete da Presidência",
    "situacao": "Tramitando",
    "codigo": "Projeto de Decreto Legislativo 59/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34392",
@@ -61540,8 +61902,8 @@
     "Rochinha"
    ],
    "data": "2026-11-17",
-   "fase": "Discussão e Votação",
-   "setor": "Plenário",
+   "fase": "Promulgar Decreto",
+   "setor": "Gabinete da Presidência",
    "situacao": "Tramitando",
    "codigo": "Projeto de Decreto Legislativo 58/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34391",
@@ -61640,8 +62002,8 @@
     "Vanessa Silva"
    ],
    "data": "2026-10-22",
-   "fase": "Discussão e Votação",
-   "setor": "Plenário",
+   "fase": "Promulgar Decreto",
+   "setor": "Gabinete da Presidência",
    "situacao": "Tramitando",
    "codigo": "Projeto de Decreto Legislativo 54/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34078",
@@ -61817,8 +62179,8 @@
     "Gideon Junior"
    ],
    "data": "2026-09-25",
-   "fase": "Discussão e Votação",
-   "setor": "Plenário",
+   "fase": "Promulgar Decreto",
+   "setor": "Gabinete da Presidência",
    "situacao": "Tramitando",
    "codigo": "Projeto de Decreto Legislativo 47/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=33771",
@@ -61842,8 +62204,8 @@
     "Gideon Junior"
    ],
    "data": "2026-09-25",
-   "fase": "Discussão e Votação",
-   "setor": "Plenário",
+   "fase": "Promulgar Decreto",
+   "setor": "Gabinete da Presidência",
    "situacao": "Tramitando",
    "codigo": "Projeto de Decreto Legislativo 46/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=33772",
@@ -63021,6 +63383,131 @@
    ]
   },
   {
+   "id": "34554",
+   "processo": "2667",
+   "tipo": "Projeto de Lei",
+   "numero": "164",
+   "ano": "2026",
+   "ementa": "Estabelece diretrizes para a orientação e a comunicação de violações dos direitos das pessoas com Transtorno do Espectro Autista (TEA), denominadas “Disque Autismo – Embu das Artes”.",
+   "protocolo": "2837",
+   "autores": [
+    "Sandra Manente"
+   ],
+   "data": "2026-12-01",
+   "fase": "Verificação da Propositura",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Projeto de Lei 164/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34554",
+   "grupo": "h",
+   "tema": "",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "85"
+   ]
+  },
+  {
+   "id": "34513",
+   "processo": "2632",
+   "tipo": "Projeto de Lei",
+   "numero": "163",
+   "ano": "2026",
+   "ementa": "“Institui diretrizes para o Programa Municipal ‘Corrente do Brincar – Embu das Artes’, destinado a incentivar a troca, a doação e a reutilização de brinquedos, e estabelece o mês de maio como período anual de mobilização no Município de Embu das Artes.”",
+   "protocolo": "2797",
+   "autores": [
+    "Rochinha"
+   ],
+   "data": "2026-11-26",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Projeto de Lei 163/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34513",
+   "grupo": "l",
+   "tema": "",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "83"
+   ]
+  },
+  {
+   "id": "34511",
+   "processo": "2625",
+   "tipo": "Projeto de Lei",
+   "numero": "162",
+   "ano": "2026",
+   "ementa": "Estabelece diretrizes gerais para a instituição de protocolo de segurança nas escolas e espaços infantis e para a promoção da prevenção primária de acidentes domésticos e escolares na infância, denominadas política preventiva \"Infância Segura\", no âmbito do Município da Estância Turística de Embu das Artes.",
+   "protocolo": "2790",
+   "autores": [
+    "Vanessa Silva"
+   ],
+   "data": "2026-11-26",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Projeto de Lei 162/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34511",
+   "grupo": "h",
+   "tema": "",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "87"
+   ]
+  },
+  {
+   "id": "34510",
+   "processo": "2624",
+   "tipo": "Projeto de Lei",
+   "numero": "161",
+   "ano": "2026",
+   "ementa": "Acrescenta os §§ 3º, 4º, 5º e 6º ao artigo 2º da Lei Municipal nº 3.539, de 5 de fevereiro de 2026, para estabelecer critérios complementares de recomposição do pavimento asfáltico danificado por intervenções de concessionárias, permissionárias de serviços públicos e suas terceirizadas, no Município de Embu das Artes, e dá outras providências.",
+   "protocolo": "2789",
+   "autores": [
+    "Sandra Manente"
+   ],
+   "data": "2026-11-26",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Projeto de Lei 161/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34510",
+   "grupo": "l",
+   "tema": "",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "85"
+   ]
+  },
+  {
+   "id": "34504",
+   "processo": "2617",
+   "tipo": "Projeto de Lei",
+   "numero": "160",
+   "ano": "2026",
+   "ementa": "“Institui diretrizes para o incentivo à orientação de gestantes sobre prevenção de acidentes e procedimentos básicos de primeiros socorros com bebês, durante o acompanhamento pré-natal no Município de Embu das Artes, e dá outras providências.”",
+   "protocolo": "2782",
+   "autores": [
+    "Rochinha"
+   ],
+   "data": "2026-11-26",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Projeto de Lei 160/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34504",
+   "grupo": "l",
+   "tema": "",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "83"
+   ]
+  },
+  {
    "id": "34389",
    "processo": "2508",
    "tipo": "Projeto de Lei",
@@ -63032,7 +63519,7 @@
     "Vanessa Silva"
    ],
    "data": "2026-11-17",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei 159/2026",
@@ -63057,7 +63544,7 @@
     "Bulhões do Embu"
    ],
    "data": "2026-11-11",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei 158/2026",
@@ -63183,10 +63670,11 @@
    "ementa": "Estabelece diretrizes para a utilização de espaços esportivos públicos municipais em campeonatos particulares e para a conservação dos locais utilizados.",
    "protocolo": "2469",
    "autores": [
-    "João Paulo Costa"
+    "João Paulo Costa",
+    "Marcio Kleison de Sa"
    ],
    "data": "2026-11-03",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei 153/2026",
@@ -63196,7 +63684,8 @@
    "ruas": [],
    "bairros": [],
    "vereadores": [
-    "92"
+    "92",
+    "96"
    ]
   },
   {
@@ -63290,8 +63779,8 @@
     "Rochinha"
    ],
    "data": "2026-10-29",
-   "fase": "Discussão e Votação",
-   "setor": "Plenário",
+   "fase": "Sanção ou Veto",
+   "setor": "Diretoria Geral",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei 149/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34123",
@@ -63315,8 +63804,8 @@
     "Rochinha"
    ],
    "data": "2026-10-29",
-   "fase": "Discussão e Votação",
-   "setor": "Plenário",
+   "fase": "Sanção ou Veto",
+   "setor": "Diretoria Geral",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei 148/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34124",
@@ -63363,8 +63852,8 @@
     "Vanessa Silva"
    ],
    "data": "2026-10-22",
-   "fase": "Discussão e Votação",
-   "setor": "Plenário",
+   "fase": "Sanção ou Veto",
+   "setor": "Diretoria Geral",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei 146/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34070",
@@ -67470,6 +67959,70 @@
    ]
   },
   {
+   "id": "34499",
+   "processo": "2614",
+   "tipo": "Proposta de Emenda à Lei Orgânica",
+   "numero": "1",
+   "ano": "2026",
+   "ementa": "Altera o art. 28 da Lei Orgânica do Município da Estância Turística de Embu das Artes, para dispor que a data da eleição de renovação da Mesa Diretora será fixada pelo Regimento Interno da Câmara Municipal.",
+   "protocolo": "2779",
+   "autores": [
+    "Abel Arantes",
+    "Abidan Henrique da Silva",
+    "Diego Paixão",
+    "Gideon Junior",
+    "Índio Silva"
+   ],
+   "data": "2026-11-26",
+   "fase": "Ciência e Encaminhamento",
+   "setor": "Diretoria Geral",
+   "situacao": "Tramitando",
+   "codigo": "Proposta de Emenda à Lei Orgânica 1/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34499",
+   "grupo": "o",
+   "tema": "",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "62",
+    "63",
+    "88",
+    "91",
+    "71"
+   ]
+  },
+  {
+   "id": "34529",
+   "processo": "2641",
+   "tipo": "Requerimento",
+   "numero": "6",
+   "ano": "2026",
+   "ementa": "“Vereador Reginaldo Rocha Santana (Rochinha) solicita, junto ao Poder Executivo Municipal, que seja acionada a Empresa Sabesp para a resolução urgente dos problemas ocasionados por suas obras na Avenida Industria Paulista, Rua Metalurgia e Rua Tinturaria, localizadas nos bairros Chácaras Santa Maria e Jardim Ferreira (conhecidos como Jardim Santa Rita). Solicita-se a retomada imediata e conclusão das obras paralisadas há cerca de 8 meses, a realização de recapeamento asfáltico completo nos trechos danificados pelas máquinas, e a troca da rede de esgoto, que se encontra danificada, fazendo com que o esgoto invada a rede pluvial.”",
+   "protocolo": "2809",
+   "autores": [
+    "Rochinha"
+   ],
+   "data": "2026-11-27",
+   "fase": "Arquivamento do Processo",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Arquivado",
+   "codigo": "Requerimento 6/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34529",
+   "grupo": "c",
+   "tema": "asf",
+   "ruas": [
+    "Avenida Industria Paulista",
+    "Rua Metalurgia e Rua Tinturaria"
+   ],
+   "bairros": [
+    "Chácaras Santa Maria e Jardim Ferreira",
+    "Jardim Santa Rita"
+   ],
+   "vereadores": [
+    "83"
+   ]
+  },
+  {
    "id": "34292",
    "processo": "2428",
    "tipo": "Requerimento",
@@ -67598,6 +68151,761 @@
   }
  ],
  "sessoes": [
+  {
+   "id": "362",
+   "titulo": "Ordinária N° 38",
+   "data": "2026-11-25",
+   "tem_votacao": true,
+   "votacoes": [
+    {
+     "titulo": "ATA DA 37ª SESSÃO ORDINÁRIA – 18/11/2026",
+     "materia": "",
+     "quorum": "Maioria Simples",
+     "placar": "S:11 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "93": "Sim",
+      "84": "Sim",
+      "71": "Sim",
+      "90": "Sim",
+      "88": "Sim",
+      "96": "Sim",
+      "75": "Sim",
+      "77": "Sim",
+      "67": "Sim",
+      "63": "Sim",
+      "85": "Sim"
+     }
+    },
+    {
+     "titulo": "Requerimento de Urgência Especial ao Projeto de Decreto Legislativo Nº. 61/2026",
+     "materia": "PROJETO DE DECRETO LEGISLATIVO 61/2026",
+     "quorum": "Maioria Absoluta",
+     "placar": "S:14 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "86": "Sim",
+      "85": "Sim",
+      "95": "Sim",
+      "97": "Sim",
+      "71": "Sim",
+      "96": "Sim",
+      "87": "Sim",
+      "92": "Sim",
+      "77": "Sim",
+      "72": "Sim",
+      "88": "Sim",
+      "90": "Sim",
+      "75": "Sim",
+      "83": "Sim"
+     }
+    },
+    {
+     "titulo": "Requerimento de Urgência Especial ao Projeto de Decreto Legislativo Nº. 62/2026",
+     "materia": "PROJETO DE DECRETO LEGISLATIVO 62/2026",
+     "quorum": "Maioria Absoluta",
+     "placar": "S:13 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "85": "Sim",
+      "75": "Sim",
+      "97": "Sim",
+      "67": "Sim",
+      "77": "Sim",
+      "71": "Sim",
+      "83": "Sim",
+      "88": "Sim",
+      "86": "Sim",
+      "90": "Sim",
+      "72": "Sim",
+      "96": "Sim",
+      "87": "Sim"
+     }
+    },
+    {
+     "titulo": "Requerimento de Urgência Especial ao Projeto de Decreto Legislativo Nº. 63/2026",
+     "materia": "PROJETO DE DECRETO LEGISLATIVO 63/2026",
+     "quorum": "Maioria Absoluta",
+     "placar": "S:13 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "92": "Sim",
+      "67": "Sim",
+      "75": "Sim",
+      "97": "Sim",
+      "90": "Sim",
+      "88": "Sim",
+      "72": "Sim",
+      "96": "Sim",
+      "86": "Sim",
+      "85": "Sim",
+      "71": "Sim",
+      "83": "Sim",
+      "87": "Sim"
+     }
+    },
+    {
+     "titulo": "Requerimento de Urgência Especial ao Projeto de Decreto Legislativo Nº. 64/2026",
+     "materia": "PROJETO DE DECRETO LEGISLATIVO 64/2026",
+     "quorum": "Maioria Absoluta",
+     "placar": "S:14 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "88": "Sim",
+      "67": "Sim",
+      "72": "Sim",
+      "75": "Sim",
+      "97": "Sim",
+      "96": "Sim",
+      "92": "Sim",
+      "95": "Sim",
+      "86": "Sim",
+      "83": "Sim",
+      "87": "Sim",
+      "85": "Sim",
+      "90": "Sim",
+      "71": "Sim"
+     }
+    },
+    {
+     "titulo": "Requerimento de Urgência Especial ao Projeto de Decreto Legislativo Nº. 65/2026",
+     "materia": "PROJETO DE DECRETO LEGISLATIVO 65/2026",
+     "quorum": "Maioria Absoluta",
+     "placar": "S:13 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "67": "Sim",
+      "75": "Sim",
+      "88": "Sim",
+      "97": "Sim",
+      "85": "Sim",
+      "72": "Sim",
+      "96": "Sim",
+      "71": "Sim",
+      "95": "Sim",
+      "90": "Sim",
+      "83": "Sim",
+      "87": "Sim",
+      "92": "Sim"
+     }
+    },
+    {
+     "titulo": "Requerimento de Urgência Especial ao Projeto de Decreto Legislativo Nº. 66/2026",
+     "materia": "PROJETO DE DECRETO LEGISLATIVO 66/2026",
+     "quorum": "Maioria Absoluta",
+     "placar": "S:14 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "83": "Sim",
+      "67": "Sim",
+      "85": "Sim",
+      "88": "Sim",
+      "97": "Sim",
+      "75": "Sim",
+      "87": "Sim",
+      "92": "Sim",
+      "95": "Sim",
+      "86": "Sim",
+      "90": "Sim",
+      "71": "Sim",
+      "96": "Sim",
+      "72": "Sim"
+     }
+    },
+    {
+     "titulo": "Projeto de Decreto Legislativo Nº. 61/2026 de autoria do Vereador Abel Arantes Dispõe sobre concessão de Título de Cidadão Embuense das Artes ao Dom Valdir José de Castro",
+     "materia": "PROJETO DE DECRETO LEGISLATIVO 61/2026",
+     "quorum": "Maioria Qualiﬁcada 2/3",
+     "placar": "S:14 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "88": "Sim",
+      "67": "Sim",
+      "75": "Sim",
+      "95": "Sim",
+      "87": "Sim",
+      "90": "Sim",
+      "97": "Sim",
+      "86": "Sim",
+      "72": "Sim",
+      "83": "Sim",
+      "92": "Sim",
+      "85": "Sim",
+      "71": "Sim",
+      "96": "Sim"
+     }
+    },
+    {
+     "titulo": "Projeto de Decreto Legislativo Nº. 62/2026 de autoria do Vereador Rochinha Dispõe sobre a concessão de Título de Cidadão Embuense das Artes ao Senhor Fernando Cesar Xavier.",
+     "materia": "PROJETO DE DECRETO LEGISLATIVO 62/2026",
+     "quorum": "Maioria Qualiﬁcada 2/3",
+     "placar": "S:13 | N:0 | A:0",
+     "resultado": "",
+     "votos": {
+      "92": "Sim",
+      "97": "Sim",
+      "71": "Sim",
+      "95": "Sim",
+      "67": "Sim",
+      "88": "Sim",
+      "85": "Sim",
+      "75": "Sim",
+      "72": "Sim",
+      "96": "Sim",
+      "90": "Sim",
+      "87": "Sim",
+      "83": "Sim"
+     }
+    },
+    {
+     "titulo": "Projeto de Decreto Legislativo Nº. 62/2026 de autoria do Vereador Rochinha Dispõe sobre a concessão de Título de Cidadão Embuense das Artes ao Senhor Fernando Cesar Xavier.",
+     "materia": "PROJETO DE DECRETO LEGISLATIVO 62/2026",
+     "quorum": "Maioria Qualiﬁcada 2/3",
+     "placar": "S:15 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "85": "Sim",
+      "67": "Sim",
+      "88": "Sim",
+      "95": "Sim",
+      "97": "Sim",
+      "71": "Sim",
+      "83": "Sim",
+      "75": "Sim",
+      "90": "Sim",
+      "86": "Sim",
+      "96": "Sim",
+      "87": "Sim",
+      "72": "Sim",
+      "92": "Sim",
+      "91": "Sim"
+     }
+    },
+    {
+     "titulo": "Projeto de Decreto Legislativo Nº. 63/2026 de autoria da Vereadora Aline Santos Dispõe sobre a concessão de Título de Cidadão Embuense das Artes ao Sr. Júlio César Coelho de Macedo",
+     "materia": "PROJETO DE DECRETO LEGISLATIVO 63/2026",
+     "quorum": "Maioria Qualiﬁcada 2/3",
+     "placar": "S:14 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "67": "Sim",
+      "88": "Sim",
+      "91": "Sim",
+      "75": "Sim",
+      "83": "Sim",
+      "97": "Sim",
+      "95": "Sim",
+      "85": "Sim",
+      "87": "Sim",
+      "71": "Sim",
+      "86": "Sim",
+      "96": "Sim",
+      "92": "Sim",
+      "72": "Sim"
+     }
+    },
+    {
+     "titulo": "Projeto de Decreto Legislativo Nº. 64/2026 de autoria da Vereadora Vanessa da Saúde Dispõe sobre a concessão de Título de Cidadão Embuense ao Senhor Renato Cardoso Araujo",
+     "materia": "PROJETO DE DECRETO LEGISLATIVO 64/2026",
+     "quorum": "Maioria Qualiﬁcada 2/3",
+     "placar": "S:15 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "75": "Sim",
+      "90": "Sim",
+      "97": "Sim",
+      "72": "Sim",
+      "88": "Sim",
+      "67": "Sim",
+      "95": "Sim",
+      "96": "Sim",
+      "91": "Sim",
+      "86": "Sim",
+      "92": "Sim",
+      "85": "Sim",
+      "71": "Sim",
+      "83": "Sim",
+      "87": "Sim"
+     }
+    },
+    {
+     "titulo": "Projeto de Decreto Legislativo Nº. 65/2026 de autoria do Vereador Betinho Dispõe sobre a concessão de Título de Cidadão Embuense das Artes ao Senhor Wellington Barbosa de Abreu Souza",
+     "materia": "PROJETO DE DECRETO LEGISLATIVO 65/2026",
+     "quorum": "Maioria Qualiﬁcada 2/3",
+     "placar": "S:14 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "83": "Sim",
+      "88": "Sim",
+      "75": "Sim",
+      "67": "Sim",
+      "96": "Sim",
+      "97": "Sim",
+      "95": "Sim",
+      "92": "Sim",
+      "86": "Sim",
+      "85": "Sim",
+      "71": "Sim",
+      "72": "Sim",
+      "90": "Sim",
+      "87": "Sim"
+     }
+    },
+    {
+     "titulo": "Projeto de Decreto Legislativo Nº. 66/2026 de autoria do Vereador Betinho Dispõe sobre concessão de Medalhas de Honra ao Mérito Legislativo Kerol Martiniano Porcelli",
+     "materia": "PROJETO DE DECRETO LEGISLATIVO 66/2026",
+     "quorum": "Maioria Qualiﬁcada 2/3",
+     "placar": "S:14 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "90": "Sim",
+      "75": "Sim",
+      "72": "Sim",
+      "96": "Sim",
+      "97": "Sim",
+      "92": "Sim",
+      "95": "Sim",
+      "86": "Sim",
+      "88": "Sim",
+      "71": "Sim",
+      "83": "Sim",
+      "67": "Sim",
+      "87": "Sim",
+      "85": "Sim"
+     }
+    },
+    {
+     "titulo": "Projeto de Lei Nº. 146/2026 de autoria da Vereadora Vanessa da Saúde “Institui, no âmbito do Município de Embu das Artes, diretrizes para o Programa Municipal de Conscientização, Prevenção e Diagnóstico Precoce do Câncer, denominado “Programa Prevenir é Viver”, e dá outras providências”",
+     "materia": "PROJETO DE LEI 146/2026",
+     "quorum": "Maioria Simples",
+     "placar": "S:15 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "83": "Sim",
+      "67": "Sim",
+      "96": "Sim",
+      "97": "Sim",
+      "87": "Sim",
+      "75": "Sim",
+      "90": "Sim",
+      "86": "Sim",
+      "95": "Sim",
+      "85": "Sim",
+      "88": "Sim",
+      "71": "Sim",
+      "92": "Sim",
+      "91": "Sim",
+      "72": "Sim"
+     }
+    },
+    {
+     "titulo": "Projeto de Lei Nº. 148/2026 de autoria do Vereador Rochinha “Inclui no Calendário Oﬁcial de Eventos do Município de Embu das Artes a Semana Municipal de Incentivo à Conscientização do Voto Jovem, autoriza o apoio do Poder Executivo e dá outras providências”",
+     "materia": "PROJETO DE LEI 148/2026",
+     "quorum": "Maioria Simples",
+     "placar": "S:12 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "67": "Sim",
+      "91": "Sim",
+      "86": "Sim",
+      "95": "Sim",
+      "97": "Sim",
+      "83": "Sim",
+      "96": "Sim",
+      "92": "Sim",
+      "88": "Sim",
+      "71": "Sim",
+      "87": "Sim",
+      "72": "Sim"
+     }
+    },
+    {
+     "titulo": "Projeto de Lei Nº. 149/2026 de autoria do Vereador Rochinha Inclui no Calendário Oﬁcial de Eventos do Município de Embu das Artes a Campanha ‘Abril Lilás’, autoriza o apoio do Poder Executivo e estabelece diretrizes para a conscientização sobre a neoplasia maligna do testículo",
+     "materia": "PROJETO DE LEI 149/2026",
+     "quorum": "Maioria Simples",
+     "placar": "S:15 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "97": "Sim",
+      "75": "Sim",
+      "86": "Sim",
+      "83": "Sim",
+      "67": "Sim",
+      "85": "Sim",
+      "88": "Sim",
+      "93": "Sim",
+      "96": "Sim",
+      "72": "Sim",
+      "95": "Sim",
+      "87": "Sim",
+      "91": "Sim",
+      "92": "Sim",
+      "71": "Sim"
+     }
+    },
+    {
+     "titulo": "Projeto de Decreto Legislativo Nº. 46/2026 de autoria do Vereador Gideon Júnior “Dispõe sobre a concessão de Título de Cidadão Embuense das Artes para Hermínio de Sousa”",
+     "materia": "PROJETO DE DECRETO LEGISLATIVO 46/2026",
+     "quorum": "Maioria Qualiﬁcada 2/3",
+     "placar": "S:14 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "91": "Sim",
+      "85": "Sim",
+      "75": "Sim",
+      "97": "Sim",
+      "95": "Sim",
+      "88": "Sim",
+      "83": "Sim",
+      "87": "Sim",
+      "71": "Sim",
+      "72": "Sim",
+      "96": "Sim",
+      "86": "Sim",
+      "92": "Sim",
+      "67": "Sim"
+     }
+    },
+    {
+     "titulo": "Projeto de Decreto Legislativo Nº. 47/2026 de autoria do Vereador Gideon Júnior “Dispõe sobre a concessão de Título de Cidadão Embuense das Artes para Leandro Aparecido Moreira”",
+     "materia": "PROJETO DE DECRETO LEGISLATIVO 47/2026",
+     "quorum": "Maioria Qualiﬁcada 2/3",
+     "placar": "S:14 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "85": "Sim",
+      "91": "Sim",
+      "67": "Sim",
+      "88": "Sim",
+      "95": "Sim",
+      "97": "Sim",
+      "72": "Sim",
+      "83": "Sim",
+      "87": "Sim",
+      "71": "Sim",
+      "75": "Sim",
+      "96": "Sim",
+      "92": "Sim",
+      "86": "Sim"
+     }
+    },
+    {
+     "titulo": "Projeto de Decreto Legislativo Nº. 54/2026 de autoria da Vereadora Vanessa da Saúde “Dispõe sobre a concessão de Título de Cidadão Embuense das Artes ao Sr. Dr. Baltazar Júnior Machado, em reconhecimento à sua trajetória proﬁssional e aos relevantes serviços prestados à população do Município de Embu das Artes”",
+     "materia": "PROJETO DE DECRETO LEGISLATIVO 54/2026",
+     "quorum": "Maioria Qualiﬁcada 2/3",
+     "placar": "S:14 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "75": "Sim",
+      "88": "Sim",
+      "83": "Sim",
+      "87": "Sim",
+      "96": "Sim",
+      "97": "Sim",
+      "92": "Sim",
+      "95": "Sim",
+      "67": "Sim",
+      "71": "Sim",
+      "72": "Sim",
+      "86": "Sim",
+      "85": "Sim",
+      "91": "Sim"
+     }
+    },
+    {
+     "titulo": "Projeto de Decreto Legislativo Nº. 58/2026 de autoria do Vereador Rochinha “Dispõe sobre a concessão de Título de Cidadão Embuense das Artes à Delegada de Polícia Bruna Caroline Biruel Caracho Crippa”",
+     "materia": "PROJETO DE DECRETO LEGISLATIVO 58/2026",
+     "quorum": "Maioria Qualiﬁcada 2/3",
+     "placar": "S:14 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "85": "Sim",
+      "97": "Sim",
+      "91": "Sim",
+      "88": "Sim",
+      "95": "Sim",
+      "75": "Sim",
+      "92": "Sim",
+      "83": "Sim",
+      "86": "Sim",
+      "87": "Sim",
+      "96": "Sim",
+      "67": "Sim",
+      "71": "Sim",
+      "72": "Sim"
+     }
+    },
+    {
+     "titulo": "Projeto de Decreto Legislativo Nº. 59/2026 de autoria do Vereador Rochinha “Dispõe sobre a concessão de Título de Cidadão Embuense das Artes ao Senhor Edson de Lima Sousa”",
+     "materia": "PROJETO DE DECRETO LEGISLATIVO 59/2026",
+     "quorum": "Maioria Qualiﬁcada 2/3",
+     "placar": "S:14 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "85": "Sim",
+      "88": "Sim",
+      "67": "Sim",
+      "87": "Sim",
+      "83": "Sim",
+      "92": "Sim",
+      "97": "Sim",
+      "95": "Sim",
+      "86": "Sim",
+      "71": "Sim",
+      "72": "Sim",
+      "91": "Sim",
+      "75": "Sim",
+      "96": "Sim"
+     }
+    },
+    {
+     "titulo": "Moções de Apelo Nº. 88 e 89/2026 de autoria da Vereadora Aline Santos Moção Nº. 88/2026 - Moção de Apelo à Companhia de Saneamento Básico do Estado de São Paulo – SABESP, para que sejam realizados estudos técnicos e a subsequente execução de obras de regularização do abastecimento de água e da coleta de esgoto nas comunidades do Jardim Batista I Moção Nº. 89/2026 - Moção de Apelo à Enel Distribuiç",
+     "materia": "MOÇÃO 88/2026",
+     "quorum": "Maioria Simples",
+     "placar": "S:13 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "88": "Sim",
+      "92": "Sim",
+      "96": "Sim",
+      "67": "Sim",
+      "83": "Sim",
+      "97": "Sim",
+      "95": "Sim",
+      "75": "Sim",
+      "86": "Sim",
+      "93": "Sim",
+      "91": "Sim",
+      "87": "Sim",
+      "71": "Sim"
+     }
+    },
+    {
+     "titulo": "Moções de Pesar Nº. 90 e 91/2026 de autoria do Senhor Vereador Rochinha Moção Nº. 90/2026 - Moção de Pesar pelo falecimento do Senhor Pedro Sebastião da Silva. Moção Nº. 91/2026 - Moção de Pesar pelo falecimento do Senhor Oswaldo La Marck Junior.",
+     "materia": "MOÇÃO 90/2026",
+     "quorum": "Maioria Simples",
+     "placar": "S:16 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "86": "Sim",
+      "75": "Sim",
+      "95": "Sim",
+      "67": "Sim",
+      "72": "Sim",
+      "96": "Sim",
+      "85": "Sim",
+      "87": "Sim",
+      "97": "Sim",
+      "91": "Sim",
+      "93": "Sim",
+      "71": "Sim",
+      "83": "Sim",
+      "88": "Sim",
+      "92": "Sim",
+      "63": "Sim"
+     }
+    },
+    {
+     "titulo": "Moções de Apelo Nº. 92 a 95/2026 de autoria do Vereador Marcio Kleison Moção Nº. 92/2026 - MOÇÃO DE APELO À ENEL DISTRIBUIÇÃO SÃO PAULO, solicitando a realização de vistoria técnica e a adoção de providências urgentes para a ampliação da rede de distribuição de energia elétrica, bem como para a manutenção, substituição e modernização da infraestrutura existente na Rua Anésia Molino Ribeiro, bairro",
+     "materia": "MOÇÃO 92/2026",
+     "quorum": "Maioria Simples",
+     "placar": "S:13 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "83": "Sim",
+      "72": "Sim",
+      "67": "Sim",
+      "75": "Sim",
+      "97": "Sim",
+      "88": "Sim",
+      "96": "Sim",
+      "86": "Sim",
+      "87": "Sim",
+      "95": "Sim",
+      "71": "Sim",
+      "92": "Sim",
+      "85": "Sim"
+     }
+    },
+    {
+     "titulo": "Indicações Nº. 537, 594, 602, 605 e 633/2026 de autoria do Vereador Rochinha Indicação Nº. 537/2026 de autoria do Senhor Vereador Reginaldo Rocha Santana: “Indica ao Excelentíssimo Senhor Prefeito de Embu das Artes que solicite aos setores competentes a realização de estudos visando à disponibilização e utilização de Aparelho para Visualização de Veias nas unidades de saúde do Município de Embu da",
+     "materia": "INDICAÇÃO 537/2026",
+     "quorum": "Maioria Simples",
+     "placar": "S:14 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "83": "Sim",
+      "93": "Sim",
+      "71": "Sim",
+      "92": "Sim",
+      "97": "Sim",
+      "86": "Sim",
+      "75": "Sim",
+      "87": "Sim",
+      "88": "Sim",
+      "96": "Sim",
+      "67": "Sim",
+      "72": "Sim",
+      "85": "Sim",
+      "95": "Sim"
+     }
+    },
+    {
+     "titulo": "Indicações Nº. 566, 567, 568, 574 e 602/2026 de autoria da Vereadora Aline Santos Indicação Nº. 566/2026 de autoria da Senhora Vereadora Aline Lima dos Santos: “Indica ao chefe do Poder Executivo que sejam realizados estudos para a pavimentação, com galeria de águas pluviais, guias e sarjetas, da parte superior da comunidade do Jardim Batista I, cujo acesso se dá pela Rua José Manoel Nicoli, e que",
+     "materia": "INDICAÇÃO 566/2026",
+     "quorum": "Maioria Simples",
+     "placar": "S:14 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "91": "Sim",
+      "75": "Sim",
+      "97": "Sim",
+      "88": "Sim",
+      "83": "Sim",
+      "87": "Sim",
+      "71": "Sim",
+      "67": "Sim",
+      "86": "Sim",
+      "95": "Sim",
+      "72": "Sim",
+      "85": "Sim",
+      "96": "Sim",
+      "92": "Sim"
+     }
+    },
+    {
+     "titulo": "Indicações Nº. 613 e 615/2026 de autoria do Vereador Leo Novais Indicação Nº. 613/2026 de autoria do Senhor Vereador Leonel Augusto de Novais Filho: “Indica ao Poder Executivo a implementação do Programa Embu Verde e Resiliente, bairros que cuidam da água e reciclam, destinado ao mapeamento e à recuperação de pontos críticos ambientais, à ampliação de soluções sustentáveis de drenagem urbana, à pr",
+     "materia": "INDICAÇÃO 613/2026",
+     "quorum": "Maioria Simples",
+     "placar": "S:12 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "71": "Sim",
+      "91": "Sim",
+      "96": "Sim",
+      "87": "Sim",
+      "86": "Sim",
+      "83": "Sim",
+      "92": "Sim",
+      "97": "Sim",
+      "75": "Sim",
+      "72": "Sim",
+      "88": "Sim",
+      "95": "Sim"
+     }
+    },
+    {
+     "titulo": "Indicação Nº. 644/2026 de autoria do Vereador Betinho Indicação Nº. 644/2026 de autoria do Senhor Vereador Leandro de Souza: “Indica ao Chefe do poder executivo municipal, que por meio da Secretaria de Desenvolvimento Social, estude a implantação do Programa ninguém pode ser julgado por suas diﬁculdades, destinado ao atendimento de pessoas em situação de rua e em condições de extrema vulnerabilida",
+     "materia": "INDICAÇÃO 644/2026",
+     "quorum": "Maioria Simples",
+     "placar": "S:11 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "87": "Sim",
+      "71": "Sim",
+      "67": "Sim",
+      "97": "Sim",
+      "83": "Sim",
+      "93": "Sim",
+      "95": "Sim",
+      "88": "Sim",
+      "96": "Sim",
+      "75": "Sim",
+      "85": "Sim"
+     }
+    },
+    {
+     "titulo": "Indicações Nº. 656 e 664/2026 de autoria do Vereador Diego Paixão Indicação Nº. 656/2026 de autoria do Senhor Vereador Diego Lopes da Paixão: “Indica ao Chefe do Poder Executivo Municipal a implantação de cinco, (5) canis, sendo projetado com as cores padrão do munícipio, no Parque do Lago Francisco Rizzo, localizado na Rua Alberto Giosa, 320 CEP: 06803-280, Centro, neste município”; Indicação Nº.",
+     "materia": "INDICAÇÃO 656/2026",
+     "quorum": "Maioria Simples",
+     "placar": "S:14 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "92": "Sim",
+      "83": "Sim",
+      "85": "Sim",
+      "97": "Sim",
+      "71": "Sim",
+      "87": "Sim",
+      "93": "Sim",
+      "88": "Sim",
+      "96": "Sim",
+      "75": "Sim",
+      "72": "Sim",
+      "95": "Sim",
+      "67": "Sim",
+      "91": "Sim"
+     }
+    },
+    {
+     "titulo": "Indicação Nº. 657/2026 de autoria do Vereador Juneca Indicação Nº. 657/2026 de autoria do Senhor Vereador Edivaldo Floriano dos Santos Filho: “Indica ao Chefe do Poder Executivo Municipal que sejam adotadas as providências necessárias para a realização de reforma interna geral da Escola Municipal Professor Amilton Suga Gallego, localizada no bairro Jardim Valo Verde, em Embu das Artes – SP”;",
+     "materia": "INDICAÇÃO 657/2026",
+     "quorum": "Maioria Simples",
+     "placar": "S:11 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "71": "Sim",
+      "86": "Sim",
+      "83": "Sim",
+      "75": "Sim",
+      "95": "Sim",
+      "88": "Sim",
+      "72": "Sim",
+      "97": "Sim",
+      "67": "Sim",
+      "87": "Sim",
+      "92": "Sim"
+     }
+    },
+    {
+     "titulo": "Indicações Nº. 662 e 663/2026 de autoria do Vereador Bobilel Castilho Indicação Nº. 662/2026 de autoria do Senhor Vereador Flávio Pereira Lima: “Indica ao Chefe do Poder Executivo Municipal a realização de estudos de viabilidade técnica e jurídica e adoção das providências necessárias, junto aos setores competentes, visando estabelecer a obrigatoriedade do recolhimento de sofás e colchões usados p",
+     "materia": "INDICAÇÃO 662/2026",
+     "quorum": "Maioria Simples",
+     "placar": "S:15 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "83": "Sim",
+      "93": "Sim",
+      "96": "Sim",
+      "75": "Sim",
+      "67": "Sim",
+      "97": "Sim",
+      "91": "Sim",
+      "86": "Sim",
+      "88": "Sim",
+      "92": "Sim",
+      "71": "Sim",
+      "95": "Sim",
+      "72": "Sim",
+      "87": "Sim",
+      "85": "Sim"
+     }
+    }
+   ],
+   "presenca": {
+    "62": "---",
+    "63": "Presente",
+    "75": "Presente",
+    "67": "Presente",
+    "97": "Presente",
+    "88": "Presente",
+    "91": "Presente",
+    "72": "Presente",
+    "71": "Presente",
+    "92": "Presente",
+    "84": "---",
+    "90": "---",
+    "95": "Presente",
+    "96": "Presente",
+    "85": "Presente",
+    "77": "Presente",
+    "83": "---",
+    "93": "Presente",
+    "87": "Presente",
+    "86": "Presente"
+   },
+   "url_votacao": "https://nopapercloud.cmembu.sp.gov.br/Arquivo/Documents/SES/362/sessao_362_20261125120232212_468e130f.pdf?identificador=30003A005300"
+  },
   {
    "id": "361",
    "titulo": "Ordinária N° 37",
@@ -88692,341 +90000,9 @@
    "titulo": "Ordinária N° 11",
    "data": "2025-04-16",
    "tem_votacao": true,
-   "votacoes": [
-    {
-     "titulo": "ATA 10ª SESSÃO ORDINÁRIA - 07/04/2025",
-     "materia": "",
-     "quorum": "Maioria Simples",
-     "placar": "S:15 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "91": "Sim",
-      "65": "Sim",
-      "92": "Sim",
-      "87": "Sim",
-      "84": "Sim",
-      "63": "Sim",
-      "88": "Sim",
-      "67": "Sim",
-      "85": "Sim",
-      "77": "Sim",
-      "83": "Sim",
-      "90": "Sim",
-      "89": "Sim",
-      "86": "Sim",
-      "93": "Sim"
-     }
-    },
-    {
-     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO PROJETO DE EMENDA À LEI ORGÂNICA Nº. 01/2025",
-     "materia": "EMENDA 01/2025",
-     "quorum": "Maioria Absoluta",
-     "placar": "S:18 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "63": "Sim",
-      "90": "Sim",
-      "89": "Sim",
-      "65": "Sim",
-      "93": "Sim",
-      "84": "Sim",
-      "91": "Sim",
-      "77": "Sim",
-      "72": "Sim",
-      "88": "Sim",
-      "85": "Sim",
-      "87": "Sim",
-      "92": "Sim",
-      "83": "Sim",
-      "86": "Sim",
-      "74": "Sim",
-      "71": "Sim",
-      "67": "Sim"
-     }
-    },
-    {
-     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO PROJETO DE LEI COMPLEMENTAR Nº. 04/2025",
-     "materia": "PROJETO DE LEI COMPLEMENTAR 04/2025",
-     "quorum": "Maioria Absoluta",
-     "placar": "S:18 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "65": "Sim",
-      "71": "Sim",
-      "89": "Sim",
-      "77": "Sim",
-      "86": "Sim",
-      "84": "Sim",
-      "67": "Sim",
-      "83": "Sim",
-      "93": "Sim",
-      "88": "Sim",
-      "63": "Sim",
-      "91": "Sim",
-      "72": "Sim",
-      "87": "Sim",
-      "90": "Sim",
-      "92": "Sim",
-      "85": "Sim",
-      "74": "Sim"
-     }
-    },
-    {
-     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO PROJETO DE LEI COMPLEMENTAR Nº. 05/2025",
-     "materia": "PROJETO DE LEI COMPLEMENTAR 05/2025",
-     "quorum": "Maioria Absoluta",
-     "placar": "S:16 | N:2 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "71": "Sim",
-      "63": "Não",
-      "88": "Sim",
-      "89": "Sim",
-      "67": "Sim",
-      "86": "Sim",
-      "90": "Sim",
-      "72": "Sim",
-      "93": "Não",
-      "84": "Sim",
-      "91": "Sim",
-      "65": "Sim",
-      "83": "Sim",
-      "87": "Sim",
-      "77": "Sim",
-      "92": "Sim",
-      "74": "Sim",
-      "85": "Sim"
-     }
-    },
-    {
-     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO PROJETO DE LEI COMPLEMENTAR Nº. 06/2025",
-     "materia": "PROJETO DE LEI COMPLEMENTAR 06/2025",
-     "quorum": "Maioria Absoluta",
-     "placar": "S:15 | N:2 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "71": "Sim",
-      "89": "Sim",
-      "67": "Sim",
-      "65": "Sim",
-      "83": "Sim",
-      "63": "Não",
-      "72": "Sim",
-      "93": "Não",
-      "92": "Sim",
-      "91": "Sim",
-      "87": "Sim",
-      "77": "Sim",
-      "85": "Sim",
-      "90": "Sim",
-      "74": "Sim",
-      "86": "Sim",
-      "84": "Sim"
-     }
-    },
-    {
-     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO PROJETO DE LEI 51/2025",
-     "materia": "",
-     "quorum": "Maioria Absoluta",
-     "placar": "S:16 | N:2 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "89": "Sim",
-      "83": "Sim",
-      "90": "Sim",
-      "63": "Não",
-      "93": "Não",
-      "65": "Sim",
-      "77": "Sim",
-      "91": "Sim",
-      "71": "Sim",
-      "87": "Sim",
-      "84": "Sim",
-      "72": "Sim",
-      "88": "Sim",
-      "86": "Sim",
-      "67": "Sim",
-      "92": "Sim",
-      "74": "Sim",
-      "85": "Sim"
-     }
-    },
-    {
-     "titulo": "PROJETO DE EMENDA À LEI ORGÂNICA Nº. 01/2025 DE AUTORIA DA MESA DA CÂMARA – 1ª DISCUSSÃO E VOTAÇÃO. Acrescenta o Art. 142-A a Lei Orgânica, que disciplina as emendas parlamentares individuais impositivas ao Projeto de Lei Orçamentária Anual – LOA",
-     "materia": "EMENDA 01/2025",
-     "quorum": "Maioria Absoluta",
-     "placar": "S:12 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "65": "Sim",
-      "86": "Sim",
-      "77": "Sim",
-      "71": "Sim",
-      "89": "Sim",
-      "90": "Sim",
-      "93": "Sim",
-      "91": "Sim",
-      "72": "Sim",
-      "85": "Sim",
-      "83": "Sim",
-      "87": "Sim"
-     }
-    },
-    {
-     "titulo": "PROJETO DE LEI COMPLEMENTAR Nº 04/2025 DE AUTORIA DO PREFEITO HUGO PRADO \"Regulamenta a concessão de subvenções sociais, auxílio e contribuições destinados a entidades sem ﬁns lucrativos decorrentes das emendas individuais impositivas à Lei Orçamentária Anual, e dá outras providências.\"",
-     "materia": "PROJETO DE LEI COMPLEMENTAR 04/2025",
-     "quorum": "Maioria Absoluta",
-     "placar": "S:16 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "63": "Sim",
-      "65": "Sim",
-      "93": "Sim",
-      "88": "Sim",
-      "71": "Sim",
-      "74": "Sim",
-      "85": "Sim",
-      "83": "Sim",
-      "87": "Sim",
-      "89": "Sim",
-      "77": "Sim",
-      "91": "Sim",
-      "86": "Sim",
-      "90": "Sim",
-      "84": "Sim",
-      "72": "Sim"
-     }
-    },
-    {
-     "titulo": "PROJETO DE LEI COMPLEMENTAR Nº 05/2025 DE AUTORIA DO PREFEITO HUGO PRADO \"Cria o Programa de Regularização de Ediﬁcações e dá outras providências.\"",
-     "materia": "PROJETO DE LEI COMPLEMENTAR 05/2025",
-     "quorum": "Maioria Absoluta",
-     "placar": "S:18 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "71": "Sim",
-      "89": "Sim",
-      "65": "Sim",
-      "72": "Sim",
-      "84": "Sim",
-      "90": "Sim",
-      "63": "Sim",
-      "86": "Sim",
-      "67": "Sim",
-      "77": "Sim",
-      "88": "Sim",
-      "93": "Sim",
-      "83": "Sim",
-      "91": "Sim",
-      "74": "Sim",
-      "87": "Sim",
-      "85": "Sim",
-      "92": "Sim"
-     }
-    },
-    {
-     "titulo": "PROJETO DE LEI COMPLEMENTAR Nº 06/2025 DE AUTORIA DO PREFEITO HUGO PRADO \"Altera a estrutura organizacional e administrativa da Prefeitura Municipal da Estância Turística de Embu das Artes e dá outras providências.\"",
-     "materia": "PROJETO DE LEI COMPLEMENTAR 06/2025",
-     "quorum": "Maioria Absoluta",
-     "placar": "S:15 | N:3 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "89": "Sim",
-      "63": "Não",
-      "71": "Sim",
-      "77": "Sim",
-      "86": "Sim",
-      "72": "Sim",
-      "65": "Sim",
-      "67": "Sim",
-      "74": "Sim",
-      "83": "Sim",
-      "90": "Sim",
-      "93": "Não",
-      "92": "Sim",
-      "91": "Sim",
-      "85": "Sim",
-      "87": "Sim",
-      "84": "Sim",
-      "88": "Não"
-     }
-    },
-    {
-     "titulo": "PROJETO DE LEI Nº 51/2025 DE AUTORIA DO PREFEITO HUGO PRADO \"Dispõe sobre alteração da Lei nº 2365 de 17 de dezembro de 2008 e dá outras providências.\"",
-     "materia": "PROJETO DE LEI 51/2025",
-     "quorum": "Maioria Absoluta",
-     "placar": "S:15 | N:2 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "65": "Sim",
-      "83": "Sim",
-      "74": "Sim",
-      "92": "Sim",
-      "89": "Sim",
-      "71": "Sim",
-      "77": "Sim",
-      "85": "Sim",
-      "72": "Sim",
-      "91": "Sim",
-      "63": "Não",
-      "87": "Sim",
-      "86": "Sim",
-      "93": "Não",
-      "90": "Sim",
-      "88": "Sim",
-      "67": "Sim"
-     }
-    },
-    {
-     "titulo": "MOÇÃO DE PESAR N.º 25/2025 DE AUTORIA DA VEREADORA SANDRA MANENTE Moção de Pesar pelo falecimento da Lucília de Rezende, professora da Rede Municipal de Ensino da Cidade de Embu das Artes-SP",
-     "materia": "",
-     "quorum": "Maioria Simples",
-     "placar": "S:18 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "89": "Sim",
-      "71": "Sim",
-      "65": "Sim",
-      "63": "Sim",
-      "77": "Sim",
-      "83": "Sim",
-      "86": "Sim",
-      "74": "Sim",
-      "85": "Sim",
-      "72": "Sim",
-      "90": "Sim",
-      "93": "Sim",
-      "87": "Sim",
-      "92": "Sim",
-      "84": "Sim",
-      "91": "Sim",
-      "67": "Sim",
-      "88": "Sim"
-     }
-    }
-   ],
-   "presenca": {
-    "62": "Presente",
-    "63": "Presente",
-    "65": "Presente",
-    "67": "Presente",
-    "74": "---",
-    "88": "Presente",
-    "91": "---",
-    "72": "Presente",
-    "89": "Presente",
-    "71": "Presente",
-    "92": "Presente",
-    "84": "---",
-    "90": "Presente",
-    "85": "Presente",
-    "77": "Presente",
-    "83": "---",
-    "93": "Presente",
-    "87": "Presente",
-    "86": "Presente"
-   },
-   "url_votacao": "https://nopapercloud.cmembu.sp.gov.br/Arquivo/Documents/SES/292/sessao_292_202504221103313096.pdf?identificador=30003A005300"
+   "votacoes": [],
+   "presenca": {},
+   "url_votacao": "https://nopapercloud.cmembu.sp.gov.br/Arquivo/Documents/SES/292/sessao_292_202504221115473826.pdf?identificador=30003A005300"
   },
   {
    "id": "291",
@@ -92861,21 +93837,21 @@
   }
  ],
  "catot": {
-  "b": 1512,
-  "o": 156,
-  "h": 329,
-  "c": 36,
-  "l": 268
+  "b": 1525,
+  "o": 160,
+  "h": 331,
+  "c": 37,
+  "l": 271
  },
  "tipos": {
-  "Indicação": 1512,
-  "Moção": 194,
-  "Requerimento": 36,
-  "Projeto de Lei": 299,
+  "Indicação": 1525,
+  "Moção": 197,
+  "Requerimento": 37,
+  "Projeto de Lei": 304,
   "Projeto de Lei Complementar": 37,
   "Projeto de Decreto Legislativo": 123,
   "Projeto de Resolução": 21,
-  "Proposta de Emenda à Lei Orgânica": 2,
+  "Proposta de Emenda à Lei Orgânica": 3,
   "Emenda": 15,
   "Veto": 13,
   "Emenda Impositiva 2025-2026": 49
@@ -92918,15 +93894,15 @@
    22
   ],
   [
+   "Jardim Santa Tereza",
+   21
+  ],
+  [
    "Jardim Valo Verde",
    21
   ],
   [
    "Jardim Magali",
-   20
-  ],
-  [
-   "Jardim Santa Tereza",
    20
   ],
   [
@@ -92938,16 +93914,16 @@
    18
   ],
   [
+   "Jardim Pinheiros",
+   18
+  ],
+  [
    "Jardim Independência",
    17
   ],
   [
    "Chácaras Caxingui",
    17
-  ],
-  [
-   "Jardim Pinheiros",
-   16
   ],
   [
    "Jardim São Francisco",
@@ -92990,6 +93966,10 @@
    12
   ],
   [
+   "Jardim Santa Rita",
+   12
+  ],
+  [
    "Jardim São Marcos",
    11
   ],
@@ -93003,10 +93983,6 @@
   ],
   [
    "Jardim Dom José",
-   10
-  ],
-  [
-   "Jardim Santa Rita",
    10
   ],
   [
@@ -93670,11 +94646,11 @@
    ]
   }
  ],
- "n_votacoes": 969,
- "unanimes": 841,
+ "n_votacoes": 989,
+ "unanimes": 866,
  "valores_voto": {
-  "Sim": 13804,
-  "Não": 450,
+  "Sim": 14048,
+  "Não": 439,
   "Absteve": 34
  },
  "sessoes_sem_registro": [
@@ -93701,6 +94677,10 @@
   {
    "data": "2025-04-30",
    "titulo": "Ordinária N° 13"
+  },
+  {
+   "data": "2025-04-16",
+   "titulo": "Ordinária N° 11"
   },
   {
    "data": "2025-02-05",
