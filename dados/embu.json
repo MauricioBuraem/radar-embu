@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-01T15:01-03:00",
+ "gerado_em": "2026-12-02T15:01-03:00",
  "fonte": "https://nopapercloud.cmembu.sp.gov.br/spl/",
  "posse": "2025-01-01",
  "salario": {
@@ -9,9 +9,9 @@
  },
  "cadeiras": 21,
  "temas": {
-  "asf": 264,
+  "asf": 265,
   "agu": 99,
-  "laz": 221,
+  "laz": 222,
   "lim": 51,
   "luz": 87,
   "seg": 40,
@@ -44,10 +44,10 @@
     "c": 19,
     "l": 35
    },
-   "P": 63,
+   "P": 64,
    "F": 7,
-   "sessoes": 70,
-   "sim": 78,
+   "sessoes": 71,
+   "sim": 79,
    "nao": 11,
    "abst": 0,
    "outros_votos": {},
@@ -131,14 +131,34 @@
     "l": 36,
     "o": 40
    },
-   "P": 63,
+   "P": 64,
    "F": 5,
-   "sessoes": 68,
-   "sim": 310,
-   "nao": 48,
+   "sessoes": 69,
+   "sim": 316,
+   "nao": 52,
    "abst": 6,
    "outros_votos": {},
    "naos": [
+    {
+     "data": "2026-12-02",
+     "titulo": "Requerimento de Urgência Especial ao Projeto de Lei Complementar Nº. 11/2026",
+     "voto": "nao"
+    },
+    {
+     "data": "2026-12-02",
+     "titulo": "Projeto de Lei Complementar Nº. 8/2026 de autoria do Prefeito “Dispõe sobre estimativa da receita e ﬁxação da despesa do município para o exercício ﬁnanceiro de 2027”",
+     "voto": "nao"
+    },
+    {
+     "data": "2026-12-02",
+     "titulo": "Projeto de Lei Complementar Nº. 11/2026 de autoria do Prefeito Hugo Prado Autoriza o Poder Executivo a criar e suplementar elementos de despesa, com as correspondentes fontes de recurso no Orçamento-Programa do exercício ﬁnanceiro de 2026 e dá providências correlatas",
+     "voto": "nao"
+    },
+    {
+     "data": "2026-12-02",
+     "titulo": "Projeto de Lei Nº. 153/2026 de autoria dos Vereadores João Paulo e Marcio Kleison “Estabelece diretrizes para a utilização de espaços esportivos públicos municipais em campeonatos particulares e para a conservação dos locais utilizados”",
+     "voto": "nao"
+    },
     {
      "data": "2026-11-18",
      "titulo": "Projeto de Lei Complementar Nº. 9/2026 de autoria do Prefeito Hugo Prado Altera a Lei Complementar nº 138, de 12 de março de 2010, que dispõe sobre a Reestruturação do Fundo de Previdência Social do Município de Embu das Artes – EMBUPREV e dá outras providências",
@@ -455,18 +475,18 @@
    "mesa_ultima": "",
    "mesa_fim": "",
    "chave": "aline santos",
-   "em_exercicio": false,
+   "em_exercicio": true,
    "cat": {
     "b": 115,
-    "o": 24,
+    "o": 26,
     "h": 26,
     "c": 1,
     "l": 11
    },
-   "P": 45,
+   "P": 46,
    "F": 0,
-   "sessoes": 45,
-   "sim": 501,
+   "sessoes": 46,
+   "sim": 517,
    "nao": 13,
    "abst": 1,
    "outros_votos": {},
@@ -564,10 +584,10 @@
     "l": 5,
     "o": 3
    },
-   "P": 52,
+   "P": 53,
    "F": 0,
-   "sessoes": 52,
-   "sim": 545,
+   "sessoes": 53,
+   "sim": 563,
    "nao": 22,
    "abst": 0,
    "outros_votos": {},
@@ -698,7 +718,7 @@
    "mesa_ultima": "Suplente",
    "mesa_fim": "2026-01-31",
    "chave": "bobilel castilho",
-   "em_exercicio": true,
+   "em_exercicio": false,
    "cat": {
     "b": 112,
     "h": 17,
@@ -801,10 +821,10 @@
     "h": 7,
     "l": 1
    },
-   "P": 16,
+   "P": 17,
    "F": 0,
-   "sessoes": 16,
-   "sim": 245,
+   "sessoes": 17,
+   "sim": 264,
    "nao": 0,
    "abst": 0,
    "outros_votos": {},
@@ -824,7 +844,7 @@
    "mesa_ultima": "Vice-Presidente",
    "mesa_fim": "2026-01-31",
    "chave": "diego paixao",
-   "em_exercicio": true,
+   "em_exercicio": false,
    "cat": {
     "b": 137,
     "h": 10,
@@ -916,7 +936,7 @@
    "mesa_ultima": "2º Secretário",
    "mesa_fim": "2026-01-31",
    "chave": "gideon junior",
-   "em_exercicio": true,
+   "em_exercicio": false,
    "cat": {
     "b": 136,
     "h": 30,
@@ -1020,10 +1040,10 @@
     "l": 3,
     "o": 2
    },
-   "P": 63,
+   "P": 64,
    "F": 0,
-   "sessoes": 63,
-   "sim": 753,
+   "sessoes": 64,
+   "sim": 772,
    "nao": 18,
    "abst": 0,
    "outros_votos": {},
@@ -1142,10 +1162,10 @@
     "c": 20,
     "l": 32
    },
-   "P": 70,
+   "P": 71,
    "F": 0,
-   "sessoes": 70,
-   "sim": 783,
+   "sessoes": 71,
+   "sim": 802,
    "nao": 11,
    "abst": 0,
    "outros_votos": {},
@@ -1223,15 +1243,15 @@
    "chave": "joao paulo costa",
    "em_exercicio": true,
    "cat": {
-    "b": 103,
+    "b": 105,
     "h": 15,
     "l": 13,
     "o": 2
    },
-   "P": 54,
+   "P": 55,
    "F": 2,
-   "sessoes": 56,
-   "sim": 578,
+   "sessoes": 57,
+   "sim": 597,
    "nao": 20,
    "abst": 0,
    "outros_votos": {},
@@ -1352,7 +1372,7 @@
    "mesa_ultima": "",
    "mesa_fim": "",
    "chave": "juneca",
-   "em_exercicio": true,
+   "em_exercicio": false,
    "cat": {
     "b": 132,
     "h": 16,
@@ -1452,10 +1472,10 @@
     "c": 19,
     "l": 47
    },
-   "P": 65,
+   "P": 66,
    "F": 0,
-   "sessoes": 65,
-   "sim": 735,
+   "sessoes": 66,
+   "sim": 750,
    "nao": 12,
    "abst": 0,
    "outros_votos": {},
@@ -1543,10 +1563,10 @@
     "h": 4,
     "o": 2
    },
-   "P": 58,
+   "P": 59,
    "F": 0,
-   "sessoes": 58,
-   "sim": 708,
+   "sessoes": 59,
+   "sim": 727,
    "nao": 0,
    "abst": 1,
    "outros_votos": {},
@@ -1579,10 +1599,10 @@
     "h": 2,
     "l": 1
    },
-   "P": 16,
+   "P": 17,
    "F": 0,
-   "sessoes": 16,
-   "sim": 212,
+   "sessoes": 17,
+   "sim": 230,
    "nao": 0,
    "abst": 0,
    "outros_votos": {},
@@ -1610,10 +1630,10 @@
     "l": 27,
     "o": 1
    },
-   "P": 36,
+   "P": 37,
    "F": 0,
-   "sessoes": 36,
-   "sim": 296,
+   "sessoes": 37,
+   "sim": 315,
    "nao": 12,
    "abst": 0,
    "outros_votos": {},
@@ -1694,7 +1714,7 @@
    "mesa_ultima": "",
    "mesa_fim": "",
    "chave": "rochinha",
-   "em_exercicio": true,
+   "em_exercicio": false,
    "cat": {
     "b": 340,
     "h": 46,
@@ -1858,16 +1878,16 @@
    "chave": "sandra manente",
    "em_exercicio": true,
    "cat": {
-    "b": 85,
+    "b": 86,
     "h": 35,
     "o": 8,
     "c": 1,
     "l": 32
    },
-   "P": 65,
+   "P": 66,
    "F": 0,
-   "sessoes": 65,
-   "sim": 762,
+   "sessoes": 66,
+   "sim": 781,
    "nao": 29,
    "abst": 2,
    "outros_votos": {},
@@ -2051,10 +2071,10 @@
     "c": 2,
     "l": 40
    },
-   "P": 60,
+   "P": 61,
    "F": 0,
-   "sessoes": 60,
-   "sim": 725,
+   "sessoes": 61,
+   "sim": 743,
    "nao": 30,
    "abst": 4,
    "outros_votos": {},
@@ -2245,7 +2265,7 @@
    "mesa_ultima": "",
    "mesa_fim": "",
    "chave": "ze do piscinao",
-   "em_exercicio": true,
+   "em_exercicio": false,
    "cat": {
     "b": 38,
     "h": 19,
@@ -2909,14 +2929,39 @@
     "c": 22,
     "l": 30
    },
-   "P": 64,
+   "P": 65,
    "F": 0,
-   "sessoes": 64,
-   "sim": 683,
-   "nao": 52,
+   "sessoes": 65,
+   "sim": 693,
+   "nao": 57,
    "abst": 16,
    "outros_votos": {},
    "naos": [
+    {
+     "data": "2026-12-02",
+     "titulo": "Requerimento de Urgência Especial ao Projeto de Lei Complementar Nº. 11/2026",
+     "voto": "nao"
+    },
+    {
+     "data": "2026-12-02",
+     "titulo": "Requerimento de Urgência Especial ao Projeto de Lei Complementar Nº. 12/2026",
+     "voto": "nao"
+    },
+    {
+     "data": "2026-12-02",
+     "titulo": "Projeto de Lei Complementar Nº. 8/2026 de autoria do Prefeito “Dispõe sobre estimativa da receita e ﬁxação da despesa do município para o exercício ﬁnanceiro de 2027”",
+     "voto": "nao"
+    },
+    {
+     "data": "2026-12-02",
+     "titulo": "Projeto de Lei Complementar Nº. 11/2026 de autoria do Prefeito Hugo Prado Autoriza o Poder Executivo a criar e suplementar elementos de despesa, com as correspondentes fontes de recurso no Orçamento-Programa do exercício ﬁnanceiro de 2026 e dá providências correlatas",
+     "voto": "nao"
+    },
+    {
+     "data": "2026-12-02",
+     "titulo": "Projeto de Lei Complementar Nº. 12/2026 de autoria do Prefeito Hugo Prado",
+     "voto": "nao"
+    },
     {
      "data": "2026-11-18",
      "titulo": "Requerimento de Urgência Especial ao Projeto de Lei Complementar Nº. 9/2026",
@@ -39254,6 +39299,89 @@
    ]
   },
   {
+   "id": "34592",
+   "processo": "2702",
+   "tipo": "Indicação",
+   "numero": "718",
+   "ano": "2026",
+   "ementa": "O vereador João Paulo (Rabada), no uso das atribuições que lhe conferem o artigo 133 § 1º e 2º do Regimento Interno, INDICA ao Chefe do Poder Executivo Municipal que sejam efetuados estudos para realização de recapeamento asfáltico em toda extensão da Rua Três Marias, Jardim do Colégio, Embu das Artes.",
+   "protocolo": "2873",
+   "autores": [
+    "João Paulo Costa"
+   ],
+   "data": "2026-12-02",
+   "fase": "Verificação da Propositura",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 718/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34592",
+   "grupo": "b",
+   "tema": "asf",
+   "ruas": [
+    "Rua Três Marias"
+   ],
+   "bairros": [
+    "Jardim do Colégio"
+   ],
+   "vereadores": [
+    "92"
+   ]
+  },
+  {
+   "id": "34586",
+   "processo": "2696",
+   "tipo": "Indicação",
+   "numero": "717",
+   "ano": "2026",
+   "ementa": "Indica ao Poder Executivo Municipal o encaminhamento de Projeto de Lei que institui o “Disque Autismo – Embu das Artes”, destinado ao recebimento de denúncias de violações dos direitos das pessoas com Transtorno do Espectro Autista (TEA) e à orientação de seus familiares, conforme minuta anexa.",
+   "protocolo": "2867",
+   "autores": [
+    "Sandra Manente"
+   ],
+   "data": "2026-12-02",
+   "fase": "Verificação da Propositura",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 717/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34586",
+   "grupo": "b",
+   "tema": "",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "85"
+   ]
+  },
+  {
+   "id": "34577",
+   "processo": "2695",
+   "tipo": "Indicação",
+   "numero": "716",
+   "ano": "2026",
+   "ementa": "O vereador João Paulo (Rabada), no uso das atribuições que lhe conferem o artigo 132 § 1º e 2º do Regimento Interno, INDICA ao Chefe do Poder Executivo Municipal que seja realizada a reforma do escadão localizado entre a Rua Xavantes e Rua Araci, ao lado do nº 146, Parque Pirajussara, no Município de Embu das Artes.",
+   "protocolo": "2866",
+   "autores": [
+    "João Paulo Costa"
+   ],
+   "data": "2026-12-02",
+   "fase": "Verificação da Propositura",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 716/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34577",
+   "grupo": "b",
+   "tema": "laz",
+   "ruas": [
+    "Rua Xavantes e Rua Araci"
+   ],
+   "bairros": [
+    "Parque Pirajussara"
+   ],
+   "vereadores": [
+    "92"
+   ]
+  },
+  {
    "id": "34540",
    "processo": "2655",
    "tipo": "Indicação",
@@ -59141,6 +59269,56 @@
    ]
   },
   {
+   "id": "34590",
+   "processo": "2701",
+   "tipo": "Moção",
+   "numero": "100",
+   "ano": "2026",
+   "ementa": "Moção de Apoio à luta do Vereador Thammy Miranda (PSD-SP) pela efetivação dos direitos das pessoas com fibromialgia, e reforço ao compromisso desta Casa com a causa no âmbito do Município de Embu das Artes.",
+   "protocolo": "2872",
+   "autores": [
+    "Aline Santos"
+   ],
+   "data": "2026-12-02",
+   "fase": "Verificação da Propositura",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Moção 100/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34590",
+   "grupo": "o",
+   "tema": "",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "66"
+   ]
+  },
+  {
+   "id": "34561",
+   "processo": "2684",
+   "tipo": "Moção",
+   "numero": "99",
+   "ano": "2026",
+   "ementa": "Moção de Repúdio ao crime de cárcere privado e tortura praticado contra a servidora municipal Valquíria Oliveira, em Baixo Guandu (ES), e exigência de punição exemplar ao responsável, além de fortalecimento das políticas de proteção às mulheres.",
+   "protocolo": "2854",
+   "autores": [
+    "Aline Santos"
+   ],
+   "data": "2026-12-01",
+   "fase": "Verificação da Propositura",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Moção 99/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34561",
+   "grupo": "o",
+   "tema": "",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "66"
+   ]
+  },
+  {
    "id": "34558",
    "processo": "2668",
    "tipo": "Moção",
@@ -63383,6 +63561,29 @@
    ]
   },
   {
+   "id": "34582",
+   "processo": "2690",
+   "tipo": "Projeto de Lei",
+   "numero": "165",
+   "ano": "2026",
+   "ementa": "Institui o benefício da falta abonada natalícia do servidor público do Município de Embu das Artes.",
+   "protocolo": "2861",
+   "autores": [
+    "Hugo Prado"
+   ],
+   "data": "2026-12-02",
+   "fase": "Verificação da Propositura",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Projeto de Lei 165/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34582",
+   "grupo": "l",
+   "tema": "",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": []
+  },
+  {
    "id": "34554",
    "processo": "2667",
    "tipo": "Projeto de Lei",
@@ -67509,6 +67710,52 @@
    ]
   },
   {
+   "id": "34581",
+   "processo": "2689",
+   "tipo": "Projeto de Lei Complementar",
+   "numero": "12",
+   "ano": "2026",
+   "ementa": "“Cria o Programa de Regularização de Edificações e dá outras providências.",
+   "protocolo": "2860",
+   "autores": [
+    "Hugo Prado"
+   ],
+   "data": "2026-12-02",
+   "fase": "Verificação da Propositura",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Projeto de Lei Complementar 12/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34581",
+   "grupo": "l",
+   "tema": "",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": []
+  },
+  {
+   "id": "34580",
+   "processo": "2688",
+   "tipo": "Projeto de Lei Complementar",
+   "numero": "11",
+   "ano": "2026",
+   "ementa": "Autoriza o Poder Executivo a criar e suplementar elementos de despesa, com as correspondentes fontes de recurso no Orçamento-Programa do exercício financeiro de 2026 e dá providências correlatas.",
+   "protocolo": "2859",
+   "autores": [
+    "Hugo Prado"
+   ],
+   "data": "2026-12-02",
+   "fase": "Verificação da Propositura",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Projeto de Lei Complementar 11/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34580",
+   "grupo": "l",
+   "tema": "",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": []
+  },
+  {
    "id": "34395",
    "processo": "2511",
    "tipo": "Projeto de Lei Complementar",
@@ -68151,6 +68398,447 @@
   }
  ],
  "sessoes": [
+  {
+   "id": "363",
+   "titulo": "Ordinária N° 39",
+   "data": "2026-12-02",
+   "tem_votacao": true,
+   "votacoes": [
+    {
+     "titulo": "ATA DA 38ª SESSÃO ORDINÁRIA – 25/11/2026",
+     "materia": "",
+     "quorum": "Maioria Simples",
+     "placar": "S:12 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "87": "Sim",
+      "85": "Sim",
+      "66": "Sim",
+      "71": "Sim",
+      "72": "Sim",
+      "75": "Sim",
+      "95": "Sim",
+      "96": "Sim",
+      "97": "Sim",
+      "92": "Sim",
+      "77": "Sim",
+      "90": "Sim"
+     }
+    },
+    {
+     "titulo": "Requerimento de Urgência Especial ao Projeto de Lei Complementar Nº. 11/2026",
+     "materia": "PROJETO DE LEI COMPLEMENTAR 11/2026",
+     "quorum": "Maioria Absoluta",
+     "placar": "S:12 | N:2 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "87": "Sim",
+      "71": "Sim",
+      "77": "Sim",
+      "75": "Sim",
+      "63": "Não",
+      "93": "Não",
+      "85": "Sim",
+      "90": "Sim",
+      "95": "Sim",
+      "72": "Sim",
+      "92": "Sim",
+      "97": "Sim",
+      "66": "Sim",
+      "96": "Sim"
+     }
+    },
+    {
+     "titulo": "Requerimento de Urgência Especial ao Projeto de Lei Complementar Nº. 12/2026",
+     "materia": "PROJETO DE LEI COMPLEMENTAR 12/2026",
+     "quorum": "Maioria Absoluta",
+     "placar": "S:12 | N:1 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "85": "Sim",
+      "75": "Sim",
+      "87": "Sim",
+      "97": "Sim",
+      "93": "Não",
+      "72": "Sim",
+      "96": "Sim",
+      "71": "Sim",
+      "92": "Sim",
+      "77": "Sim",
+      "95": "Sim",
+      "66": "Sim",
+      "90": "Sim"
+     }
+    },
+    {
+     "titulo": "Requerimento de Urgência Especial ao Projeto de Lei Nº. 164/2026",
+     "materia": "REQUERIMENTO 164/2026",
+     "quorum": "Maioria Absoluta",
+     "placar": "S:14 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "87": "Sim",
+      "85": "Sim",
+      "97": "Sim",
+      "75": "Sim",
+      "66": "Sim",
+      "95": "Sim",
+      "72": "Sim",
+      "92": "Sim",
+      "77": "Sim",
+      "90": "Sim",
+      "96": "Sim",
+      "63": "Sim",
+      "71": "Sim",
+      "93": "Sim"
+     }
+    },
+    {
+     "titulo": "Requerimento de Urgência Especial ao Projeto de Lei Nº. 165/2026",
+     "materia": "REQUERIMENTO 165/2026",
+     "quorum": "Maioria Absoluta",
+     "placar": "S:14 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "85": "Sim",
+      "75": "Sim",
+      "87": "Sim",
+      "72": "Sim",
+      "77": "Sim",
+      "63": "Sim",
+      "66": "Sim",
+      "95": "Sim",
+      "90": "Sim",
+      "96": "Sim",
+      "92": "Sim",
+      "71": "Sim",
+      "97": "Sim",
+      "93": "Sim"
+     }
+    },
+    {
+     "titulo": "Projeto de Lei Complementar Nº. 8/2026 de autoria do Prefeito “Dispõe sobre estimativa da receita e ﬁxação da despesa do município para o exercício ﬁnanceiro de 2027”",
+     "materia": "PROJETO DE LEI COMPLEMENTAR 8/2026",
+     "quorum": "Maioria Absoluta",
+     "placar": "S:13 | N:2 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "75": "Sim",
+      "87": "Sim",
+      "93": "Não",
+      "66": "Sim",
+      "97": "Sim",
+      "85": "Sim",
+      "72": "Sim",
+      "96": "Sim",
+      "92": "Sim",
+      "71": "Sim",
+      "77": "Sim",
+      "95": "Sim",
+      "90": "Sim",
+      "62": "Sim",
+      "63": "Não"
+     }
+    },
+    {
+     "titulo": "Projeto de Lei Complementar Nº. 11/2026 de autoria do Prefeito Hugo Prado Autoriza o Poder Executivo a criar e suplementar elementos de despesa, com as correspondentes fontes de recurso no Orçamento-Programa do exercício ﬁnanceiro de 2026 e dá providências correlatas",
+     "materia": "PROJETO DE LEI COMPLEMENTAR 11/2026",
+     "quorum": "Maioria Absoluta",
+     "placar": "S:11 | N:2 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "75": "Sim",
+      "85": "Sim",
+      "97": "Sim",
+      "92": "Sim",
+      "77": "Sim",
+      "72": "Sim",
+      "66": "Sim",
+      "63": "Não",
+      "96": "Sim",
+      "95": "Sim",
+      "71": "Sim",
+      "90": "Sim",
+      "93": "Não"
+     }
+    },
+    {
+     "titulo": "Projeto de Lei Complementar Nº. 12/2026 de autoria do Prefeito Hugo Prado",
+     "materia": "PROJETO DE LEI COMPLEMENTAR 12/2026",
+     "quorum": "Maioria Absoluta",
+     "placar": "S:13 | N:1 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "75": "Sim",
+      "77": "Sim",
+      "92": "Sim",
+      "87": "Sim",
+      "93": "Não",
+      "97": "Sim",
+      "72": "Sim",
+      "90": "Sim",
+      "63": "Sim",
+      "95": "Sim",
+      "96": "Sim",
+      "66": "Sim",
+      "71": "Sim",
+      "85": "Sim"
+     }
+    },
+    {
+     "titulo": "Projeto de Lei Nº. 164/2026 de autoria da Vereadora Sandra Manente Estabelece diretrizes para a orientação e a comunicação de violações dos direitos das pessoas com Transtorno do Espectro Autista (TEA), denominadas “Disque Autismo – Embu das Artes",
+     "materia": "PROJETO DE LEI 164/2026",
+     "quorum": "Maioria Absoluta",
+     "placar": "S:14 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "93": "Sim",
+      "92": "Sim",
+      "85": "Sim",
+      "77": "Sim",
+      "63": "Sim",
+      "97": "Sim",
+      "72": "Sim",
+      "90": "Sim",
+      "96": "Sim",
+      "75": "Sim",
+      "66": "Sim",
+      "87": "Sim",
+      "71": "Sim",
+      "95": "Sim"
+     }
+    },
+    {
+     "titulo": "Projeto de Lei Nº. 165/2026 de autoria do Prefeito Hugo Prado Institui o benefício da falta abonada natalícia do servidor público do Município de Embu das Artes",
+     "materia": "PROJETO DE LEI 165/2026",
+     "quorum": "Maioria Absoluta",
+     "placar": "S:14 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "77": "Sim",
+      "85": "Sim",
+      "75": "Sim",
+      "87": "Sim",
+      "63": "Sim",
+      "92": "Sim",
+      "66": "Sim",
+      "72": "Sim",
+      "97": "Sim",
+      "93": "Sim",
+      "90": "Sim",
+      "96": "Sim",
+      "95": "Sim",
+      "71": "Sim"
+     }
+    },
+    {
+     "titulo": "Projeto de Lei Nº. 153/2026 de autoria dos Vereadores João Paulo e Marcio Kleison “Estabelece diretrizes para a utilização de espaços esportivos públicos municipais em campeonatos particulares e para a conservação dos locais utilizados”",
+     "materia": "PROJETO DE LEI 153/2026",
+     "quorum": "Maioria Simples",
+     "placar": "S:12 | N:1 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "85": "Sim",
+      "77": "Sim",
+      "97": "Sim",
+      "95": "Sim",
+      "90": "Sim",
+      "63": "Não",
+      "92": "Sim",
+      "72": "Sim",
+      "96": "Sim",
+      "71": "Sim",
+      "75": "Sim",
+      "87": "Sim",
+      "66": "Sim"
+     }
+    },
+    {
+     "titulo": "Projeto de Lei Nº. 158/2026 de autoria do Vereador Bulhões “Dispõe sobre a denominação de equipamento público e dá outras providências” - Quadra Society \"Roberto Belisario”",
+     "materia": "PROJETO DE LEI 158/2026",
+     "quorum": "Maioria Simples",
+     "placar": "S:12 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "75": "Sim",
+      "92": "Sim",
+      "85": "Sim",
+      "72": "Sim",
+      "71": "Sim",
+      "66": "Sim",
+      "97": "Sim",
+      "95": "Sim",
+      "96": "Sim",
+      "87": "Sim",
+      "90": "Sim",
+      "77": "Sim"
+     }
+    },
+    {
+     "titulo": "Projeto de Lei Nº. 159/2026 de autoria da Vereadora Vanessa da Saúde “Institui no calendário oﬁcial de eventos do município de Embu das Artes o dia municipal da conquista do voto feminino, a ser comemorado anualmente em 24 de fevereiro, e dá outras providências”",
+     "materia": "PROJETO DE LEI 159/2026",
+     "quorum": "Maioria Simples",
+     "placar": "S:14 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "93": "Sim",
+      "75": "Sim",
+      "90": "Sim",
+      "72": "Sim",
+      "87": "Sim",
+      "97": "Sim",
+      "96": "Sim",
+      "85": "Sim",
+      "77": "Sim",
+      "95": "Sim",
+      "92": "Sim",
+      "71": "Sim",
+      "63": "Sim",
+      "66": "Sim"
+     }
+    },
+    {
+     "titulo": "Moções de Repúdio Nº. 96 e 99/2026 de autoria da Vereadora Aline Santos Moção Nº. 96/2026: “Moção de Repúdio a quaisquer atos de violência sexual contra crianças e adolescentes, em face das notícias veiculadas sobre suposta conduta de professor de inglês em escola municipal de Taboão da Serra, e apelo às autoridades competentes para apuração rigorosa dos fatos, com preservação das vítimas e observ",
+     "materia": "MOÇÃO 96/2026",
+     "quorum": "Maioria Simples",
+     "placar": "S:13 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "75": "Sim",
+      "95": "Sim",
+      "87": "Sim",
+      "97": "Sim",
+      "92": "Sim",
+      "90": "Sim",
+      "96": "Sim",
+      "72": "Sim",
+      "66": "Sim",
+      "77": "Sim",
+      "93": "Sim",
+      "85": "Sim",
+      "71": "Sim"
+     }
+    },
+    {
+     "titulo": "Moção de Apelo Nº. 97/2026 de autoria do Vereador Rochinha MOÇÃO DE APELO à Companhia de Saneamento Básico do Estado de São Paulo (SABESP), para que sejam adotadas medidas urgentes visando à resolução dos problemas ocasionados por suas obras na Avenida Indústria Paulista, Rua Metalurgia e Rua Tinturaria, nos bairros Chácaras Santa Maria e Jardim Ferreira (conhecidos como Jardim Santa Rita)",
+     "materia": "MOÇÃO 97/2026",
+     "quorum": "Maioria Simples",
+     "placar": "S:11 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "97": "Sim",
+      "87": "Sim",
+      "77": "Sim",
+      "95": "Sim",
+      "72": "Sim",
+      "93": "Sim",
+      "92": "Sim",
+      "96": "Sim",
+      "66": "Sim",
+      "85": "Sim",
+      "71": "Sim"
+     }
+    },
+    {
+     "titulo": "Moção de Apelo Nº. 98/2026 de autoria do Vereador Abel Arantes Manifesta veemente APELO ao Ministério da Justiça e Segurança Pública (MJSP), à Polícia Rodoviária Federal (PRF), ao Ministério dos Transportes, ao Governo do Estado de São Paulo e à Agência Nacional de Transportes Terrestres (ANTT), para que adotem providências urgentes e coordenadas de recuperação asfáltica emergencial, ﬁscalização c",
+     "materia": "MOÇÃO 98/2026",
+     "quorum": "Maioria Simples",
+     "placar": "S:13 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "77": "Sim",
+      "87": "Sim",
+      "75": "Sim",
+      "96": "Sim",
+      "85": "Sim",
+      "97": "Sim",
+      "90": "Sim",
+      "92": "Sim",
+      "72": "Sim",
+      "93": "Sim",
+      "95": "Sim",
+      "66": "Sim",
+      "71": "Sim"
+     }
+    },
+    {
+     "titulo": "Indicações Nº. 634, 636, 648 e 649/2026 de autoria do Vereador Rochinha Indicação Nº. 634/2026 de autoria do Senhor Vereador Reginaldo Rocha Santana: “Indica ao Excelentíssimo Senhor Prefeito de Embu das Artes que solicite aos setores competentes a realização de estudos visando à adoção de medidas de ﬁscalização para garantir que os motoristas dos ônibus municipais cumpram a parada obrigatória nos",
+     "materia": "INDICAÇÃO 634/2026",
+     "quorum": "Maioria Simples",
+     "placar": "S:11 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "93": "Sim",
+      "87": "Sim",
+      "95": "Sim",
+      "75": "Sim",
+      "97": "Sim",
+      "77": "Sim",
+      "71": "Sim",
+      "96": "Sim",
+      "85": "Sim",
+      "92": "Sim",
+      "72": "Sim"
+     }
+    },
+    {
+     "titulo": "Indicações Nº. 676, 691 e 694/2026 de autoria da Vereadora Vanessa da Saúde Indicação Nº. 676/2026 de autoria da Senhora Vereadora Vanessa Isabel Teodoro da Silva: “Indica ao Chefe do Poder Executivo Municipal a realização de estudos visando ao desenvolvimento e à implantação do Protocolo Municipal de Identiﬁcação, Prevenção Sanitária e Atendimento Emergencial para crianças com alergias alimentare",
+     "materia": "INDICAÇÃO 676/2026",
+     "quorum": "Maioria Simples",
+     "placar": "S:10 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "87": "Sim",
+      "77": "Sim",
+      "97": "Sim",
+      "95": "Sim",
+      "71": "Sim",
+      "85": "Sim",
+      "93": "Sim",
+      "75": "Sim",
+      "72": "Sim",
+      "92": "Sim"
+     }
+    },
+    {
+     "titulo": "Indicações Nº. 689 e 690/2026 de autoria do Vereador Diego Paixão Indicação Nº. 689/2026 de autoria do Senhor Vereador Diego Lopes da Paixão: “Indica ao Chefe do Poder Executivo Municipal a reforma geral da Base da Polícia Comunitária Militar localizada na Rua Largo 21 de Abril, no 30 (Praça das Artes), Centro, neste município”; Indicação Nº. 690/2026 de autoria do Senhor Vereador Diego Lopes da P",
+     "materia": "INDICAÇÃO 689/2026",
+     "quorum": "Maioria Simples",
+     "placar": "S:10 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "87": "Sim",
+      "75": "Sim",
+      "97": "Sim",
+      "71": "Sim",
+      "77": "Sim",
+      "72": "Sim",
+      "85": "Sim",
+      "92": "Sim",
+      "96": "Sim",
+      "95": "Sim"
+     }
+    }
+   ],
+   "presenca": {
+    "62": "Presente",
+    "63": "Presente",
+    "66": "Presente",
+    "75": "Presente",
+    "97": "---",
+    "72": "Presente",
+    "71": "Presente",
+    "92": "Presente",
+    "90": "Presente",
+    "95": "Presente",
+    "96": "Presente",
+    "85": "---",
+    "77": "---",
+    "93": "Presente",
+    "87": "Presente"
+   },
+   "url_votacao": "https://nopapercloud.cmembu.sp.gov.br/Arquivo/Documents/SES/363/sessao_363_20261202130926157_458d651c.pdf?identificador=30003A005300"
+  },
   {
    "id": "362",
    "titulo": "Ordinária N° 38",
@@ -93837,18 +94525,18 @@
   }
  ],
  "catot": {
-  "b": 1525,
-  "o": 160,
+  "b": 1528,
+  "o": 162,
   "h": 331,
   "c": 37,
-  "l": 271
+  "l": 274
  },
  "tipos": {
-  "Indicação": 1525,
-  "Moção": 197,
+  "Indicação": 1528,
+  "Moção": 199,
   "Requerimento": 37,
-  "Projeto de Lei": 304,
-  "Projeto de Lei Complementar": 37,
+  "Projeto de Lei": 305,
+  "Projeto de Lei Complementar": 39,
   "Projeto de Decreto Legislativo": 123,
   "Projeto de Resolução": 21,
   "Proposta de Emenda à Lei Orgânica": 3,
@@ -93871,11 +94559,11 @@
   ],
   [
    "Jardim do Colégio",
-   36
+   37
   ],
   [
    "Parque Pirajussara",
-   30
+   31
   ],
   [
    "Jardim São Luiz",
@@ -94646,11 +95334,11 @@
    ]
   }
  ],
- "n_votacoes": 989,
- "unanimes": 866,
+ "n_votacoes": 1008,
+ "unanimes": 879,
  "valores_voto": {
-  "Sim": 14048,
-  "Não": 439,
+  "Sim": 14283,
+  "Não": 448,
   "Absteve": 34
  },
  "sessoes_sem_registro": [
@@ -94688,7 +95376,7 @@
   }
  ],
  "autores_sem_vereador": {
-  "Hugo Prado": 30,
+  "Hugo Prado": 33,
   "PREFEITO MUNICIPAL": 26,
   "GILBERTO MAXIMILIANO CERCOVENICO FERREIRA": 12,
   "Hugo do Prado Santos": 8,
