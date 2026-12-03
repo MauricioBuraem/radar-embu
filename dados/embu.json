@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02T15:01-03:00",
+ "gerado_em": "2026-12-03T15:01-03:00",
  "fonte": "https://nopapercloud.cmembu.sp.gov.br/spl/",
  "posse": "2025-01-01",
  "salario": {
@@ -9,15 +9,15 @@
  },
  "cadeiras": 21,
  "temas": {
-  "asf": 265,
+  "asf": 266,
   "agu": 99,
-  "laz": 222,
+  "laz": 223,
   "lim": 51,
   "luz": 87,
-  "seg": 40,
+  "seg": 41,
   "sau": 193,
   "bus": 45,
-  "edu": 108,
+  "edu": 109,
   "tra": 71,
   "cal": 26
  },
@@ -817,7 +817,7 @@
    "chave": "bulhoes do embu",
    "em_exercicio": true,
    "cat": {
-    "b": 17,
+    "b": 18,
     "h": 7,
     "l": 1
    },
@@ -1156,7 +1156,7 @@
    "chave": "indio silva",
    "em_exercicio": true,
    "cat": {
-    "b": 66,
+    "b": 67,
     "h": 27,
     "o": 24,
     "c": 20,
@@ -1374,7 +1374,7 @@
    "chave": "juneca",
    "em_exercicio": false,
    "cat": {
-    "b": 132,
+    "b": 133,
     "h": 16,
     "c": 21,
     "l": 25,
@@ -1716,7 +1716,7 @@
    "chave": "rochinha",
    "em_exercicio": false,
    "cat": {
-    "b": 340,
+    "b": 343,
     "h": 46,
     "o": 9,
     "c": 2,
@@ -39299,6 +39299,162 @@
    ]
   },
   {
+   "id": "34603",
+   "processo": "2717",
+   "tipo": "Indicação",
+   "numero": "724",
+   "ano": "2026",
+   "ementa": "O Vereador Índio Silva, no uso das atribuições que lhe conferem o artigo 132 do Regimento Interno, INDICA ao Chefe do Poder Executivo Municipal a implantação de uma base móvel da Guarda Civil Municipal (GCM) na Praça da Paz localizada na Rua Augusto de Almeida Batista — Jardim São Marcos.",
+   "protocolo": "2888",
+   "autores": [
+    "Índio Silva"
+   ],
+   "data": "2026-12-03",
+   "fase": "Verificar Duplicidade",
+   "setor": "Gabinete Vereador Índio Silva",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 724/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34603",
+   "grupo": "b",
+   "tema": "laz",
+   "ruas": [
+    "Praça da Paz Localizada Na Rua Augusto de Almeida Batista — Jardim São Marcos"
+   ],
+   "bairros": [],
+   "vereadores": [
+    "71"
+   ]
+  },
+  {
+   "id": "34601",
+   "processo": "2711",
+   "tipo": "Indicação",
+   "numero": "723",
+   "ano": "2026",
+   "ementa": "O Vereador Edivaldo Floriano dos Santos Filho (Juneca), no uso das Atribuições que lhe conferem o artigo 132 do Regimento Interno desta Casa Legislativa, INDICA ao Chefe do Poder Executivo Municipal que sejam realizados estudos para identificar as regiões de Embu das Artes com maior incidência de notificações de violência sexual contra crianças e adolescentes, visando ao direcionamento e à ampliação das campanhas de conscientização já existentes, bem como à implantação de um sistema de alerta preventivo, com o apoio da Guarda Civil Municipal (GCM) e o fortalecimento da atuação do Conselho Tutelar, para ampliar as ações de proteção nessas localidades.",
+   "protocolo": "2882",
+   "autores": [
+    "Juneca"
+   ],
+   "data": "2026-12-02",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 723/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34601",
+   "grupo": "b",
+   "tema": "seg",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "84"
+   ]
+  },
+  {
+   "id": "34598",
+   "processo": "2708",
+   "tipo": "Indicação",
+   "numero": "722",
+   "ano": "2026",
+   "ementa": "O vereador Orlando Silva de Bulhões (Bulhões do Embu), no uso da atribuição que lhe confere o artigo 133 do Regimento Interno, INDICA ao Chefe do Poder Executivo municipal que seja efetuado recapeamento asfáltico em toda a extensão da Rua Tostão - Jardim Emilio Carlos – Embu das Artes – SP.",
+   "protocolo": "2879",
+   "autores": [
+    "Bulhões do Embu"
+   ],
+   "data": "2026-12-02",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 722/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34598",
+   "grupo": "b",
+   "tema": "asf",
+   "ruas": [
+    "Rua Tostão"
+   ],
+   "bairros": [
+    "Jardim Emílio Carlos"
+   ],
+   "vereadores": [
+    "97"
+   ]
+  },
+  {
+   "id": "34593",
+   "processo": "2707",
+   "tipo": "Indicação",
+   "numero": "721",
+   "ano": "2026",
+   "ementa": "“O Vereador Reginaldo Rocha Santana (Rochinha), no uso de suas atribuições previstas no artigo 132 do Regimento Interno desta Casa Legislativa, INDICA ao Excelentíssimo Senhor Prefeito de Embu das Artes que solicite aos setores competentes a realização de estudos visando à criação de unidade escolar especializada destinada ao atendimento educacional de estudantes com Transtorno do Espectro Autista (TEA), nível 3 de suporte, no âmbito da Rede Municipal de Ensino de Embu das Artes.”",
+   "protocolo": "2878",
+   "autores": [
+    "Rochinha"
+   ],
+   "data": "2026-12-02",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 721/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34593",
+   "grupo": "b",
+   "tema": "edu",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "83"
+   ]
+  },
+  {
+   "id": "34594",
+   "processo": "2706",
+   "tipo": "Indicação",
+   "numero": "720",
+   "ano": "2026",
+   "ementa": "“O Vereador Reginaldo Rocha Santana (Rochinha), no uso de suas atribuições previstas no artigo 132 do Regimento Interno desta Casa Legislativa, INDICA ao Excelentíssimo Senhor Prefeito de Embu das Artes que solicite aos setores competentes a realização de estudos visando à instituição do Programa Municipal \"Mães que Criam\", destinado à promoção da geração de renda, do empreendedorismo, da capacitação profissional e da inclusão produtiva das mães atípicas no Município de Embu das Artes.”",
+   "protocolo": "2877",
+   "autores": [
+    "Rochinha"
+   ],
+   "data": "2026-12-02",
+   "fase": "Verificar Duplicidade",
+   "setor": "Gabinete Vereador Rochinha",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 720/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34594",
+   "grupo": "b",
+   "tema": "",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "83"
+   ]
+  },
+  {
+   "id": "34595",
+   "processo": "2705",
+   "tipo": "Indicação",
+   "numero": "719",
+   "ano": "2026",
+   "ementa": "“O Vereador Reginaldo Rocha Santana (Rochinha), no uso de suas atribuições previstas no artigo 132 do Regimento Interno desta Casa Legislativa, INDICA ao Excelentíssimo Senhor Prefeito de Embu das Artes que solicite aos setores competentes a realização de estudos visando à instituição da Política Municipal de Atenção Integrada em Situações de Acumulação Compulsiva de Materiais, Resíduos e Animais no âmbito do Município de Embu das Artes.”",
+   "protocolo": "2876",
+   "autores": [
+    "Rochinha"
+   ],
+   "data": "2026-12-02",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 719/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34595",
+   "grupo": "b",
+   "tema": "",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "83"
+   ]
+  },
+  {
    "id": "34592",
    "processo": "2702",
    "tipo": "Indicação",
@@ -39310,8 +39466,8 @@
     "João Paulo Costa"
    ],
    "data": "2026-12-02",
-   "fase": "Verificação da Propositura",
-   "setor": "Diretoria de Serviços Legislativos",
+   "fase": "Verificar Duplicidade",
+   "setor": "Gabinete Vereador João Paulo Costa",
    "situacao": "Tramitando",
    "codigo": "Indicação 718/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34592",
@@ -39339,7 +39495,7 @@
     "Sandra Manente"
    ],
    "data": "2026-12-02",
-   "fase": "Verificação da Propositura",
+   "fase": "Reunião da Comissão",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 717/2026",
@@ -39364,7 +39520,7 @@
     "João Paulo Costa"
    ],
    "data": "2026-12-02",
-   "fase": "Verificação da Propositura",
+   "fase": "Reunião da Comissão",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 716/2026",
@@ -39697,7 +39853,7 @@
     "Juneca"
    ],
    "data": "2026-11-25",
-   "fase": "Verificação da Propositura",
+   "fase": "Reunião da Comissão",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 703/2026",
@@ -39950,9 +40106,9 @@
     "Vanessa Silva"
    ],
    "data": "2026-11-19",
-   "fase": "Inclusão na Ordem do Dia",
+   "fase": "Arquivamento do Processo",
    "setor": "Diretoria de Serviços Legislativos",
-   "situacao": "Tramitando",
+   "situacao": "Arquivado",
    "codigo": "Indicação 694/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34421",
    "grupo": "b",
@@ -40029,9 +40185,9 @@
     "Vanessa Silva"
    ],
    "data": "2026-11-18",
-   "fase": "Inclusão na Ordem do Dia",
+   "fase": "Arquivamento do Processo",
    "setor": "Diretoria de Serviços Legislativos",
-   "situacao": "Tramitando",
+   "situacao": "Arquivado",
    "codigo": "Indicação 691/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34407",
    "grupo": "b",
@@ -40054,9 +40210,9 @@
     "Diego Paixão"
    ],
    "data": "2026-11-18",
-   "fase": "Inclusão na Ordem do Dia",
+   "fase": "Arquivamento do Processo",
    "setor": "Diretoria de Serviços Legislativos",
-   "situacao": "Tramitando",
+   "situacao": "Arquivado",
    "codigo": "Indicação 690/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34405",
    "grupo": "b",
@@ -40081,9 +40237,9 @@
     "Diego Paixão"
    ],
    "data": "2026-11-18",
-   "fase": "Inclusão na Ordem do Dia",
+   "fase": "Arquivamento do Processo",
    "setor": "Diretoria de Serviços Legislativos",
-   "situacao": "Tramitando",
+   "situacao": "Arquivado",
    "codigo": "Indicação 689/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34404",
    "grupo": "b",
@@ -40417,9 +40573,9 @@
     "Vanessa Silva"
    ],
    "data": "2026-11-17",
-   "fase": "Inclusão na Ordem do Dia",
+   "fase": "Arquivamento do Processo",
    "setor": "Diretoria de Serviços Legislativos",
-   "situacao": "Tramitando",
+   "situacao": "Arquivado",
    "codigo": "Indicação 676/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34390",
    "grupo": "b",
@@ -41153,9 +41309,9 @@
     "Rochinha"
    ],
    "data": "2026-11-06",
-   "fase": "Inclusão na Ordem do Dia",
+   "fase": "Arquivamento do Processo",
    "setor": "Diretoria de Serviços Legislativos",
-   "situacao": "Tramitando",
+   "situacao": "Arquivado",
    "codigo": "Indicação 649/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34228",
    "grupo": "b",
@@ -41178,9 +41334,9 @@
     "Rochinha"
    ],
    "data": "2026-11-06",
-   "fase": "Inclusão na Ordem do Dia",
+   "fase": "Arquivamento do Processo",
    "setor": "Diretoria de Serviços Legislativos",
-   "situacao": "Tramitando",
+   "situacao": "Arquivado",
    "codigo": "Indicação 648/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34229",
    "grupo": "b",
@@ -41516,9 +41672,9 @@
     "Rochinha"
    ],
    "data": "2026-10-29",
-   "fase": "Inclusão na Ordem do Dia",
+   "fase": "Arquivamento do Processo",
    "setor": "Diretoria de Serviços Legislativos",
-   "situacao": "Tramitando",
+   "situacao": "Arquivado",
    "codigo": "Indicação 636/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34118",
    "grupo": "b",
@@ -41566,9 +41722,9 @@
     "Rochinha"
    ],
    "data": "2026-10-29",
-   "fase": "Inclusão na Ordem do Dia",
+   "fase": "Arquivamento do Processo",
    "setor": "Diretoria de Serviços Legislativos",
-   "situacao": "Tramitando",
+   "situacao": "Arquivado",
    "codigo": "Indicação 634/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34119",
    "grupo": "b",
@@ -59305,9 +59461,9 @@
     "Aline Santos"
    ],
    "data": "2026-12-01",
-   "fase": "Verificação da Propositura",
+   "fase": "Arquivamento do Processo",
    "setor": "Diretoria de Serviços Legislativos",
-   "situacao": "Tramitando",
+   "situacao": "Arquivado",
    "codigo": "Moção 99/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34561",
    "grupo": "o",
@@ -59330,9 +59486,9 @@
     "Abel Arantes"
    ],
    "data": "2026-12-01",
-   "fase": "Verificação da Propositura",
+   "fase": "Arquivamento do Processo",
    "setor": "Diretoria de Serviços Legislativos",
-   "situacao": "Tramitando",
+   "situacao": "Arquivado",
    "codigo": "Moção 98/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34558",
    "grupo": "o",
@@ -59357,9 +59513,9 @@
     "Rochinha"
    ],
    "data": "2026-11-30",
-   "fase": "Verificação da Propositura",
+   "fase": "Arquivamento do Processo",
    "setor": "Diretoria de Serviços Legislativos",
-   "situacao": "Tramitando",
+   "situacao": "Arquivado",
    "codigo": "Moção 97/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34537",
    "grupo": "o",
@@ -59388,9 +59544,9 @@
     "Aline Santos"
    ],
    "data": "2026-11-25",
-   "fase": "Verificação da Propositura",
+   "fase": "Arquivamento do Processo",
    "setor": "Diretoria de Serviços Legislativos",
-   "situacao": "Tramitando",
+   "situacao": "Arquivado",
    "codigo": "Moção 96/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34489",
    "grupo": "o",
@@ -63572,8 +63728,8 @@
     "Hugo Prado"
    ],
    "data": "2026-12-02",
-   "fase": "Verificação da Propositura",
-   "setor": "Diretoria de Serviços Legislativos",
+   "fase": "Emissão de Manifestação",
+   "setor": "Procuradoria Legislativa",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei 165/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34582",
@@ -63595,8 +63751,8 @@
     "Sandra Manente"
    ],
    "data": "2026-12-01",
-   "fase": "Verificação da Propositura",
-   "setor": "Diretoria de Serviços Legislativos",
+   "fase": "Emissão de Manifestação",
+   "setor": "Procuradoria Legislativa",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei 164/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34554",
@@ -63720,8 +63876,8 @@
     "Vanessa Silva"
    ],
    "data": "2026-11-17",
-   "fase": "Inclusão na Ordem do Dia",
-   "setor": "Diretoria de Serviços Legislativos",
+   "fase": "Sanção ou Veto",
+   "setor": "Diretoria Geral",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei 159/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34389",
@@ -63745,8 +63901,8 @@
     "Bulhões do Embu"
    ],
    "data": "2026-11-11",
-   "fase": "Inclusão na Ordem do Dia",
-   "setor": "Diretoria de Serviços Legislativos",
+   "fase": "Sanção ou Veto",
+   "setor": "Diretoria Geral",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei 158/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=33958",
@@ -63875,8 +64031,8 @@
     "Marcio Kleison de Sa"
    ],
    "data": "2026-11-03",
-   "fase": "Inclusão na Ordem do Dia",
-   "setor": "Diretoria de Serviços Legislativos",
+   "fase": "Sanção ou Veto",
+   "setor": "Diretoria Geral",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei 153/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34050",
@@ -67721,8 +67877,8 @@
     "Hugo Prado"
    ],
    "data": "2026-12-02",
-   "fase": "Verificação da Propositura",
-   "setor": "Diretoria de Serviços Legislativos",
+   "fase": "Emissão de Manifestação",
+   "setor": "Procuradoria Legislativa",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei Complementar 12/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34581",
@@ -67744,8 +67900,8 @@
     "Hugo Prado"
    ],
    "data": "2026-12-02",
-   "fase": "Verificação da Propositura",
-   "setor": "Diretoria de Serviços Legislativos",
+   "fase": "Emissão de Manifestação",
+   "setor": "Procuradoria Legislativa",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei Complementar 11/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34580",
@@ -94525,14 +94681,14 @@
   }
  ],
  "catot": {
-  "b": 1528,
+  "b": 1534,
   "o": 162,
   "h": 331,
   "c": 37,
   "l": 274
  },
  "tipos": {
-  "Indicação": 1528,
+  "Indicação": 1534,
   "Moção": 199,
   "Requerimento": 37,
   "Projeto de Lei": 305,
@@ -94746,6 +94902,10 @@
    6
   ],
   [
+   "Jardim Emílio Carlos",
+   6
+  ],
+  [
    "Chácaras Ana Lúcia",
    6
   ],
@@ -94779,10 +94939,6 @@
   ],
   [
    "Cercado Grande",
-   5
-  ],
-  [
-   "Jardim Emílio Carlos",
    5
   ],
   [
