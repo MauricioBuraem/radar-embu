@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T15:01-03:00",
+ "gerado_em": "2026-12-08T15:01-03:00",
  "fonte": "https://nopapercloud.cmembu.sp.gov.br/spl/",
  "posse": "2025-01-01",
  "salario": {
@@ -11,15 +11,15 @@
  "temas": {
   "asf": 266,
   "agu": 99,
-  "laz": 223,
+  "laz": 224,
   "lim": 51,
   "luz": 87,
   "seg": 41,
-  "sau": 193,
+  "sau": 194,
   "bus": 45,
   "edu": 109,
-  "tra": 71,
-  "cal": 26
+  "tra": 72,
+  "cal": 27
  },
  "vereadores": [
   {
@@ -477,7 +477,7 @@
    "chave": "aline santos",
    "em_exercicio": true,
    "cat": {
-    "b": 115,
+    "b": 116,
     "o": 26,
     "h": 26,
     "c": 1,
@@ -1374,7 +1374,7 @@
    "chave": "juneca",
    "em_exercicio": false,
    "cat": {
-    "b": 133,
+    "b": 134,
     "h": 16,
     "c": 21,
     "l": 25,
@@ -1717,7 +1717,7 @@
    "em_exercicio": false,
    "cat": {
     "b": 343,
-    "h": 46,
+    "h": 48,
     "o": 9,
     "c": 2,
     "l": 21
@@ -1878,7 +1878,7 @@
    "chave": "sandra manente",
    "em_exercicio": true,
    "cat": {
-    "b": 86,
+    "b": 87,
     "h": 35,
     "o": 8,
     "c": 1,
@@ -2065,7 +2065,7 @@
    "chave": "vanessa silva",
    "em_exercicio": true,
    "cat": {
-    "b": 82,
+    "b": 83,
     "h": 39,
     "o": 9,
     "c": 2,
@@ -39299,6 +39299,121 @@
    ]
   },
   {
+   "id": "34638",
+   "processo": "2746",
+   "tipo": "Indicação",
+   "numero": "728",
+   "ano": "2026",
+   "ementa": "INDICA ao Poder Executivo que seja instalada uma faixa elevada com sinalização luminosa em frente à Padaria Belas Artes situada na Av. Jundiaí – J. Dom José.",
+   "protocolo": "2918",
+   "autores": [
+    "Aline Santos"
+   ],
+   "data": "2026-12-07",
+   "fase": "Verificar Duplicidade",
+   "setor": "Gabinete Vereadora Aline Santos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 728/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34638",
+   "grupo": "b",
+   "tema": "tra",
+   "ruas": [
+    "Avenida Jundiaí"
+   ],
+   "bairros": [],
+   "vereadores": [
+    "66"
+   ]
+  },
+  {
+   "id": "34617",
+   "processo": "2732",
+   "tipo": "Indicação",
+   "numero": "727",
+   "ano": "2026",
+   "ementa": "A Vereadora Vanessa da Saúde, no uso das atribuições que lhe confere o artigo 133 do Regimento Interno desta Casa Legislativa, INDICA ao Chefe do Poder Executivo Municipal a realização de serviços completos de revitalização, manutenção e zeladoria no parquinho localizado na Estrada dos Orquidófilos, nº 434, bem como na praça situada no bairro Engenho Velho, neste Município.",
+   "protocolo": "2903",
+   "autores": [
+    "Vanessa Silva"
+   ],
+   "data": "2026-12-04",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 727/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34617",
+   "grupo": "b",
+   "tema": "laz",
+   "ruas": [
+    "Estrada dos Orquidófilos"
+   ],
+   "bairros": [
+    "Engenho Velho"
+   ],
+   "vereadores": [
+    "87"
+   ]
+  },
+  {
+   "id": "34611",
+   "processo": "2725",
+   "tipo": "Indicação",
+   "numero": "726",
+   "ano": "2026",
+   "ementa": "O Vereador Edivaldo Floriano dos Santos Filho (Juneca), no uso das atribuições que lhe conferem o artigo 132 do Regimento Interno, INDICA ao Chefe do Poder Executivo Municipal que sejam adotadas as providências necessárias para a execução de obras de revitalização e reforma geral do espaço público denominado Largo Tancredo de Almeida Neves, abrangendo o calçadão localizado atrás do ponto central de ônibus e a calçada do referido ponto, situados na Avenida João Paulo II, altura do nº 191, bairro Jardim Santa Tereza, em Embu das Artes – SP.",
+   "protocolo": "2896",
+   "autores": [
+    "Juneca"
+   ],
+   "data": "2026-12-03",
+   "fase": "Verificação da Propositura",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 726/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34611",
+   "grupo": "b",
+   "tema": "cal",
+   "ruas": [
+    "Largo Tancredo de Almeida Neves",
+    "Avenida João Paulo Ii"
+   ],
+   "bairros": [
+    "Jardim Santa Tereza"
+   ],
+   "vereadores": [
+    "84"
+   ]
+  },
+  {
+   "id": "34612",
+   "processo": "2724",
+   "tipo": "Indicação",
+   "numero": "725",
+   "ano": "2026",
+   "ementa": "INDICA ao Chefe do Poder Executivo Municipal a instalação de cobertura fixa, preferencialmente do tipo toldo impermeável ou similar, na área frontal da Unidade Básica de Saúde (UBS) Bene Frontino, abrangendo a rampa de acessibilidade e a área externa de acesso e espera dos usuários, localizada na Rua Maringá, Jardim Santo Eduardo, neste município",
+   "protocolo": "2895",
+   "autores": [
+    "Sandra Manente"
+   ],
+   "data": "2026-12-03",
+   "fase": "Verificar Duplicidade",
+   "setor": "Gabinete Vereadora Sandra Manente",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 725/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34612",
+   "grupo": "b",
+   "tema": "sau",
+   "ruas": [
+    "Rua Maringá"
+   ],
+   "bairros": [
+    "Jardim Santo Eduardo"
+   ],
+   "vereadores": [
+    "85"
+   ]
+  },
+  {
    "id": "34603",
    "processo": "2717",
    "tipo": "Indicação",
@@ -39466,8 +39581,8 @@
     "João Paulo Costa"
    ],
    "data": "2026-12-02",
-   "fase": "Verificar Duplicidade",
-   "setor": "Gabinete Vereador João Paulo Costa",
+   "fase": "Verificação da Propositura",
+   "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 718/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34592",
@@ -52935,7 +53050,7 @@
    "data": "2026-04-29",
    "fase": "Arquivamento do Processo",
    "setor": "Diretoria de Serviços Legislativos",
-   "situacao": "Tramitando",
+   "situacao": "Arquivado",
    "codigo": "Indicação 230/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=32396",
    "grupo": "b",
@@ -62025,6 +62140,56 @@
    ]
   },
   {
+   "id": "34636",
+   "processo": "2747",
+   "tipo": "Projeto de Decreto Legislativo",
+   "numero": "68",
+   "ano": "2026",
+   "ementa": "“Dispõe sobre a concessão de Medalha de Honra ao Mérito Legislativo ao Doutor Joel Gleison Pereira Júnior, em reconhecimento aos relevantes serviços prestados à saúde pública do Município de Embu das Artes.”",
+   "protocolo": "2919",
+   "autores": [
+    "Rochinha"
+   ],
+   "data": "2026-12-07",
+   "fase": "Emissão de Manifestação",
+   "setor": "Procuradoria Legislativa",
+   "situacao": "Tramitando",
+   "codigo": "Projeto de Decreto Legislativo 68/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34636",
+   "grupo": "h",
+   "tema": "",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "83"
+   ]
+  },
+  {
+   "id": "34619",
+   "processo": "2729",
+   "tipo": "Projeto de Decreto Legislativo",
+   "numero": "67",
+   "ano": "2026",
+   "ementa": "Dispõe sobre a concessão de Medalhas de Honra ao Mérito Legislativo ao Vitor Batista dos Santos Rosolen, ao Samuel Barros Martins, ao Rogerio Pereira da Silva e ao Olivier Manoel Alves Junior, pelo exímio trabalho que têm realizado em prol da segurança pública.”",
+   "protocolo": "2900",
+   "autores": [
+    "Rochinha"
+   ],
+   "data": "2026-12-04",
+   "fase": "Emissão de Manifestação",
+   "setor": "Procuradoria Legislativa",
+   "situacao": "Tramitando",
+   "codigo": "Projeto de Decreto Legislativo 67/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34619",
+   "grupo": "h",
+   "tema": "",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "83"
+   ]
+  },
+  {
    "id": "34479",
    "processo": "2590",
    "tipo": "Projeto de Decreto Legislativo",
@@ -63728,8 +63893,8 @@
     "Hugo Prado"
    ],
    "data": "2026-12-02",
-   "fase": "Emissão de Manifestação",
-   "setor": "Procuradoria Legislativa",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei 165/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34582",
@@ -63751,8 +63916,8 @@
     "Sandra Manente"
    ],
    "data": "2026-12-01",
-   "fase": "Emissão de Manifestação",
-   "setor": "Procuradoria Legislativa",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei 164/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34554",
@@ -67877,8 +68042,8 @@
     "Hugo Prado"
    ],
    "data": "2026-12-02",
-   "fase": "Emissão de Manifestação",
-   "setor": "Procuradoria Legislativa",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei Complementar 12/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34581",
@@ -67900,8 +68065,8 @@
     "Hugo Prado"
    ],
    "data": "2026-12-02",
-   "fase": "Emissão de Manifestação",
-   "setor": "Procuradoria Legislativa",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei Complementar 11/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34580",
@@ -94681,19 +94846,19 @@
   }
  ],
  "catot": {
-  "b": 1534,
+  "b": 1538,
   "o": 162,
-  "h": 331,
+  "h": 333,
   "c": 37,
   "l": 274
  },
  "tipos": {
-  "Indicação": 1534,
+  "Indicação": 1538,
   "Moção": 199,
   "Requerimento": 37,
   "Projeto de Lei": 305,
   "Projeto de Lei Complementar": 39,
-  "Projeto de Decreto Legislativo": 123,
+  "Projeto de Decreto Legislativo": 125,
   "Projeto de Resolução": 21,
   "Proposta de Emenda à Lei Orgânica": 3,
   "Emenda": 15,
@@ -94722,11 +94887,11 @@
    31
   ],
   [
-   "Jardim São Luiz",
-   23
+   "Jardim Santo Eduardo",
+   24
   ],
   [
-   "Jardim Santo Eduardo",
+   "Jardim São Luiz",
    23
   ],
   [
@@ -94734,12 +94899,12 @@
    22
   ],
   [
-   "Jardim Santa Clara",
+   "Jardim Santa Tereza",
    22
   ],
   [
-   "Jardim Santa Tereza",
-   21
+   "Jardim Santa Clara",
+   22
   ],
   [
    "Jardim Valo Verde",
@@ -94850,15 +95015,15 @@
    9
   ],
   [
+   "Engenho Velho",
+   9
+  ],
+  [
    "Jardim Novo Campo Limpo",
    9
   ],
   [
    "Jardim Embuema",
-   8
-  ],
-  [
-   "Engenho Velho",
    8
   ],
   [
@@ -95389,6 +95554,20 @@
     "27520",
     "27265",
     "27349"
+   ]
+  },
+  {
+   "rua": "Rua Maringá",
+   "bairro": "Jardim Santo Eduardo",
+   "tema": "sau",
+   "n": 3,
+   "n_vereadores": 2,
+   "de": "2026-03-11",
+   "ate": "2026-12-03",
+   "ids": [
+    "34612",
+    "32379",
+    "31959"
    ]
   },
   {
