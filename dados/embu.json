@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T15:01-03:00",
+ "gerado_em": "2026-12-09T15:01-03:00",
  "fonte": "https://nopapercloud.cmembu.sp.gov.br/spl/",
  "posse": "2025-01-01",
  "salario": {
@@ -11,11 +11,11 @@
  "temas": {
   "asf": 266,
   "agu": 99,
-  "laz": 224,
+  "laz": 225,
   "lim": 51,
   "luz": 87,
   "seg": 41,
-  "sau": 194,
+  "sau": 195,
   "bus": 45,
   "edu": 109,
   "tra": 72,
@@ -44,9 +44,9 @@
     "c": 19,
     "l": 35
    },
-   "P": 64,
+   "P": 65,
    "F": 7,
-   "sessoes": 71,
+   "sessoes": 72,
    "sim": 79,
    "nao": 11,
    "abst": 0,
@@ -131,10 +131,10 @@
     "l": 36,
     "o": 40
    },
-   "P": 64,
+   "P": 65,
    "F": 5,
-   "sessoes": 69,
-   "sim": 316,
+   "sessoes": 70,
+   "sim": 317,
    "nao": 52,
    "abst": 6,
    "outros_votos": {},
@@ -483,10 +483,10 @@
     "c": 1,
     "l": 11
    },
-   "P": 46,
+   "P": 47,
    "F": 0,
-   "sessoes": 46,
-   "sim": 517,
+   "sessoes": 47,
+   "sim": 518,
    "nao": 13,
    "abst": 1,
    "outros_votos": {},
@@ -577,7 +577,7 @@
    "mesa_ultima": "1º Secretário",
    "mesa_fim": "2024-12-31",
    "chave": "betinho souza",
-   "em_exercicio": true,
+   "em_exercicio": false,
    "cat": {
     "b": 58,
     "h": 22,
@@ -718,7 +718,7 @@
    "mesa_ultima": "Suplente",
    "mesa_fim": "2026-01-31",
    "chave": "bobilel castilho",
-   "em_exercicio": false,
+   "em_exercicio": true,
    "cat": {
     "b": 112,
     "h": 17,
@@ -726,10 +726,10 @@
     "l": 22,
     "o": 5
    },
-   "P": 69,
+   "P": 70,
    "F": 1,
-   "sessoes": 70,
-   "sim": 633,
+   "sessoes": 71,
+   "sim": 635,
    "nao": 13,
    "abst": 0,
    "outros_votos": {},
@@ -815,7 +815,7 @@
    "mesa_ultima": "",
    "mesa_fim": "",
    "chave": "bulhoes do embu",
-   "em_exercicio": true,
+   "em_exercicio": false,
    "cat": {
     "b": 18,
     "h": 7,
@@ -844,7 +844,7 @@
    "mesa_ultima": "Vice-Presidente",
    "mesa_fim": "2026-01-31",
    "chave": "diego paixao",
-   "em_exercicio": false,
+   "em_exercicio": true,
    "cat": {
     "b": 137,
     "h": 10,
@@ -852,10 +852,10 @@
     "l": 30,
     "o": 24
    },
-   "P": 69,
+   "P": 70,
    "F": 0,
-   "sessoes": 69,
-   "sim": 787,
+   "sessoes": 70,
+   "sim": 789,
    "nao": 12,
    "abst": 0,
    "outros_votos": {},
@@ -936,18 +936,18 @@
    "mesa_ultima": "2º Secretário",
    "mesa_fim": "2026-01-31",
    "chave": "gideon junior",
-   "em_exercicio": false,
+   "em_exercicio": true,
    "cat": {
-    "b": 136,
+    "b": 137,
     "h": 30,
     "c": 19,
     "l": 32,
     "o": 23
    },
-   "P": 58,
+   "P": 59,
    "F": 1,
-   "sessoes": 59,
-   "sim": 656,
+   "sessoes": 60,
+   "sim": 657,
    "nao": 13,
    "abst": 0,
    "outros_votos": {},
@@ -1033,7 +1033,7 @@
    "mesa_ultima": "Vice-Presidente",
    "mesa_fim": "2024-12-31",
    "chave": "gilson oliveira",
-   "em_exercicio": true,
+   "em_exercicio": false,
    "cat": {
     "b": 2,
     "h": 14,
@@ -1162,10 +1162,10 @@
     "c": 20,
     "l": 32
    },
-   "P": 71,
+   "P": 72,
    "F": 0,
-   "sessoes": 71,
-   "sim": 802,
+   "sessoes": 72,
+   "sim": 804,
    "nao": 11,
    "abst": 0,
    "outros_votos": {},
@@ -1248,10 +1248,10 @@
     "l": 13,
     "o": 2
    },
-   "P": 55,
+   "P": 56,
    "F": 2,
-   "sessoes": 57,
-   "sim": 597,
+   "sessoes": 58,
+   "sim": 599,
    "nao": 20,
    "abst": 0,
    "outros_votos": {},
@@ -1472,10 +1472,10 @@
     "c": 19,
     "l": 47
    },
-   "P": 66,
+   "P": 67,
    "F": 0,
-   "sessoes": 66,
-   "sim": 750,
+   "sessoes": 67,
+   "sim": 752,
    "nao": 12,
    "abst": 0,
    "outros_votos": {},
@@ -1556,7 +1556,7 @@
    "mesa_ultima": "",
    "mesa_fim": "",
    "chave": "marcao do povo",
-   "em_exercicio": true,
+   "em_exercicio": false,
    "cat": {
     "b": 28,
     "l": 1,
@@ -1599,10 +1599,10 @@
     "h": 2,
     "l": 1
    },
-   "P": 17,
+   "P": 18,
    "F": 0,
-   "sessoes": 17,
-   "sim": 230,
+   "sessoes": 18,
+   "sim": 231,
    "nao": 0,
    "abst": 0,
    "outros_votos": {},
@@ -1630,9 +1630,9 @@
     "l": 27,
     "o": 1
    },
-   "P": 37,
+   "P": 38,
    "F": 0,
-   "sessoes": 37,
+   "sessoes": 38,
    "sim": 315,
    "nao": 12,
    "abst": 0,
@@ -1714,7 +1714,7 @@
    "mesa_ultima": "",
    "mesa_fim": "",
    "chave": "rochinha",
-   "em_exercicio": false,
+   "em_exercicio": true,
    "cat": {
     "b": 343,
     "h": 48,
@@ -1722,10 +1722,10 @@
     "c": 2,
     "l": 21
    },
-   "P": 64,
+   "P": 65,
    "F": 2,
-   "sessoes": 66,
-   "sim": 738,
+   "sessoes": 67,
+   "sim": 739,
    "nao": 23,
    "abst": 3,
    "outros_votos": {},
@@ -1884,10 +1884,10 @@
     "c": 1,
     "l": 32
    },
-   "P": 66,
+   "P": 67,
    "F": 0,
-   "sessoes": 66,
-   "sim": 781,
+   "sessoes": 67,
+   "sim": 782,
    "nao": 29,
    "abst": 2,
    "outros_votos": {},
@@ -2065,16 +2065,16 @@
    "chave": "vanessa silva",
    "em_exercicio": true,
    "cat": {
-    "b": 83,
+    "b": 84,
     "h": 39,
     "o": 9,
     "c": 2,
     "l": 40
    },
-   "P": 61,
+   "P": 62,
    "F": 0,
-   "sessoes": 61,
-   "sim": 743,
+   "sessoes": 62,
+   "sim": 745,
    "nao": 30,
    "abst": 4,
    "outros_votos": {},
@@ -2265,7 +2265,7 @@
    "mesa_ultima": "",
    "mesa_fim": "",
    "chave": "ze do piscinao",
-   "em_exercicio": false,
+   "em_exercicio": true,
    "cat": {
     "b": 38,
     "h": 19,
@@ -2273,10 +2273,10 @@
     "c": 19,
     "l": 23
    },
-   "P": 68,
+   "P": 69,
    "F": 1,
-   "sessoes": 69,
-   "sim": 834,
+   "sessoes": 70,
+   "sim": 836,
    "nao": 12,
    "abst": 0,
    "outros_votos": {},
@@ -2357,15 +2357,15 @@
    "mesa_ultima": "2º Secretário",
    "mesa_fim": "2024-12-31",
    "chave": "alexandre campos",
-   "em_exercicio": false,
+   "em_exercicio": true,
    "cat": {
     "b": 7,
     "l": 2,
     "h": 1
    },
-   "P": 10,
+   "P": 11,
    "F": 0,
-   "sessoes": 10,
+   "sessoes": 11,
    "sim": 73,
    "nao": 18,
    "abst": 0,
@@ -2637,17 +2637,17 @@
    "mesa_ultima": "",
    "mesa_fim": "",
    "chave": "gustavo arenzon",
-   "em_exercicio": false,
+   "em_exercicio": true,
    "cat": {
     "b": 30,
     "h": 14,
     "o": 3,
     "l": 3
    },
-   "P": 47,
+   "P": 48,
    "F": 0,
-   "sessoes": 47,
-   "sim": 517,
+   "sessoes": 48,
+   "sim": 519,
    "nao": 33,
    "abst": 0,
    "outros_votos": {},
@@ -2923,16 +2923,16 @@
    "chave": "uriel biazin",
    "em_exercicio": true,
    "cat": {
-    "b": 35,
+    "b": 36,
     "h": 16,
     "o": 6,
     "c": 22,
     "l": 30
    },
-   "P": 65,
+   "P": 66,
    "F": 0,
-   "sessoes": 65,
-   "sim": 693,
+   "sessoes": 66,
+   "sim": 695,
    "nao": 57,
    "abst": 16,
    "outros_votos": {},
@@ -39299,6 +39299,58 @@
    ]
   },
   {
+   "id": "34682",
+   "processo": "2788",
+   "tipo": "Indicação",
+   "numero": "730",
+   "ano": "2026",
+   "ementa": "A Vereadora Vanessa da Saúde, no uso das atribuições que lhe confere o artigo 133 do Regimento Interno desta Casa Legislativa, indica ao Chefe do Poder Executivo, que sejam realizados estudos e providências para a construção de uma pista de caminhada na Rua José Salgueiro, no município de Embu das Artes.",
+   "protocolo": "2961",
+   "autores": [
+    "Vanessa Silva"
+   ],
+   "data": "2026-12-09",
+   "fase": "Verificação da Propositura",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 730/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34682",
+   "grupo": "b",
+   "tema": "sau",
+   "ruas": [
+    "Rua José Salgueiro"
+   ],
+   "bairros": [],
+   "vereadores": [
+    "87"
+   ]
+  },
+  {
+   "id": "34668",
+   "processo": "2777",
+   "tipo": "Indicação",
+   "numero": "729",
+   "ano": "2026",
+   "ementa": "O vereador Uriel Biazin, no uso de suas atribuições que lhe confere o artigo 132 do Regimento Interno, INDICA ao Chefe do Poder Executivo Municipal que encaminhe projeto de lei à Câmara Municipal, visando à regulamentação da Lei Federal n.º 15.326, de 6 de janeiro de 2026, para assegurar o enquadramento dos profissionais que exercem função docente na educação infantil na carreira do magistério público municipal.",
+   "protocolo": "2950",
+   "autores": [
+    "Uriel Biazin"
+   ],
+   "data": "2026-12-08",
+   "fase": "Verificação da Propositura",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 729/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34668",
+   "grupo": "b",
+   "tema": "laz",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "93"
+   ]
+  },
+  {
    "id": "34638",
    "processo": "2746",
    "tipo": "Indicação",
@@ -39366,7 +39418,7 @@
     "Juneca"
    ],
    "data": "2026-12-03",
-   "fase": "Verificação da Propositura",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 726/2026",
@@ -39452,7 +39504,7 @@
     "Juneca"
    ],
    "data": "2026-12-02",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 723/2026",
@@ -39477,9 +39529,9 @@
     "Bulhões do Embu"
    ],
    "data": "2026-12-02",
-   "fase": "Reunião da Comissão",
+   "fase": "Arquivamento do Processo",
    "setor": "Diretoria de Serviços Legislativos",
-   "situacao": "Tramitando",
+   "situacao": "Arquivado",
    "codigo": "Indicação 722/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34598",
    "grupo": "b",
@@ -39635,7 +39687,7 @@
     "João Paulo Costa"
    ],
    "data": "2026-12-02",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 716/2026",
@@ -39689,7 +39741,7 @@
     "Diego Paixão"
    ],
    "data": "2026-11-30",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 714/2026",
@@ -39716,7 +39768,7 @@
     "Diego Paixão"
    ],
    "data": "2026-11-30",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 713/2026",
@@ -39743,7 +39795,7 @@
     "Sandra Manente"
    ],
    "data": "2026-11-26",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 712/2026",
@@ -39768,7 +39820,7 @@
     "Sandra Manente"
    ],
    "data": "2026-11-26",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 711/2026",
@@ -39793,7 +39845,7 @@
     "Sandra Manente"
    ],
    "data": "2026-11-26",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 710/2026",
@@ -39815,10 +39867,11 @@
    "ementa": "Indica ao Poder Executivo Municipal a realização de estudos para implantação de áreas de embarque e desembarque destinadas exclusivamente aos estudantes com Transtorno do Espectro Autista (TEA) nas unidades da rede municipal de ensino de Embu das Artes/SP",
    "protocolo": "2798",
    "autores": [
-    "Sandra Manente"
+    "Sandra Manente",
+    "Gideon Junior"
    ],
    "data": "2026-11-26",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 709/2026",
@@ -39828,7 +39881,8 @@
    "ruas": [],
    "bairros": [],
    "vereadores": [
-    "85"
+    "85",
+    "91"
    ]
   },
   {
@@ -39893,7 +39947,7 @@
     "Sandra Manente"
    ],
    "data": "2026-11-26",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 706/2026",
@@ -39943,7 +39997,7 @@
     "Vanessa Silva"
    ],
    "data": "2026-11-25",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 704/2026",
@@ -40077,7 +40131,7 @@
     "Índio Silva"
    ],
    "data": "2026-11-25",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 699/2026",
@@ -40511,7 +40565,7 @@
     "Rochinha"
    ],
    "data": "2026-11-18",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 683/2026",
@@ -40563,7 +40617,7 @@
     "Rochinha"
    ],
    "data": "2026-11-18",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 681/2026",
@@ -40638,7 +40692,7 @@
     "Rochinha"
    ],
    "data": "2026-11-18",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 678/2026",
@@ -41399,7 +41453,7 @@
     "Rochinha"
    ],
    "data": "2026-11-06",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 650/2026",
@@ -41478,7 +41532,7 @@
     "Rochinha"
    ],
    "data": "2026-11-06",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 647/2026",
@@ -63941,7 +63995,7 @@
     "Rochinha"
    ],
    "data": "2026-11-26",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei 163/2026",
@@ -63966,7 +64020,7 @@
     "Vanessa Silva"
    ],
    "data": "2026-11-26",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei 162/2026",
@@ -63991,7 +64045,7 @@
     "Sandra Manente"
    ],
    "data": "2026-11-26",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei 161/2026",
@@ -64016,7 +64070,7 @@
     "Rochinha"
    ],
    "data": "2026-11-26",
-   "fase": "Reunião da Comissão",
+   "fase": "Inclusão na Ordem do Dia",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei 160/2026",
@@ -64399,8 +64453,8 @@
     "Aline Santos"
    ],
    "data": "2026-10-20",
-   "fase": "Emissão de Manifestação",
-   "setor": "Procuradoria Legislativa",
+   "fase": "Reunião da Comissão",
+   "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei 145/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34053",
@@ -68719,6 +68773,77 @@
   }
  ],
  "sessoes": [
+  {
+   "id": "364",
+   "titulo": "Ordinária N° 40",
+   "data": "2026-12-09",
+   "tem_votacao": true,
+   "votacoes": [
+    {
+     "titulo": "ATA DA 39ª SESSÃO ORDINÁRIA – 02/12/2026",
+     "materia": "",
+     "quorum": "Maioria Simples",
+     "placar": "S:11 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "87": "Sim",
+      "71": "Sim",
+      "93": "Sim",
+      "88": "Sim",
+      "92": "Sim",
+      "90": "Sim",
+      "86": "Sim",
+      "67": "Sim",
+      "63": "Sim",
+      "83": "Sim",
+      "89": "Sim"
+     }
+    },
+    {
+     "titulo": "Moção de apoio Nº. 100/2026 de autoria da Vereadora Aline Santos Moção de Apoio à luta do Vereador Thammy Miranda (PSD-SP) pela efetivação dos direitos das pessoas com ﬁbromialgia, e reforço ao compromisso desta Casa com a causa no âmbito do Município de Embu das Artes",
+     "materia": "MOÇÃO 100/2026",
+     "quorum": "Maioria Simples",
+     "placar": "S:13 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "88": "Sim",
+      "87": "Sim",
+      "90": "Sim",
+      "92": "Sim",
+      "85": "Sim",
+      "93": "Sim",
+      "71": "Sim",
+      "67": "Sim",
+      "96": "Sim",
+      "66": "Sim",
+      "91": "Sim",
+      "89": "Sim",
+      "86": "Sim"
+     }
+    }
+   ],
+   "presenca": {
+    "62": "Presente",
+    "63": "Presente",
+    "65": "Presente",
+    "66": "Presente",
+    "67": "Presente",
+    "88": "Presente",
+    "91": "Presente",
+    "89": "Presente",
+    "71": "Presente",
+    "92": "---",
+    "90": "Presente",
+    "96": "Presente",
+    "85": "Presente",
+    "77": "Presente",
+    "83": "Presente",
+    "93": "Presente",
+    "87": "Presente",
+    "86": "Presente"
+   },
+   "url_votacao": "https://nopapercloud.cmembu.sp.gov.br/Arquivo/Documents/SES/364/sessao_364_20261209120332330_e3222bce.pdf?identificador=30003A005300"
+  },
   {
    "id": "363",
    "titulo": "Ordinária N° 39",
@@ -94846,14 +94971,14 @@
   }
  ],
  "catot": {
-  "b": 1538,
+  "b": 1540,
   "o": 162,
   "h": 333,
   "c": 37,
   "l": 274
  },
  "tipos": {
-  "Indicação": 1538,
+  "Indicação": 1540,
   "Moção": 199,
   "Requerimento": 37,
   "Projeto de Lei": 305,
@@ -95669,10 +95794,10 @@
    ]
   }
  ],
- "n_votacoes": 1008,
- "unanimes": 879,
+ "n_votacoes": 1010,
+ "unanimes": 881,
  "valores_voto": {
-  "Sim": 14283,
+  "Sim": 14307,
   "Não": 448,
   "Absteve": 34
  },
