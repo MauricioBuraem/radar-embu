@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10T15:01-03:00",
+ "gerado_em": "2026-12-15T16:08-03:00",
  "fonte": "https://nopapercloud.cmembu.sp.gov.br/spl/",
  "posse": "2025-01-01",
  "salario": {
@@ -9,11 +9,11 @@
  },
  "cadeiras": 21,
  "temas": {
-  "asf": 266,
+  "asf": 268,
   "agu": 99,
-  "laz": 225,
+  "laz": 227,
   "lim": 51,
-  "luz": 88,
+  "luz": 89,
   "seg": 41,
   "sau": 195,
   "bus": 45,
@@ -44,10 +44,10 @@
     "c": 19,
     "l": 35
    },
-   "P": 67,
+   "P": 66,
    "F": 7,
-   "sessoes": 74,
-   "sim": 81,
+   "sessoes": 73,
+   "sim": 79,
    "nao": 11,
    "abst": 0,
    "outros_votos": {},
@@ -131,12 +131,12 @@
     "l": 36,
     "o": 40
    },
-   "P": 67,
+   "P": 66,
    "F": 5,
-   "sessoes": 72,
-   "sim": 328,
-   "nao": 53,
-   "abst": 6,
+   "sessoes": 71,
+   "sim": 325,
+   "nao": 54,
+   "abst": 7,
    "outros_votos": {},
    "naos": [
     {
@@ -310,11 +310,6 @@
      "voto": "abstencao"
     },
     {
-     "data": "2025-08-27",
-     "titulo": "MOÇÃO DE REPÚDIO Nº. 64/2025 DE AUTORIA DO VEREADOR ABEL ARANTES REPÚDIO ÀS DECLARAÇÕES DO VEREADOR DAVISON SANTOS (PSDB) DA CÂMARA MUNICIPAL DE CARAPICUÍBA, PROFERIDAS NA 24ª SESSÃO ORDINÁRIA, CONCERNENTES AO EX-PREFEITO DE EMBU DAS ARTES, NEY SANTOS.",
-     "voto": "nao"
-    },
-    {
      "data": "2025-08-06",
      "titulo": "INDICAÇÕES Nº. 480, 481 E 482/2025 DE AUTORIA DO VEREADOR ROCHINHA Indicação Nº. 480/2025 de autoria do Vereador Reginaldo Rocha Santana – “Indica ao chefe do Poder Executivo Municipal que seja efetuado convênio entre prefeitura e governo do estado para implementação da via transversal ligando a Rodovia Raposo Tavares à BR-116 passando pelo Parque São Leonardo e Chácara Votorantim, ligando à Estra",
      "voto": "nao"
@@ -373,6 +368,21 @@
      "data": "2025-05-21",
      "titulo": "PROJETO DE LEI Nº. 55/2025 DE AUTORIA DO VEREADOR GILSON OLIVEIRA “Institui a SEMANA VIVA EMBU DAS ARTES no Calendário Oﬁcial de Eventos do Município de Embu das Artes.”",
      "voto": "abstencao"
+    },
+    {
+     "data": "2025-04-30",
+     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO PROJETO DE LEI N°. 56/2025",
+     "voto": "abstencao"
+    },
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
+     "voto": "nao"
     },
     {
      "data": "2025-04-02",
@@ -467,6 +477,136 @@
    "naos": []
   },
   {
+   "id": "65",
+   "ap": "Alexandre Campos",
+   "nome": "Alexandre Campos",
+   "partido": "PARTIDO TRABALHISTA BRASILEIRO (PTB)",
+   "sigla": "PTB",
+   "email": "acampos@cmembu.sp.gov.br",
+   "tel": "(11)4785-1561",
+   "cel": "",
+   "foto": "https://nopapercloud.cmembu.sp.gov.br/arquivo/images/pessoas/646754fynjc023iv1xn7.jpg",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/parlamentar.aspx?id=65",
+   "mesa_ultima": "2º Secretário",
+   "mesa_fim": "2024-12-31",
+   "chave": "alexandre campos",
+   "em_exercicio": true,
+   "cat": {
+    "b": 7,
+    "l": 2,
+    "h": 1
+   },
+   "P": 12,
+   "F": 0,
+   "sessoes": 12,
+   "sim": 85,
+   "nao": 20,
+   "abst": 0,
+   "outros_votos": {},
+   "naos": [
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-07",
+     "titulo": "ATA DA 09ª SESSÃO ORDINÁRIA - 02/04/2025",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-07",
+     "titulo": "REQUERIMENTO Nº. 22/2025 DE AUTORIA DO VEREADOR ABEL ARANTES E DEMAIS VEREADORES Requer resposta de forma clara e objetiva seguintes informações e documentos (Hospital veterinário)",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-07",
+     "titulo": "REQUERIMENTO Nº. 23/2025 DE AUTORIA DO VEREADOR ABEL ARANTES E DEMAIS VEREADORES Requer resposta de forma clara e objetiva seguintes informações e documentos (Escola Jequitibá)",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-07",
+     "titulo": "REQUERIMENTO Nº. 24/2025 DE AUTORIA DO VEREADOR ABEL ARANTES E DEMAIS VEREADORES Requer resposta de forma clara e objetiva seguintes informações e documentos (Telhados das Escolas JOSSEI TODA, NEI MAGALI E AMILTON SUGA GALLEGO",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-07",
+     "titulo": "REQUERIMENTO Nº. 25/2025 DE AUTORIA DO VEREADOR ABEL ARANTES E DEMAIS VEREADORES Requer resposta de forma clara e objetiva seguintes informações e documentos (Secretaria Municipal de Mobilidade Urbana)",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-07",
+     "titulo": "REQUERIMENTO Nº. 26/2025 DE AUTORIA DO VEREADOR ABEL ARANTES E DEMAIS VEREADORES Requer resposta de forma clara e objetiva seguintes informações e documentos (Secretaria Municipal de Mobilidade Urbana)",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-07",
+     "titulo": "REQUERIMENTO Nº. 27/2025 DE AUTORIA DO VEREADOR ABEL ARANTES E DEMAIS VEREADORES Requer resposta de forma clara e objetiva seguintes informações e documentos (kit escolar)",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-07",
+     "titulo": "INDICAÇÕES Nº. 392, 393, 394, 395, 396 E 397/2025 DE AUTORIA DO VEREADOR ABEL ARANTES Indicação nº. 392/2025 de autoria do Vereador Abel Rodrigues Arantes – INDICA ao Chefe do Poder Executivo Municipal o prolongamento de logradouro da Estrada de Itapecerica, bem como sua regularização e oﬁcialização do trecho que segue desde a “Churrascaria Westfalen” na Estrada de Itapecerica, Nº 1993/1997, até e",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-03-26",
+     "titulo": "REQUERIMENTO Nº. 17/2025 DE AUTORIA DOS VEREADORES ÍNDIO SILVA, ABEL ARANTES, ABIDAN HENRIQUE, BOBILEL CASTILHO, DIEGO PAIXÃO, GIDEON JÚNIOR, JUNECA, LEO NOVAIS, RICARDO ALMEIDA, URIEL BIAZIN E ZÉ DO PISCINÃO Requer a convocação do Presidente do Sindicato \"Sindbeneﬁcente Cotia e Região\", Sr. Homero Fraccari, para prestar esclarecimentos sobre os atrasos nos pagamentos dos vencimentos dos servidore",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-03-06",
+     "titulo": "REQUERIMENTO Nº. 15/2025 DE AUTORIA DO VEREADOR JUNECA “REQUER DA SECRETARIA DE MOBILIDADE URBANA AS SEGUINTES INFORMAÇÕES E DOCUMENTOS”",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-03-06",
+     "titulo": "REQUERIMENTO Nº. 16/2025 DE AUTORIA DO VEREADOR JUNECA “REQUER DA SECRETARIA DE TECNOLOGIA AS SEGUINTES INFORMAÇÕES DOCUMENTOS”",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-03-06",
+     "titulo": "INDICAÇÃO Nº. 21/2025 DE AUTORIA DO VEREADOR ÍNDIO SILVA Indicação nº. 21/2025 – de autoria do Vereador Gilberto Oliveira da Silva - Indica ao Chefe do Poder Executivo Municipal a instalação de ecopontos, para o adequado descarte de resíduos sólidos, no Bairro Jardim Santo Eduardo.",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-03-06",
+     "titulo": "INDICAÇÕES Nº. 80, 81, 82, 83, 84, 85, 86, 96, 97, E 98/2025 DE AUTORIA DO VEREADOR ABEL ARANTES Indicação nº. 80/2025 – de autoria do Vereador Abel Rodrigues Arantes - INDICA ao Chefe do Poder Executivo Municipal a regularização fundiária para os imóveis do Jardim Santo Antônio, em TODAS as Ruas, Estradas e Vielas descritas na tabela desta indicação pertinentes ao bairro Jardim Santo Antônio, nes",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-03-06",
+     "titulo": "INDICAÇÃO Nº. 147/2025 DE AUTORIA DO VEREADOR GIDEON JÚNIOR Indicação nº. 147/2025 – de autoria do Vereador Gideon Santos do Nascimento Júnior - indica ao chefe do poder executivo municipal, estudos para a construção uma área de lazer completa contendo uma, quadra poliesportiva coberta, pista de caminhada, academia pública de ginástica e playground no Jardim dos Moraes.",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-02-27",
+     "titulo": "REQUERIMENTO Nº. 13/2025 DE AUTORIA DO VEREADOR ÍNDIO SILVA SOLICITA INFORMAÇÕES E EXPLICAÇÕES ACERCA DO ATRASO NA EXECUÇÃO DA OBRA DE ASFALTAMENTO DA RUA NÉLIA AFONSO CEDRO, LOCALIZADA NO BAIRRO ITATUBA, NESTA CIDADE",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-02-27",
+     "titulo": "REQUERIMENTO Nº. 14/2025 DE AUTORIA DO VEREADOR LEO NOVAIS Requer do EMBUPREV – FUNDO DE PREVIDÊNCIA SOCIAL DO MUNICÍPIO DE EMBU DAS ARTES - as seguintes informações e documentos.",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-02-12",
+     "titulo": "REQUERIMENTO Nº 7/2025 DE AUTORIA DO VEREADOR LEO NOVAIS O VEREADOR LEO NOVAIS, NOS TERMOS DO ARTIGO 132 DO REGIMENTO INTERNO, REQUER DA SECRETARIA DE MOBILIDADE URBANA AS SEGUINTES INFORMAÇÕES E DOCUMENTOS",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-02-12",
+     "titulo": "REQUERIMENTO Nº 11/2025 DE AUTORIA DO VEREADOR ZÉ DO PISCINÃO O VEREADOR ZÉ DO PISCINÃO, NOS TERMOS DO ARTIGO 132 DO REGIMENTO INTERNO, REQUER DA SECRETARIA DE DESENVOLVIMENTO SOCIAL AS SEGUINTES INFORMAÇÕES DOCUMENTOS",
+     "voto": "nao"
+    }
+   ]
+  },
+  {
    "id": "66",
    "ap": "Aline Santos",
    "nome": "Aline Santos",
@@ -488,14 +628,24 @@
     "c": 1,
     "l": 11
    },
-   "P": 47,
+   "P": 48,
    "F": 0,
-   "sessoes": 47,
-   "sim": 518,
-   "nao": 13,
+   "sessoes": 48,
+   "sim": 528,
+   "nao": 15,
    "abst": 1,
    "outros_votos": {},
    "naos": [
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
+     "voto": "nao"
+    },
     {
      "data": "2025-04-07",
      "titulo": "ATA DA 09ª SESSÃO ORDINÁRIA - 02/04/2025",
@@ -584,15 +734,15 @@
    "chave": "betinho souza",
    "em_exercicio": false,
    "cat": {
-    "b": 58,
+    "b": 60,
     "h": 22,
     "l": 5,
     "o": 3
    },
-   "P": 55,
+   "P": 53,
    "F": 0,
-   "sessoes": 55,
-   "sim": 589,
+   "sessoes": 53,
+   "sim": 563,
    "nao": 22,
    "abst": 0,
    "outros_votos": {},
@@ -734,14 +884,24 @@
    "P": 71,
    "F": 1,
    "sessoes": 72,
-   "sim": 639,
-   "nao": 13,
+   "sim": 646,
+   "nao": 15,
    "abst": 0,
    "outros_votos": {},
    "naos": [
     {
      "data": "2025-06-18",
      "titulo": "INDICAÇÕES Nº. 558, 563, 569, 570 E 571/2025 DE AUTORIA DO VEREADOR LÚCIO COSTA Indicação Nº. 558/2025 de autoria do Vereador Renato Lúcio da Costa Barboza – “INDICA que seja realizado estudo para a instalação de radar eletrônico de velocidade na Rua Guaiuba altura do número 50, no Bairro Jardim Vista Alegre”; Indicação Nº. 563/2025 de autoria do Vereador Renato Lúcio da Costa Barboza – “INDICA ao",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
      "voto": "nao"
     },
     {
@@ -807,35 +967,6 @@
    ]
   },
   {
-   "id": "97",
-   "ap": "Bulhões do Embu",
-   "nome": "ORLANDO SILVA DE BULHÕES",
-   "partido": "PARTIDO SOCIAL DEMOCRÁTICO (PSD)",
-   "sigla": "PSD",
-   "email": "",
-   "tel": "",
-   "cel": "",
-   "foto": "https://nopapercloud.cmembu.sp.gov.br/arquivo/images/pessoas/yk184g010cm77r1e74e4jpeg.jpeg",
-   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/parlamentar.aspx?id=97",
-   "mesa_ultima": "",
-   "mesa_fim": "",
-   "chave": "bulhoes do embu",
-   "em_exercicio": false,
-   "cat": {
-    "b": 18,
-    "h": 7,
-    "l": 1
-   },
-   "P": 17,
-   "F": 0,
-   "sessoes": 17,
-   "sim": 264,
-   "nao": 0,
-   "abst": 0,
-   "outros_votos": {},
-   "naos": []
-  },
-  {
    "id": "88",
    "ap": "Diego Paixão",
    "nome": "Diego Paixão",
@@ -858,13 +989,23 @@
     "o": 24
    },
    "P": 71,
-   "F": 1,
-   "sessoes": 72,
-   "sim": 805,
-   "nao": 12,
+   "F": 0,
+   "sessoes": 71,
+   "sim": 799,
+   "nao": 14,
    "abst": 0,
    "outros_votos": {},
    "naos": [
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
+     "voto": "nao"
+    },
     {
      "data": "2025-04-02",
      "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3858/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao autógrafo nº3858 referente ao Projeto de Lei 22/2025 que teria como matéria \"Autoriza a criação da escola de formação de Educadores da Rede de ensino Municipal de Embu das Artes e dá outras providências\", de autoria do eminente Vereador Abidan Henrique da Silva.",
@@ -949,17 +1090,27 @@
     "l": 32,
     "o": 23
    },
-   "P": 61,
+   "P": 60,
    "F": 1,
-   "sessoes": 62,
-   "sim": 684,
-   "nao": 13,
+   "sessoes": 61,
+   "sim": 665,
+   "nao": 15,
    "abst": 0,
    "outros_votos": {},
    "naos": [
     {
      "data": "2026-09-23",
      "titulo": "INDICAÇÃO Nº. 518/2026 DE AUTORIA DO VEREADOR ÍNDIO SILVA Indicação Nº. 518/2026 de autoria do Senhor Vereador Gilberto Oliveira da Silva: “Indica ao Chefe do Poder Executivo Municipal, estudos para a implementação de um campo de futebol denominado “Arena Guerra”, na Praça Maria Luiza, conhecida como Bosque do Batista”;",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
      "voto": "nao"
     },
     {
@@ -1045,14 +1196,19 @@
     "l": 3,
     "o": 2
    },
-   "P": 66,
+   "P": 65,
    "F": 0,
-   "sessoes": 66,
-   "sim": 800,
-   "nao": 18,
+   "sessoes": 65,
+   "sim": 783,
+   "nao": 19,
    "abst": 0,
    "outros_votos": {},
    "naos": [
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
+     "voto": "nao"
+    },
     {
      "data": "2025-04-07",
      "titulo": "ATA DA 09ª SESSÃO ORDINÁRIA - 02/04/2025",
@@ -1146,6 +1302,212 @@
    ]
   },
   {
+   "id": "89",
+   "ap": "Gustavo Arenzon",
+   "nome": "Gustavo Arenzon",
+   "partido": "PARTIDO SOCIAL DEMOCRÁTICO (PSD)",
+   "sigla": "PSD",
+   "email": "",
+   "tel": "",
+   "cel": "",
+   "foto": "",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/parlamentar.aspx?id=89",
+   "mesa_ultima": "",
+   "mesa_fim": "",
+   "chave": "gustavo arenzon",
+   "em_exercicio": true,
+   "cat": {
+    "b": 30,
+    "h": 14,
+    "o": 3,
+    "l": 3
+   },
+   "P": 49,
+   "F": 0,
+   "sessoes": 49,
+   "sim": 531,
+   "nao": 35,
+   "abst": 0,
+   "outros_votos": {},
+   "naos": [
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-07",
+     "titulo": "ATA DA 09ª SESSÃO ORDINÁRIA - 02/04/2025",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-07",
+     "titulo": "REQUERIMENTO Nº. 22/2025 DE AUTORIA DO VEREADOR ABEL ARANTES E DEMAIS VEREADORES Requer resposta de forma clara e objetiva seguintes informações e documentos (Hospital veterinário)",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-07",
+     "titulo": "REQUERIMENTO Nº. 23/2025 DE AUTORIA DO VEREADOR ABEL ARANTES E DEMAIS VEREADORES Requer resposta de forma clara e objetiva seguintes informações e documentos (Escola Jequitibá)",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-07",
+     "titulo": "REQUERIMENTO Nº. 24/2025 DE AUTORIA DO VEREADOR ABEL ARANTES E DEMAIS VEREADORES Requer resposta de forma clara e objetiva seguintes informações e documentos (Telhados das Escolas JOSSEI TODA, NEI MAGALI E AMILTON SUGA GALLEGO",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-07",
+     "titulo": "REQUERIMENTO Nº. 25/2025 DE AUTORIA DO VEREADOR ABEL ARANTES E DEMAIS VEREADORES Requer resposta de forma clara e objetiva seguintes informações e documentos (Secretaria Municipal de Mobilidade Urbana)",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-07",
+     "titulo": "REQUERIMENTO Nº. 26/2025 DE AUTORIA DO VEREADOR ABEL ARANTES E DEMAIS VEREADORES Requer resposta de forma clara e objetiva seguintes informações e documentos (Secretaria Municipal de Mobilidade Urbana)",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-07",
+     "titulo": "REQUERIMENTO Nº. 27/2025 DE AUTORIA DO VEREADOR ABEL ARANTES E DEMAIS VEREADORES Requer resposta de forma clara e objetiva seguintes informações e documentos (kit escolar)",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-07",
+     "titulo": "INDICAÇÕES Nº. 192, 193, 194, 195, 196, 197, 198, 199, 200 E 201/2025 DE AUTORIA DO VEREADOR GIDEON JÚNIOR Indicação nº. 192/2025 de autoria do Vereador Gideon Santos do Nascimento Júnior - INDICA ao Chefe do Poder Executivo Municipal que seja efetuado, em caráter de urgência, estudos sobre a “Instalação de ar condicionado e troca de Mobília na Unidade Básica de Saúde UBS Maria de Lemos (Jardim Sa",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-07",
+     "titulo": "INDICAÇÕES Nº. 370, 384 E 385/2025 DE AUTORIA DO VEREADOR ZÉ DO PISCINÃO Indicação nº. 370/2025 de autoria do Vereador José Ramalho da Silva – INDICA ao Chefe do Poder Executivo Municipal o estudo de viabilidade e a modiﬁcação do sentido da Rua Florença, Vila Carmem, Embu das Artes, para sentido único. Indicação nº. 384/2025 de autoria do Vereador José Ramalho da Silva – INDICA ao Chefe do Poder E",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-07",
+     "titulo": "INDICAÇÃO Nº. 371/2025 DE AUTORIA DO VEREADOR RICARDO ALMEIDA Indicação nº. 371/2025 de autoria do Vereador Ricardo Almeida dos Santos – INDICA ao Chefe do Poder Executivo que realize estudo junto a Secretaria Municipal de Esportes e Lazer para a instalação de uma Areninha Esportiva na Estrada dos Orquidóﬁlos, terreno em frente ao número 584, no Engenho Velho.",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-07",
+     "titulo": "INDICAÇÕES Nº. 366, 378, 379, 380 E 381/2025 DE AUTORIA DO VEREADOR ABIDAN HENRIQUE Indicação nº. 366/2025 de autoria do Vereador Abidan Henrique da Silva – INDICA ao Chefe do Poder Executivo Municipal que seja efetuado estudo para a instalação de Portaria para acesso ao Parque Francisco Rizzo, escadaria ecológica, parque recreativo e mirante, localizado na Estr. dos Orquidóﬁlos, 1011 - Chácaras M",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-07",
+     "titulo": "INDICAÇÃO Nº. 386/2025 DE AUTORIA DO VEREADOR LEO NOVAIS Indicação nº. 386/2025 de autoria do Vereador Leonel Augusto de Novais Filho – INDICA ao Chefe do Poder Executivo Municipal a implementação de creches para idosos, neste município.",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-07",
+     "titulo": "INDICAÇÕES Nº. 387, 388, 389, 390 E 391/2025 DE AUTORIA DO VEREADOR URIEL BIAZIN Indicação nº. 387/2025 de autoria do Vereador Uriel de Sousa Biazin - INDICA ao Chefe do Poder Executivo Municipal a reforma nos vestiários do campo de futebol, localizado na rua Marabá, Jardim Santa Tereza, Embu das Artes - SP - CEP 06813-440. Indicação nº. 388/2025 de autoria do Vereador Uriel de Sousa Biazin – INDI",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-07",
+     "titulo": "INDICAÇÕES Nº. 392, 393, 394, 395, 396 E 397/2025 DE AUTORIA DO VEREADOR ABEL ARANTES Indicação nº. 392/2025 de autoria do Vereador Abel Rodrigues Arantes – INDICA ao Chefe do Poder Executivo Municipal o prolongamento de logradouro da Estrada de Itapecerica, bem como sua regularização e oﬁcialização do trecho que segue desde a “Churrascaria Westfalen” na Estrada de Itapecerica, Nº 1993/1997, até e",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-02",
+     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO VETO TOTAL AO AUTÓGRAFO Nº. 3858/2025",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-02",
+     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO VETO TOTAL AO AUTÓGRAFO Nº. 3860/2025",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-02",
+     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO VETO TOTAL AO AUTÓGRAFO Nº. 3861/2025",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-02",
+     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO VETO TOTAL AO AUTÓGRAFO Nº. 3862/2025",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-02",
+     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO PROJETO DE LEI COMPLEMENTAR Nº. 03/2025",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-03-26",
+     "titulo": "REQUERIMENTO Nº. 17/2025 DE AUTORIA DOS VEREADORES ÍNDIO SILVA, ABEL ARANTES, ABIDAN HENRIQUE, BOBILEL CASTILHO, DIEGO PAIXÃO, GIDEON JÚNIOR, JUNECA, LEO NOVAIS, RICARDO ALMEIDA, URIEL BIAZIN E ZÉ DO PISCINÃO Requer a convocação do Presidente do Sindicato \"Sindbeneﬁcente Cotia e Região\", Sr. Homero Fraccari, para prestar esclarecimentos sobre os atrasos nos pagamentos dos vencimentos dos servidore",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-03-06",
+     "titulo": "REQUERIMENTO Nº. 15/2025 DE AUTORIA DO VEREADOR JUNECA “REQUER DA SECRETARIA DE MOBILIDADE URBANA AS SEGUINTES INFORMAÇÕES E DOCUMENTOS”",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-03-06",
+     "titulo": "REQUERIMENTO Nº. 16/2025 DE AUTORIA DO VEREADOR JUNECA “REQUER DA SECRETARIA DE TECNOLOGIA AS SEGUINTES INFORMAÇÕES DOCUMENTOS”",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-03-06",
+     "titulo": "INDICAÇÃO Nº. 21/2025 DE AUTORIA DO VEREADOR ÍNDIO SILVA Indicação nº. 21/2025 – de autoria do Vereador Gilberto Oliveira da Silva - Indica ao Chefe do Poder Executivo Municipal a instalação de ecopontos, para o adequado descarte de resíduos sólidos, no Bairro Jardim Santo Eduardo.",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-03-06",
+     "titulo": "INDICAÇÕES Nº. 80, 81, 82, 83, 84, 85, 86, 96, 97, E 98/2025 DE AUTORIA DO VEREADOR ABEL ARANTES Indicação nº. 80/2025 – de autoria do Vereador Abel Rodrigues Arantes - INDICA ao Chefe do Poder Executivo Municipal a regularização fundiária para os imóveis do Jardim Santo Antônio, em TODAS as Ruas, Estradas e Vielas descritas na tabela desta indicação pertinentes ao bairro Jardim Santo Antônio, nes",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-03-06",
+     "titulo": "INDICAÇÃO Nº. 147/2025 DE AUTORIA DO VEREADOR GIDEON JÚNIOR Indicação nº. 147/2025 – de autoria do Vereador Gideon Santos do Nascimento Júnior - indica ao chefe do poder executivo municipal, estudos para a construção uma área de lazer completa contendo uma, quadra poliesportiva coberta, pista de caminhada, academia pública de ginástica e playground no Jardim dos Moraes.",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-02-27",
+     "titulo": "REQUERIMENTO Nº. 13/2025 DE AUTORIA DO VEREADOR ÍNDIO SILVA SOLICITA INFORMAÇÕES E EXPLICAÇÕES ACERCA DO ATRASO NA EXECUÇÃO DA OBRA DE ASFALTAMENTO DA RUA NÉLIA AFONSO CEDRO, LOCALIZADA NO BAIRRO ITATUBA, NESTA CIDADE",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-02-27",
+     "titulo": "REQUERIMENTO Nº. 14/2025 DE AUTORIA DO VEREADOR LEO NOVAIS Requer do EMBUPREV – FUNDO DE PREVIDÊNCIA SOCIAL DO MUNICÍPIO DE EMBU DAS ARTES - as seguintes informações e documentos.",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-02-12",
+     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO PROJETO DE LEI Nº. 19/2025.",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-02-12",
+     "titulo": "PROJETO DE LEI Nº. 16/2025 DE AUTORIA DOS VEREADORES ABIDAN HENRIQUE, ABEL ARANTES, BOBILEL CASTILHO, DIEGO PAIXÃO, GIDEON JUNIOR, ÍNDIO SILVA, JUNECA, LEO NOVAIS, RICARDO ALMEIDA, URIEL BIAZIN E ZÉ DO PISCINÃO REGULAMENTA O INCISO VII DO ARTIGO 15 DA LEI ORGÂNICA MUNICIPAL QUE TRATA DA FISCALIZAÇÃO E CONTROLE EXTERNO DOS ATOS DO PODER EXECUTIVO, INCLUÍDOS OS DA ADMINISTRAÇÃO INDIRETA, PERMITINDO ",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-02-12",
+     "titulo": "REQUERIMENTO Nº 8/2025 DE AUTORIA DO VEREADOR JUNECA O VEREADOR JUNECA, NOS TERMOS DO ARTIGO 132 DO REGIMENTO INTERNO, REQUER DA SECRETARIA DE SERVIÇOS URBANOS AS SEGUINTES INFORMAÇÕES E DOCUMENTOS",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-02-12",
+     "titulo": "REQUERIMENTO Nº 9/2025 DE AUTORIA DO VEREADOR ABIDAN HENRIQUE O VEREADOR ABIDAN HENRIQUE DA SILVA, NOS TERMOS DO ARTIGO 132 DO REGIMENTO INTERNO, REQUER DA SECRETARIA DE EDUCAÇÃO AS SEGUINTES INFORMAÇÕES E DOCUMENTOS",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-02-12",
+     "titulo": "REQUERIMENTO Nº 10/2025 DE AUTORIA DO VEREADOR ÍNDIO SILVA O VEREADOR ÍNDIO SILVA, NOS TERMOS DO ARTIGO 132 DO REGIMENTO INTERNO, REQUER DA SECRETARIA DE FINANÇAS AS SEGUINTES INFORMAÇÕES E DOCUMENTOS",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-02-12",
+     "titulo": "REQUERIMENTO Nº 11/2025 DE AUTORIA DO VEREADOR ZÉ DO PISCINÃO O VEREADOR ZÉ DO PISCINÃO, NOS TERMOS DO ARTIGO 132 DO REGIMENTO INTERNO, REQUER DA SECRETARIA DE DESENVOLVIMENTO SOCIAL AS SEGUINTES INFORMAÇÕES DOCUMENTOS",
+     "voto": "nao"
+    }
+   ]
+  },
+  {
    "id": "71",
    "ap": "Índio Silva",
    "nome": "Índio Silva",
@@ -1167,14 +1529,24 @@
     "c": 20,
     "l": 32
    },
-   "P": 74,
+   "P": 73,
    "F": 0,
-   "sessoes": 74,
-   "sim": 825,
-   "nao": 11,
+   "sessoes": 73,
+   "sim": 815,
+   "nao": 13,
    "abst": 0,
    "outros_votos": {},
    "naos": [
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
+     "voto": "nao"
+    },
     {
      "data": "2025-04-02",
      "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3860/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo nº 3860 referente ao Projeto de Lei 28/2025 que teria como matéria \"Autoriza o Poder Executivo Municipal a celebrar convênios com Empresas e Organizações da Sociedade Civil para viabilizar a instalação de pontos de apoio para motoboys\"",
@@ -1257,10 +1629,20 @@
    "F": 2,
    "sessoes": 59,
    "sim": 609,
-   "nao": 20,
+   "nao": 22,
    "abst": 0,
    "outros_votos": {},
    "naos": [
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
+     "voto": "nao"
+    },
     {
      "data": "2025-04-07",
      "titulo": "ATA DA 09ª SESSÃO ORDINÁRIA - 02/04/2025",
@@ -1379,23 +1761,33 @@
    "chave": "juneca",
    "em_exercicio": false,
    "cat": {
-    "b": 134,
+    "b": 138,
     "h": 16,
     "c": 21,
     "l": 25,
     "o": 3
    },
-   "P": 68,
+   "P": 67,
    "F": 0,
-   "sessoes": 68,
-   "sim": 716,
-   "nao": 12,
+   "sessoes": 67,
+   "sim": 706,
+   "nao": 14,
    "abst": 0,
    "outros_votos": {},
    "naos": [
     {
      "data": "2026-09-23",
      "titulo": "INDICAÇÃO Nº. 521/2026 DE AUTORIA DO VEREADOR LEO NOVAIS Indicação Nº. 521/2026 de autoria do Senhor Vereador Leo Novais: “Indica ao Chefe do Poder Executivo Municipal a realização de estudos e ampliação do horário de atendimento em período integral da Escola Municipal Jeanete Beauchamp, localizada na Rua Oliveira, nº 371, bairro Santo Eduardo, estendendo o horário de encerramento do expediente da",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
      "voto": "nao"
     },
     {
@@ -1477,14 +1869,24 @@
     "c": 19,
     "l": 47
    },
-   "P": 69,
+   "P": 68,
    "F": 0,
-   "sessoes": 69,
-   "sim": 778,
-   "nao": 12,
+   "sessoes": 68,
+   "sim": 762,
+   "nao": 14,
    "abst": 0,
    "outros_votos": {},
    "naos": [
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
+     "voto": "nao"
+    },
     {
      "data": "2025-04-02",
      "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3858/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao autógrafo nº3858 referente ao Projeto de Lei 22/2025 que teria como matéria \"Autoriza a criação da escola de formação de Educadores da Rede de ensino Municipal de Embu das Artes e dá outras providências\", de autoria do eminente Vereador Abidan Henrique da Silva.",
@@ -1548,42 +1950,6 @@
    ]
   },
   {
-   "id": "95",
-   "ap": "Marcão do Povo",
-   "nome": "Marcão do Povo",
-   "partido": "AVANTE (AVANTE)",
-   "sigla": "AVANTE",
-   "email": "",
-   "tel": "",
-   "cel": "",
-   "foto": "https://nopapercloud.cmembu.sp.gov.br/arquivo/images/pessoas/hb2ryvnypmv5482112h0.jpg",
-   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/parlamentar.aspx?id=95",
-   "mesa_ultima": "",
-   "mesa_fim": "",
-   "chave": "marcao do povo",
-   "em_exercicio": false,
-   "cat": {
-    "b": 28,
-    "l": 1,
-    "h": 4,
-    "o": 2
-   },
-   "P": 61,
-   "F": 0,
-   "sessoes": 61,
-   "sim": 755,
-   "nao": 0,
-   "abst": 1,
-   "outros_votos": {},
-   "naos": [
-    {
-     "data": "2026-08-19",
-     "titulo": "INDICAÇÕES Nº. 303, 305, 314, 321 E 325/2026 DE AUTORIA DO VEREADOR ROCHINHA Indicação Nº. 303/2026 de autoria do Senhor Vereador Reginaldo Rocha Santana: “Indica ao Chefe do Poder Executivo Municipal a criação do Cadastro Municipal de Protetores e Cuidadores Individuais de Animais, no município de Embu das Artes, com o objetivo de identiﬁcar, reconhecer e apoiar cidadãos que voluntariamente cuida",
-     "voto": "abstencao"
-    }
-   ]
-  },
-  {
    "id": "96",
    "ap": "Marcio Kleison de Sa",
    "nome": "MARCIO KLEISON DE SA E SILVA",
@@ -1635,17 +2001,27 @@
     "l": 27,
     "o": 1
    },
-   "P": 38,
+   "P": 39,
    "F": 0,
-   "sessoes": 38,
-   "sim": 315,
-   "nao": 12,
+   "sessoes": 39,
+   "sim": 325,
+   "nao": 14,
    "abst": 0,
    "outros_votos": {},
    "naos": [
     {
      "data": "2026-09-02",
      "titulo": "INDICAÇÕES Nº. 415, 416, 420 E 462/2026 DE AUTORIA DO VEREADOR JUNECA Indicação Nº. 415/2026 de autoria do Senhor Vereador Edivaldo Floriano dos Santos Filho: “Indica ao Chefe do Poder Executivo Municipal o recapeamento de toda a extensão da Estrada Jerusalém, no bairro Chácaras Caxingui, em Embu das Artes, estado de São Paulo”; Indicação Nº. 416/2026 de autoria do Senhor Vereador Edivaldo Florian",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
      "voto": "nao"
     },
     {
@@ -1727,14 +2103,19 @@
     "c": 2,
     "l": 21
    },
-   "P": 67,
+   "P": 66,
    "F": 2,
-   "sessoes": 69,
-   "sim": 757,
-   "nao": 23,
+   "sessoes": 68,
+   "sim": 752,
+   "nao": 24,
    "abst": 3,
    "outros_votos": {},
    "naos": [
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
+     "voto": "nao"
+    },
     {
      "data": "2025-04-07",
      "titulo": "ATA DA 09ª SESSÃO ORDINÁRIA - 02/04/2025",
@@ -1892,11 +2273,21 @@
    "P": 68,
    "F": 0,
    "sessoes": 68,
-   "sim": 795,
-   "nao": 29,
+   "sim": 793,
+   "nao": 31,
    "abst": 2,
    "outros_votos": {},
    "naos": [
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
+     "voto": "nao"
+    },
     {
      "data": "2025-04-07",
      "titulo": "ATA DA 09ª SESSÃO ORDINÁRIA - 02/04/2025",
@@ -2071,19 +2462,29 @@
    "em_exercicio": true,
    "cat": {
     "b": 84,
-    "h": 39,
+    "h": 40,
     "o": 9,
     "c": 2,
     "l": 40
    },
-   "P": 64,
+   "P": 63,
    "F": 0,
-   "sessoes": 64,
-   "sim": 776,
-   "nao": 30,
+   "sessoes": 63,
+   "sim": 755,
+   "nao": 32,
    "abst": 4,
    "outros_votos": {},
    "naos": [
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
+     "voto": "nao"
+    },
     {
      "data": "2025-04-07",
      "titulo": "ATA DA 09ª SESSÃO ORDINÁRIA - 02/04/2025",
@@ -2278,14 +2679,24 @@
     "c": 19,
     "l": 23
    },
-   "P": 71,
+   "P": 70,
    "F": 1,
-   "sessoes": 72,
-   "sim": 864,
-   "nao": 12,
+   "sessoes": 71,
+   "sim": 846,
+   "nao": 14,
    "abst": 0,
    "outros_votos": {},
    "naos": [
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
+     "voto": "nao"
+    },
     {
      "data": "2025-04-02",
      "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3858/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao autógrafo nº3858 referente ao Projeto de Lei 22/2025 que teria como matéria \"Autoriza a criação da escola de formação de Educadores da Rede de ensino Municipal de Embu das Artes e dá outras providências\", de autoria do eminente Vereador Abidan Henrique da Silva.",
@@ -2349,124 +2760,33 @@
    ]
   },
   {
-   "id": "65",
-   "ap": "Alexandre Campos",
-   "nome": "Alexandre Campos",
-   "partido": "PARTIDO TRABALHISTA BRASILEIRO (PTB)",
-   "sigla": "PTB",
-   "email": "acampos@cmembu.sp.gov.br",
-   "tel": "(11)4785-1561",
+   "id": "97",
+   "ap": "Bulhões do Embu",
+   "nome": "ORLANDO SILVA DE BULHÕES",
+   "partido": "PARTIDO SOCIAL DEMOCRÁTICO (PSD)",
+   "sigla": "PSD",
+   "email": "",
+   "tel": "",
    "cel": "",
-   "foto": "https://nopapercloud.cmembu.sp.gov.br/arquivo/images/pessoas/646754fynjc023iv1xn7.jpg",
-   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/parlamentar.aspx?id=65",
-   "mesa_ultima": "2º Secretário",
-   "mesa_fim": "2024-12-31",
-   "chave": "alexandre campos",
-   "em_exercicio": true,
+   "foto": "https://nopapercloud.cmembu.sp.gov.br/arquivo/images/pessoas/yk184g010cm77r1e74e4jpeg.jpeg",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/parlamentar.aspx?id=97",
+   "mesa_ultima": "",
+   "mesa_fim": "",
+   "chave": "bulhoes do embu",
+   "em_exercicio": false,
    "cat": {
-    "b": 7,
-    "l": 2,
-    "h": 1
+    "b": 18,
+    "h": 7,
+    "l": 1
    },
-   "P": 11,
+   "P": 17,
    "F": 0,
-   "sessoes": 11,
-   "sim": 73,
-   "nao": 18,
+   "sessoes": 17,
+   "sim": 264,
+   "nao": 0,
    "abst": 0,
    "outros_votos": {},
-   "naos": [
-    {
-     "data": "2025-04-07",
-     "titulo": "ATA DA 09ª SESSÃO ORDINÁRIA - 02/04/2025",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-07",
-     "titulo": "REQUERIMENTO Nº. 22/2025 DE AUTORIA DO VEREADOR ABEL ARANTES E DEMAIS VEREADORES Requer resposta de forma clara e objetiva seguintes informações e documentos (Hospital veterinário)",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-07",
-     "titulo": "REQUERIMENTO Nº. 23/2025 DE AUTORIA DO VEREADOR ABEL ARANTES E DEMAIS VEREADORES Requer resposta de forma clara e objetiva seguintes informações e documentos (Escola Jequitibá)",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-07",
-     "titulo": "REQUERIMENTO Nº. 24/2025 DE AUTORIA DO VEREADOR ABEL ARANTES E DEMAIS VEREADORES Requer resposta de forma clara e objetiva seguintes informações e documentos (Telhados das Escolas JOSSEI TODA, NEI MAGALI E AMILTON SUGA GALLEGO",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-07",
-     "titulo": "REQUERIMENTO Nº. 25/2025 DE AUTORIA DO VEREADOR ABEL ARANTES E DEMAIS VEREADORES Requer resposta de forma clara e objetiva seguintes informações e documentos (Secretaria Municipal de Mobilidade Urbana)",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-07",
-     "titulo": "REQUERIMENTO Nº. 26/2025 DE AUTORIA DO VEREADOR ABEL ARANTES E DEMAIS VEREADORES Requer resposta de forma clara e objetiva seguintes informações e documentos (Secretaria Municipal de Mobilidade Urbana)",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-07",
-     "titulo": "REQUERIMENTO Nº. 27/2025 DE AUTORIA DO VEREADOR ABEL ARANTES E DEMAIS VEREADORES Requer resposta de forma clara e objetiva seguintes informações e documentos (kit escolar)",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-07",
-     "titulo": "INDICAÇÕES Nº. 392, 393, 394, 395, 396 E 397/2025 DE AUTORIA DO VEREADOR ABEL ARANTES Indicação nº. 392/2025 de autoria do Vereador Abel Rodrigues Arantes – INDICA ao Chefe do Poder Executivo Municipal o prolongamento de logradouro da Estrada de Itapecerica, bem como sua regularização e oﬁcialização do trecho que segue desde a “Churrascaria Westfalen” na Estrada de Itapecerica, Nº 1993/1997, até e",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-03-26",
-     "titulo": "REQUERIMENTO Nº. 17/2025 DE AUTORIA DOS VEREADORES ÍNDIO SILVA, ABEL ARANTES, ABIDAN HENRIQUE, BOBILEL CASTILHO, DIEGO PAIXÃO, GIDEON JÚNIOR, JUNECA, LEO NOVAIS, RICARDO ALMEIDA, URIEL BIAZIN E ZÉ DO PISCINÃO Requer a convocação do Presidente do Sindicato \"Sindbeneﬁcente Cotia e Região\", Sr. Homero Fraccari, para prestar esclarecimentos sobre os atrasos nos pagamentos dos vencimentos dos servidore",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-03-06",
-     "titulo": "REQUERIMENTO Nº. 15/2025 DE AUTORIA DO VEREADOR JUNECA “REQUER DA SECRETARIA DE MOBILIDADE URBANA AS SEGUINTES INFORMAÇÕES E DOCUMENTOS”",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-03-06",
-     "titulo": "REQUERIMENTO Nº. 16/2025 DE AUTORIA DO VEREADOR JUNECA “REQUER DA SECRETARIA DE TECNOLOGIA AS SEGUINTES INFORMAÇÕES DOCUMENTOS”",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-03-06",
-     "titulo": "INDICAÇÃO Nº. 21/2025 DE AUTORIA DO VEREADOR ÍNDIO SILVA Indicação nº. 21/2025 – de autoria do Vereador Gilberto Oliveira da Silva - Indica ao Chefe do Poder Executivo Municipal a instalação de ecopontos, para o adequado descarte de resíduos sólidos, no Bairro Jardim Santo Eduardo.",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-03-06",
-     "titulo": "INDICAÇÕES Nº. 80, 81, 82, 83, 84, 85, 86, 96, 97, E 98/2025 DE AUTORIA DO VEREADOR ABEL ARANTES Indicação nº. 80/2025 – de autoria do Vereador Abel Rodrigues Arantes - INDICA ao Chefe do Poder Executivo Municipal a regularização fundiária para os imóveis do Jardim Santo Antônio, em TODAS as Ruas, Estradas e Vielas descritas na tabela desta indicação pertinentes ao bairro Jardim Santo Antônio, nes",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-03-06",
-     "titulo": "INDICAÇÃO Nº. 147/2025 DE AUTORIA DO VEREADOR GIDEON JÚNIOR Indicação nº. 147/2025 – de autoria do Vereador Gideon Santos do Nascimento Júnior - indica ao chefe do poder executivo municipal, estudos para a construção uma área de lazer completa contendo uma, quadra poliesportiva coberta, pista de caminhada, academia pública de ginástica e playground no Jardim dos Moraes.",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-02-27",
-     "titulo": "REQUERIMENTO Nº. 13/2025 DE AUTORIA DO VEREADOR ÍNDIO SILVA SOLICITA INFORMAÇÕES E EXPLICAÇÕES ACERCA DO ATRASO NA EXECUÇÃO DA OBRA DE ASFALTAMENTO DA RUA NÉLIA AFONSO CEDRO, LOCALIZADA NO BAIRRO ITATUBA, NESTA CIDADE",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-02-27",
-     "titulo": "REQUERIMENTO Nº. 14/2025 DE AUTORIA DO VEREADOR LEO NOVAIS Requer do EMBUPREV – FUNDO DE PREVIDÊNCIA SOCIAL DO MUNICÍPIO DE EMBU DAS ARTES - as seguintes informações e documentos.",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-02-12",
-     "titulo": "REQUERIMENTO Nº 7/2025 DE AUTORIA DO VEREADOR LEO NOVAIS O VEREADOR LEO NOVAIS, NOS TERMOS DO ARTIGO 132 DO REGIMENTO INTERNO, REQUER DA SECRETARIA DE MOBILIDADE URBANA AS SEGUINTES INFORMAÇÕES E DOCUMENTOS",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-02-12",
-     "titulo": "REQUERIMENTO Nº 11/2025 DE AUTORIA DO VEREADOR ZÉ DO PISCINÃO O VEREADOR ZÉ DO PISCINÃO, NOS TERMOS DO ARTIGO 132 DO REGIMENTO INTERNO, REQUER DA SECRETARIA DE DESENVOLVIMENTO SOCIAL AS SEGUINTES INFORMAÇÕES DOCUMENTOS",
-     "voto": "nao"
-    }
-   ]
+   "naos": []
   },
   {
    "id": "74",
@@ -2488,14 +2808,24 @@
     "h": 2,
     "l": 2
    },
-   "P": 9,
+   "P": 10,
    "F": 0,
-   "sessoes": 9,
-   "sim": 76,
-   "nao": 25,
+   "sessoes": 10,
+   "sim": 87,
+   "nao": 27,
    "abst": 1,
    "outros_votos": {},
    "naos": [
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
+     "voto": "nao"
+    },
     {
      "data": "2025-04-07",
      "titulo": "ATA DA 09ª SESSÃO ORDINÁRIA - 02/04/2025",
@@ -2629,202 +2959,6 @@
    ]
   },
   {
-   "id": "89",
-   "ap": "Gustavo Arenzon",
-   "nome": "Gustavo Arenzon",
-   "partido": "PARTIDO SOCIAL DEMOCRÁTICO (PSD)",
-   "sigla": "PSD",
-   "email": "",
-   "tel": "",
-   "cel": "",
-   "foto": "",
-   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/parlamentar.aspx?id=89",
-   "mesa_ultima": "",
-   "mesa_fim": "",
-   "chave": "gustavo arenzon",
-   "em_exercicio": true,
-   "cat": {
-    "b": 30,
-    "h": 14,
-    "o": 3,
-    "l": 3
-   },
-   "P": 50,
-   "F": 0,
-   "sessoes": 50,
-   "sim": 541,
-   "nao": 33,
-   "abst": 0,
-   "outros_votos": {},
-   "naos": [
-    {
-     "data": "2025-04-07",
-     "titulo": "ATA DA 09ª SESSÃO ORDINÁRIA - 02/04/2025",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-07",
-     "titulo": "REQUERIMENTO Nº. 22/2025 DE AUTORIA DO VEREADOR ABEL ARANTES E DEMAIS VEREADORES Requer resposta de forma clara e objetiva seguintes informações e documentos (Hospital veterinário)",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-07",
-     "titulo": "REQUERIMENTO Nº. 23/2025 DE AUTORIA DO VEREADOR ABEL ARANTES E DEMAIS VEREADORES Requer resposta de forma clara e objetiva seguintes informações e documentos (Escola Jequitibá)",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-07",
-     "titulo": "REQUERIMENTO Nº. 24/2025 DE AUTORIA DO VEREADOR ABEL ARANTES E DEMAIS VEREADORES Requer resposta de forma clara e objetiva seguintes informações e documentos (Telhados das Escolas JOSSEI TODA, NEI MAGALI E AMILTON SUGA GALLEGO",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-07",
-     "titulo": "REQUERIMENTO Nº. 25/2025 DE AUTORIA DO VEREADOR ABEL ARANTES E DEMAIS VEREADORES Requer resposta de forma clara e objetiva seguintes informações e documentos (Secretaria Municipal de Mobilidade Urbana)",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-07",
-     "titulo": "REQUERIMENTO Nº. 26/2025 DE AUTORIA DO VEREADOR ABEL ARANTES E DEMAIS VEREADORES Requer resposta de forma clara e objetiva seguintes informações e documentos (Secretaria Municipal de Mobilidade Urbana)",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-07",
-     "titulo": "REQUERIMENTO Nº. 27/2025 DE AUTORIA DO VEREADOR ABEL ARANTES E DEMAIS VEREADORES Requer resposta de forma clara e objetiva seguintes informações e documentos (kit escolar)",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-07",
-     "titulo": "INDICAÇÕES Nº. 192, 193, 194, 195, 196, 197, 198, 199, 200 E 201/2025 DE AUTORIA DO VEREADOR GIDEON JÚNIOR Indicação nº. 192/2025 de autoria do Vereador Gideon Santos do Nascimento Júnior - INDICA ao Chefe do Poder Executivo Municipal que seja efetuado, em caráter de urgência, estudos sobre a “Instalação de ar condicionado e troca de Mobília na Unidade Básica de Saúde UBS Maria de Lemos (Jardim Sa",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-07",
-     "titulo": "INDICAÇÕES Nº. 370, 384 E 385/2025 DE AUTORIA DO VEREADOR ZÉ DO PISCINÃO Indicação nº. 370/2025 de autoria do Vereador José Ramalho da Silva – INDICA ao Chefe do Poder Executivo Municipal o estudo de viabilidade e a modiﬁcação do sentido da Rua Florença, Vila Carmem, Embu das Artes, para sentido único. Indicação nº. 384/2025 de autoria do Vereador José Ramalho da Silva – INDICA ao Chefe do Poder E",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-07",
-     "titulo": "INDICAÇÃO Nº. 371/2025 DE AUTORIA DO VEREADOR RICARDO ALMEIDA Indicação nº. 371/2025 de autoria do Vereador Ricardo Almeida dos Santos – INDICA ao Chefe do Poder Executivo que realize estudo junto a Secretaria Municipal de Esportes e Lazer para a instalação de uma Areninha Esportiva na Estrada dos Orquidóﬁlos, terreno em frente ao número 584, no Engenho Velho.",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-07",
-     "titulo": "INDICAÇÕES Nº. 366, 378, 379, 380 E 381/2025 DE AUTORIA DO VEREADOR ABIDAN HENRIQUE Indicação nº. 366/2025 de autoria do Vereador Abidan Henrique da Silva – INDICA ao Chefe do Poder Executivo Municipal que seja efetuado estudo para a instalação de Portaria para acesso ao Parque Francisco Rizzo, escadaria ecológica, parque recreativo e mirante, localizado na Estr. dos Orquidóﬁlos, 1011 - Chácaras M",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-07",
-     "titulo": "INDICAÇÃO Nº. 386/2025 DE AUTORIA DO VEREADOR LEO NOVAIS Indicação nº. 386/2025 de autoria do Vereador Leonel Augusto de Novais Filho – INDICA ao Chefe do Poder Executivo Municipal a implementação de creches para idosos, neste município.",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-07",
-     "titulo": "INDICAÇÕES Nº. 387, 388, 389, 390 E 391/2025 DE AUTORIA DO VEREADOR URIEL BIAZIN Indicação nº. 387/2025 de autoria do Vereador Uriel de Sousa Biazin - INDICA ao Chefe do Poder Executivo Municipal a reforma nos vestiários do campo de futebol, localizado na rua Marabá, Jardim Santa Tereza, Embu das Artes - SP - CEP 06813-440. Indicação nº. 388/2025 de autoria do Vereador Uriel de Sousa Biazin – INDI",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-07",
-     "titulo": "INDICAÇÕES Nº. 392, 393, 394, 395, 396 E 397/2025 DE AUTORIA DO VEREADOR ABEL ARANTES Indicação nº. 392/2025 de autoria do Vereador Abel Rodrigues Arantes – INDICA ao Chefe do Poder Executivo Municipal o prolongamento de logradouro da Estrada de Itapecerica, bem como sua regularização e oﬁcialização do trecho que segue desde a “Churrascaria Westfalen” na Estrada de Itapecerica, Nº 1993/1997, até e",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-02",
-     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO VETO TOTAL AO AUTÓGRAFO Nº. 3858/2025",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-02",
-     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO VETO TOTAL AO AUTÓGRAFO Nº. 3860/2025",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-02",
-     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO VETO TOTAL AO AUTÓGRAFO Nº. 3861/2025",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-02",
-     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO VETO TOTAL AO AUTÓGRAFO Nº. 3862/2025",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-02",
-     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO PROJETO DE LEI COMPLEMENTAR Nº. 03/2025",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-03-26",
-     "titulo": "REQUERIMENTO Nº. 17/2025 DE AUTORIA DOS VEREADORES ÍNDIO SILVA, ABEL ARANTES, ABIDAN HENRIQUE, BOBILEL CASTILHO, DIEGO PAIXÃO, GIDEON JÚNIOR, JUNECA, LEO NOVAIS, RICARDO ALMEIDA, URIEL BIAZIN E ZÉ DO PISCINÃO Requer a convocação do Presidente do Sindicato \"Sindbeneﬁcente Cotia e Região\", Sr. Homero Fraccari, para prestar esclarecimentos sobre os atrasos nos pagamentos dos vencimentos dos servidore",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-03-06",
-     "titulo": "REQUERIMENTO Nº. 15/2025 DE AUTORIA DO VEREADOR JUNECA “REQUER DA SECRETARIA DE MOBILIDADE URBANA AS SEGUINTES INFORMAÇÕES E DOCUMENTOS”",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-03-06",
-     "titulo": "REQUERIMENTO Nº. 16/2025 DE AUTORIA DO VEREADOR JUNECA “REQUER DA SECRETARIA DE TECNOLOGIA AS SEGUINTES INFORMAÇÕES DOCUMENTOS”",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-03-06",
-     "titulo": "INDICAÇÃO Nº. 21/2025 DE AUTORIA DO VEREADOR ÍNDIO SILVA Indicação nº. 21/2025 – de autoria do Vereador Gilberto Oliveira da Silva - Indica ao Chefe do Poder Executivo Municipal a instalação de ecopontos, para o adequado descarte de resíduos sólidos, no Bairro Jardim Santo Eduardo.",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-03-06",
-     "titulo": "INDICAÇÕES Nº. 80, 81, 82, 83, 84, 85, 86, 96, 97, E 98/2025 DE AUTORIA DO VEREADOR ABEL ARANTES Indicação nº. 80/2025 – de autoria do Vereador Abel Rodrigues Arantes - INDICA ao Chefe do Poder Executivo Municipal a regularização fundiária para os imóveis do Jardim Santo Antônio, em TODAS as Ruas, Estradas e Vielas descritas na tabela desta indicação pertinentes ao bairro Jardim Santo Antônio, nes",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-03-06",
-     "titulo": "INDICAÇÃO Nº. 147/2025 DE AUTORIA DO VEREADOR GIDEON JÚNIOR Indicação nº. 147/2025 – de autoria do Vereador Gideon Santos do Nascimento Júnior - indica ao chefe do poder executivo municipal, estudos para a construção uma área de lazer completa contendo uma, quadra poliesportiva coberta, pista de caminhada, academia pública de ginástica e playground no Jardim dos Moraes.",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-02-27",
-     "titulo": "REQUERIMENTO Nº. 13/2025 DE AUTORIA DO VEREADOR ÍNDIO SILVA SOLICITA INFORMAÇÕES E EXPLICAÇÕES ACERCA DO ATRASO NA EXECUÇÃO DA OBRA DE ASFALTAMENTO DA RUA NÉLIA AFONSO CEDRO, LOCALIZADA NO BAIRRO ITATUBA, NESTA CIDADE",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-02-27",
-     "titulo": "REQUERIMENTO Nº. 14/2025 DE AUTORIA DO VEREADOR LEO NOVAIS Requer do EMBUPREV – FUNDO DE PREVIDÊNCIA SOCIAL DO MUNICÍPIO DE EMBU DAS ARTES - as seguintes informações e documentos.",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-02-12",
-     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO PROJETO DE LEI Nº. 19/2025.",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-02-12",
-     "titulo": "PROJETO DE LEI Nº. 16/2025 DE AUTORIA DOS VEREADORES ABIDAN HENRIQUE, ABEL ARANTES, BOBILEL CASTILHO, DIEGO PAIXÃO, GIDEON JUNIOR, ÍNDIO SILVA, JUNECA, LEO NOVAIS, RICARDO ALMEIDA, URIEL BIAZIN E ZÉ DO PISCINÃO REGULAMENTA O INCISO VII DO ARTIGO 15 DA LEI ORGÂNICA MUNICIPAL QUE TRATA DA FISCALIZAÇÃO E CONTROLE EXTERNO DOS ATOS DO PODER EXECUTIVO, INCLUÍDOS OS DA ADMINISTRAÇÃO INDIRETA, PERMITINDO ",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-02-12",
-     "titulo": "REQUERIMENTO Nº 8/2025 DE AUTORIA DO VEREADOR JUNECA O VEREADOR JUNECA, NOS TERMOS DO ARTIGO 132 DO REGIMENTO INTERNO, REQUER DA SECRETARIA DE SERVIÇOS URBANOS AS SEGUINTES INFORMAÇÕES E DOCUMENTOS",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-02-12",
-     "titulo": "REQUERIMENTO Nº 9/2025 DE AUTORIA DO VEREADOR ABIDAN HENRIQUE O VEREADOR ABIDAN HENRIQUE DA SILVA, NOS TERMOS DO ARTIGO 132 DO REGIMENTO INTERNO, REQUER DA SECRETARIA DE EDUCAÇÃO AS SEGUINTES INFORMAÇÕES E DOCUMENTOS",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-02-12",
-     "titulo": "REQUERIMENTO Nº 10/2025 DE AUTORIA DO VEREADOR ÍNDIO SILVA O VEREADOR ÍNDIO SILVA, NOS TERMOS DO ARTIGO 132 DO REGIMENTO INTERNO, REQUER DA SECRETARIA DE FINANÇAS AS SEGUINTES INFORMAÇÕES E DOCUMENTOS",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-02-12",
-     "titulo": "REQUERIMENTO Nº 11/2025 DE AUTORIA DO VEREADOR ZÉ DO PISCINÃO O VEREADOR ZÉ DO PISCINÃO, NOS TERMOS DO ARTIGO 132 DO REGIMENTO INTERNO, REQUER DA SECRETARIA DE DESENVOLVIMENTO SOCIAL AS SEGUINTES INFORMAÇÕES DOCUMENTOS",
-     "voto": "nao"
-    }
-   ]
-  },
-  {
    "id": "76",
    "ap": "Lucio Costa",
    "nome": "Lucio Costa",
@@ -2845,14 +2979,50 @@
     "o": 3,
     "l": 12
    },
-   "P": 44,
+   "P": 42,
    "F": 0,
-   "sessoes": 44,
-   "sim": 490,
+   "sessoes": 42,
+   "sim": 460,
    "nao": 0,
    "abst": 0,
    "outros_votos": {},
    "naos": []
+  },
+  {
+   "id": "95",
+   "ap": "Marcão do Povo",
+   "nome": "Marcão do Povo",
+   "partido": "AVANTE (AVANTE)",
+   "sigla": "AVANTE",
+   "email": "",
+   "tel": "",
+   "cel": "",
+   "foto": "https://nopapercloud.cmembu.sp.gov.br/arquivo/images/pessoas/hb2ryvnypmv5482112h0.jpg",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/parlamentar.aspx?id=95",
+   "mesa_ultima": "",
+   "mesa_fim": "",
+   "chave": "marcao do povo",
+   "em_exercicio": false,
+   "cat": {
+    "b": 28,
+    "l": 1,
+    "h": 4,
+    "o": 2
+   },
+   "P": 59,
+   "F": 0,
+   "sessoes": 59,
+   "sim": 727,
+   "nao": 0,
+   "abst": 1,
+   "outros_votos": {},
+   "naos": [
+    {
+     "data": "2026-08-19",
+     "titulo": "INDICAÇÕES Nº. 303, 305, 314, 321 E 325/2026 DE AUTORIA DO VEREADOR ROCHINHA Indicação Nº. 303/2026 de autoria do Senhor Vereador Reginaldo Rocha Santana: “Indica ao Chefe do Poder Executivo Municipal a criação do Cadastro Municipal de Protetores e Cuidadores Individuais de Animais, no município de Embu das Artes, com o objetivo de identiﬁcar, reconhecer e apoiar cidadãos que voluntariamente cuida",
+     "voto": "abstencao"
+    }
+   ]
   },
   {
    "id": "94",
@@ -2875,10 +3045,10 @@
     "l": 5,
     "o": 2
    },
-   "P": 36,
+   "P": 34,
    "F": 0,
-   "sessoes": 36,
-   "sim": 399,
+   "sessoes": 34,
+   "sim": 377,
    "nao": 0,
    "abst": 0,
    "outros_votos": {},
@@ -2934,11 +3104,11 @@
     "c": 22,
     "l": 30
    },
-   "P": 68,
+   "P": 67,
    "F": 0,
-   "sessoes": 68,
-   "sim": 724,
-   "nao": 58,
+   "sessoes": 67,
+   "sim": 706,
+   "nao": 59,
    "abst": 16,
    "outros_votos": {},
    "naos": [
@@ -3163,11 +3333,6 @@
      "voto": "nao"
     },
     {
-     "data": "2025-08-27",
-     "titulo": "MOÇÃO DE REPÚDIO Nº. 64/2025 DE AUTORIA DO VEREADOR ABEL ARANTES REPÚDIO ÀS DECLARAÇÕES DO VEREADOR DAVISON SANTOS (PSDB) DA CÂMARA MUNICIPAL DE CARAPICUÍBA, PROFERIDAS NA 24ª SESSÃO ORDINÁRIA, CONCERNENTES AO EX-PREFEITO DE EMBU DAS ARTES, NEY SANTOS.",
-     "voto": "nao"
-    },
-    {
      "data": "2025-08-13",
      "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO PROJETO DE RESOLUÇÃO Nº. 10/2025",
      "voto": "abstencao"
@@ -3251,6 +3416,16 @@
      "data": "2025-05-07",
      "titulo": "INDICAÇÕES Nº. 426 A 429/2025 E 431, 434, 436, 437 E 438/2025 DE AUTORIA DO VEREADOR DEDÉ Indicação Nº. 426/2025 de autoria dos Vereadores José de Sousa Santos e Ricardo Almeida dos Santos – “Indicam ao Chefe do Poder Executivo Municipal que seja realizado estudos para a implantação de ponto de ônibus (ponto de ônibus com cobertura) no conjunto habitacional FAMA, R. José Salgueiro - Jardim São Lui",
      "voto": "abstencao"
+    },
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
+     "voto": "nao"
+    },
+    {
+     "data": "2025-04-30",
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
+     "voto": "nao"
     },
     {
      "data": "2025-04-02",
@@ -39309,6 +39484,179 @@
    ]
   },
   {
+   "id": "34731",
+   "processo": "2834",
+   "tipo": "Indicação",
+   "numero": "737",
+   "ano": "2026",
+   "ementa": "O Vereador Edivaldo Floriano dos Santos Filho (Juneca), no uso das Atribuições que lhe conferem o artigo 132 do Regimento Interno desta Casa Legislativa, INDICA ao Chefe do Poder Executivo Municipal que sejam efetuados estudos para regularização fundiária das Ruas União da Moradia (bairro Jardim Vazame) e União da Vitória (bairro Chácaras Caxingui), em Embu das Artes, estado de São Paulo.",
+   "protocolo": "3010",
+   "autores": [
+    "Juneca"
+   ],
+   "data": "2026-12-14",
+   "fase": "Verificação da Propositura",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 737/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34731",
+   "grupo": "b",
+   "tema": "",
+   "ruas": [],
+   "bairros": [
+    "Jardim Vazame",
+    "Chácaras Caxingui"
+   ],
+   "vereadores": [
+    "84"
+   ]
+  },
+  {
+   "id": "34725",
+   "processo": "2833",
+   "tipo": "Indicação",
+   "numero": "736",
+   "ano": "2026",
+   "ementa": "O Vereador Edivaldo Floriano dos Santos Filho (Juneca), no uso das Atribuições que lhe conferem o artigo 132 do Regimento Interno desta Casa Legislativa, INDICA ao Chefe do Poder Executivo Municipal o recapeamento de toda a extensão da Rua União da Moradia, no bairro Jardim Vazame, em Embu das Artes, estado de São Paulo.",
+   "protocolo": "3009",
+   "autores": [
+    "Juneca"
+   ],
+   "data": "2026-12-14",
+   "fase": "Verificação da Propositura",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 736/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34725",
+   "grupo": "b",
+   "tema": "asf",
+   "ruas": [
+    "Rua União da Moradia"
+   ],
+   "bairros": [
+    "Jardim Vazame"
+   ],
+   "vereadores": [
+    "84"
+   ]
+  },
+  {
+   "id": "34726",
+   "processo": "2832",
+   "tipo": "Indicação",
+   "numero": "735",
+   "ano": "2026",
+   "ementa": "O Vereador Edivaldo Floriano dos Santos Filho (Juneca), no uso das Atribuições que lhe conferem o artigo 132 do Regimento Interno desta Casa Legislativa, INDICA ao Chefe do Poder Executivo Municipal o recapeamento de toda a extensão da Rua União da Vitória, no bairro Jardim Chácaras Caxingui, em Embu das Artes, estado de São Paulo.",
+   "protocolo": "3008",
+   "autores": [
+    "Juneca"
+   ],
+   "data": "2026-12-14",
+   "fase": "Verificação da Propositura",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 735/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34726",
+   "grupo": "b",
+   "tema": "asf",
+   "ruas": [
+    "Rua União da Vitória"
+   ],
+   "bairros": [
+    "Jardim Chácaras Caxingui"
+   ],
+   "vereadores": [
+    "84"
+   ]
+  },
+  {
+   "id": "34712",
+   "processo": "2818",
+   "tipo": "Indicação",
+   "numero": "734",
+   "ano": "2026",
+   "ementa": "O Vereador Betinho (Leandro de Souza) no uso das Atribuições que lhe conferem o artigo 132 do regimento interno, INDICA ao Chefe do poder executivo municipal a implantação de bancos, na Praça Galáxia 175, Jardim Novo Embu.",
+   "protocolo": "2992",
+   "autores": [
+    "Betinho Souza"
+   ],
+   "data": "2026-12-11",
+   "fase": "Verificação da Propositura",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 734/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34712",
+   "grupo": "b",
+   "tema": "laz",
+   "ruas": [
+    "Praça Galáxia 175"
+   ],
+   "bairros": [
+    "Jardim Novo Embu"
+   ],
+   "vereadores": [
+    "75"
+   ]
+  },
+  {
+   "id": "34713",
+   "processo": "2817",
+   "tipo": "Indicação",
+   "numero": "733",
+   "ano": "2026",
+   "ementa": "O Vereador Betinho (Leandro de Souza) no uso das Atribuições que lhe conferem o artigo 132 do regimento interno, INDICA ao Chefe do poder executivo municipal a substituição de lâmpadas queimadas e manutenção da iluminação pública, na Praça Galáxia 175, Jardim Novo Embu.",
+   "protocolo": "2991",
+   "autores": [
+    "Betinho Souza"
+   ],
+   "data": "2026-12-11",
+   "fase": "Verificação da Propositura",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 733/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34713",
+   "grupo": "b",
+   "tema": "luz",
+   "ruas": [
+    "Praça Galáxia 175"
+   ],
+   "bairros": [
+    "Jardim Novo Embu"
+   ],
+   "vereadores": [
+    "75"
+   ]
+  },
+  {
+   "id": "34709",
+   "processo": "2815",
+   "tipo": "Indicação",
+   "numero": "732",
+   "ano": "2026",
+   "ementa": "O Vereador Edivaldo Floriano dos Santos Filho (Juneca), no uso das Atribuições que lhe conferem o artigo 132 do Regimento Interno desta Casa Legislativa, INDICA ao Chefe do Poder Executivo Municipal que sejam adotadas as providências necessárias para a reforma e revitalização da praça localizada na Viela Capri (altura do número 202 da Rua Capri), no bairro Jardim Santa Emília, em Embu das Artes, contemplando a recuperação e substituição dos equipamentos de lazer e dos bancos danificados, bem como a melhoria dos espaços de convivência e das estruturas existentes, proporcionando melhores condições de uso, acessibilidade e segurança à população.",
+   "protocolo": "2989",
+   "autores": [
+    "Juneca"
+   ],
+   "data": "2026-12-11",
+   "fase": "Verificação da Propositura",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Indicação 732/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34709",
+   "grupo": "b",
+   "tema": "laz",
+   "ruas": [
+    "Rua Capri"
+   ],
+   "bairros": [
+    "Jardim Santa Emília"
+   ],
+   "vereadores": [
+    "84"
+   ]
+  },
+  {
    "id": "34693",
    "processo": "2796",
    "tipo": "Indicação",
@@ -63975,6 +64323,31 @@
    ]
   },
   {
+   "id": "34735",
+   "processo": "2849",
+   "tipo": "Projeto de Lei",
+   "numero": "166",
+   "ano": "2026",
+   "ementa": "Institui o Dia Municipal da Alfabetização no âmbito Do Municipio de Embu das Artes, a ser celebrado anualmente em 14 de novembro, e dá outras providências.",
+   "protocolo": "3027",
+   "autores": [
+    "Vanessa Silva"
+   ],
+   "data": "2026-12-15",
+   "fase": "Verificação da Propositura",
+   "setor": "Diretoria de Serviços Legislativos",
+   "situacao": "Tramitando",
+   "codigo": "Projeto de Lei 166/2026",
+   "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34735",
+   "grupo": "h",
+   "tema": "",
+   "ruas": [],
+   "bairros": [],
+   "vereadores": [
+    "87"
+   ]
+  },
+  {
    "id": "34582",
    "processo": "2690",
    "tipo": "Projeto de Lei",
@@ -87624,761 +87997,17 @@
    "titulo": "Ordinária N° 25",
    "data": "2025-08-27",
    "tem_votacao": true,
-   "votacoes": [
-    {
-     "titulo": "ATA DA 24ª SESSÃO ORDINÁRIA – 20/08/2025",
-     "materia": "",
-     "quorum": "Maioria Simples",
-     "placar": "S:12 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "87": "Sim",
-      "94": "Sim",
-      "88": "Sim",
-      "72": "Sim",
-      "71": "Sim",
-      "75": "Sim",
-      "84": "Sim",
-      "83": "Sim",
-      "63": "Sim",
-      "90": "Sim",
-      "93": "Sim",
-      "76": "Sim"
-     }
-    },
-    {
-     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO PROJETO DE RESOLUÇÃO Nº. 11/2025",
-     "materia": "PROJETO DE RESOLUÇÃO 11/2025",
-     "quorum": "Maioria Absoluta",
-     "placar": "S:11 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "93": "Sim",
-      "86": "Sim",
-      "88": "Sim",
-      "95": "Sim",
-      "84": "Sim",
-      "63": "Sim",
-      "76": "Sim",
-      "71": "Sim",
-      "90": "Sim",
-      "87": "Sim",
-      "75": "Sim"
-     }
-    },
-    {
-     "titulo": "PROJETO DE RESOLUÇÃO Nº. 11/2025 DE AUTORIA DA MESA DA CÂMARA DISPÕE SOBRE A DEVOLUÇÃO DE BENS DO PATRIMÔNIO À PREFEITURA MUNICIPAL DA ESTÂNCIA TURÍSTICA DE EMBU DAS ARTES",
-     "materia": "PROJETO DE RESOLUÇÃO 11/2025",
-     "quorum": "Maioria Absoluta",
-     "placar": "S:13 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "90": "Sim",
-      "88": "Sim",
-      "93": "Sim",
-      "76": "Sim",
-      "63": "Sim",
-      "71": "Sim",
-      "72": "Sim",
-      "86": "Sim",
-      "95": "Sim",
-      "84": "Sim",
-      "94": "Sim",
-      "75": "Sim",
-      "87": "Sim"
-     }
-    },
-    {
-     "titulo": "PROJETO DE LEI Nº. 71/2025 DE AUTORIA DO VEREADOR GUSTAVO DO RANCHO “DISPÕE SOBRE A INCLUSÃO DO FESTIVAL DE INVERNO NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS”",
-     "materia": "PROJETO DE LEI 71/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:14 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "83": "Sim",
-      "86": "Sim",
-      "87": "Sim",
-      "90": "Sim",
-      "95": "Sim",
-      "84": "Sim",
-      "88": "Sim",
-      "72": "Sim",
-      "75": "Sim",
-      "76": "Sim",
-      "94": "Sim",
-      "71": "Sim",
-      "91": "Sim",
-      "93": "Sim"
-     }
-    },
-    {
-     "titulo": "PROJETO DE LEI Nº. 88/2025 DE AUTORIA DOS VEREADORES GUSTAVO DO RANCHO E ROCHINHA “DISPÕE SOBRE A PROIBIÇÃO DA FABRICAÇÃO, COMERCIALIZAÇÃO E UTILIZAÇÃO DE COLEIRAS ANTILATIDO QUE OPEREM POR MEIO DE IMPULSOS ELETRÔNICOS (“COLEIRAS DE CHOQUE”) NO ÂMBITO DO MUNICÍPIO DE EMBU DAS ARTES, E DÁ OUTRAS PROVIDÊNCIAS”",
-     "materia": "PROJETO DE LEI 88/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:14 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "84": "Sim",
-      "87": "Sim",
-      "75": "Sim",
-      "93": "Sim",
-      "90": "Sim",
-      "95": "Sim",
-      "72": "Sim",
-      "71": "Sim",
-      "91": "Sim",
-      "94": "Sim",
-      "88": "Sim",
-      "76": "Sim",
-      "63": "Sim",
-      "86": "Sim"
-     }
-    },
-    {
-     "titulo": "MOÇÃO DE APLAUSO Nº. 62/2025 DE AUTORIA DO VEREADOR BETINHO MOÇÃO DE APLAUSOS COM O RECEBIMENTO DE MEDALHAS DE HONRA AO MÉRITO PARA O GRUPO INSANOS EM RECONHECIMENTO AOS RELEVANTES SERVIÇOS PRESTADOS À COMUNIDADE POR MEIO DE SUAS AÇÕES SOCIAIS",
-     "materia": "MOÇÃO 62/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:15 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "76": "Sim",
-      "91": "Sim",
-      "84": "Sim",
-      "72": "Sim",
-      "75": "Sim",
-      "95": "Sim",
-      "86": "Sim",
-      "87": "Sim",
-      "88": "Sim",
-      "71": "Sim",
-      "90": "Sim",
-      "63": "Sim",
-      "83": "Sim",
-      "93": "Sim",
-      "94": "Sim"
-     }
-    },
-    {
-     "titulo": "MOÇÃO DE APLAUSO Nº. 63/2025 DE AUTORIA DO VEREADOR GIDEON JUNIOR MOÇÃO DE APLAUSOS COM O RECEBIMENTO DE MEDALHA DE HONRA AO MÉRITO PARA GILMARA DO AMOR DIVINO GUEDES",
-     "materia": "MOÇÃO 63/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:13 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "86": "Sim",
-      "95": "Sim",
-      "90": "Sim",
-      "76": "Sim",
-      "87": "Sim",
-      "72": "Sim",
-      "75": "Sim",
-      "91": "Sim",
-      "88": "Sim",
-      "94": "Sim",
-      "83": "Sim",
-      "93": "Sim",
-      "84": "Sim"
-     }
-    },
-    {
-     "titulo": "MOÇÃO DE REPÚDIO Nº. 64/2025 DE AUTORIA DO VEREADOR ABEL ARANTES REPÚDIO ÀS DECLARAÇÕES DO VEREADOR DAVISON SANTOS (PSDB) DA CÂMARA MUNICIPAL DE CARAPICUÍBA, PROFERIDAS NA 24ª SESSÃO ORDINÁRIA, CONCERNENTES AO EX-PREFEITO DE EMBU DAS ARTES, NEY SANTOS.",
-     "materia": "MOÇÃO 64/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:15 | N:2 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "91": "Sim",
-      "90": "Sim",
-      "75": "Sim",
-      "95": "Sim",
-      "84": "Sim",
-      "76": "Sim",
-      "86": "Sim",
-      "87": "Sim",
-      "63": "Não",
-      "88": "Sim",
-      "72": "Sim",
-      "93": "Não",
-      "71": "Sim",
-      "83": "Sim",
-      "94": "Sim",
-      "62": "Sim",
-      "89": "Sim"
-     }
-    },
-    {
-     "titulo": "MOÇÃO DE APLAUSO Nº. 65/2025 DE AUTORIA DO VEREADOR GIDEON JUNIOR MOÇÃO DE APLAUSO PELA AÇÃO QUE RESULTOU NO RESGATE DE MAIS DE 200 (DUZENTOS) ANIMAIS DE CANIL CLANDESTINO EM EMBU DAS ARTES.",
-     "materia": "MOÇÃO 65/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:15 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "87": "Sim",
-      "90": "Sim",
-      "63": "Sim",
-      "86": "Sim",
-      "75": "Sim",
-      "93": "Sim",
-      "89": "Sim",
-      "88": "Sim",
-      "94": "Sim",
-      "95": "Sim",
-      "76": "Sim",
-      "83": "Sim",
-      "91": "Sim",
-      "71": "Sim",
-      "72": "Sim"
-     }
-    },
-    {
-     "titulo": "INDICAÇÕES Nº. 320, 321, 323 E 324/2025 DE AUTORIA DO VEREADOR GIDEON JÚNIOR Indicação Nº. 320/2025 de autoria do Vereador Gideon Santos do Nascimento Júnior – “Indica ao Chefe do Poder Executivo Municipal que seja efetuado estudos sobre a “restauração da quadra do memorial Sakai, localizada na rua Rebolo Gonzáles, Vila Cercado. Grande”; Indicação Nº. 321/2025 de autoria do Vereador Gideon Santos ",
-     "materia": "INDICAÇÃO 320/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:12 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "91": "Sim",
-      "93": "Sim",
-      "75": "Sim",
-      "71": "Sim",
-      "76": "Sim",
-      "83": "Sim",
-      "89": "Sim",
-      "72": "Sim",
-      "87": "Sim",
-      "95": "Sim",
-      "86": "Sim",
-      "88": "Sim"
-     }
-    },
-    {
-     "titulo": "INDICAÇÕES Nº. 493, 494, 495, 496 E 497/2025 DE AUTORIA DO VEREADOR ROCHINHA Indicação Nº. 493/2025 de autoria do Vereador Reginaldo Rocha Santana – “Indica ao chefe do Poder Executivo Municipal que seja efetuado estudo para implementação de guias, sarjetas, bloquete, calçada e capitação de águas ﬂuviais na Rua Catarina Mendes Gaspar CEP: 06845-293 – Bairro Capuava - Embu das Artes”; Indicação Nº.",
-     "materia": "INDICAÇÃO 493/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:9 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "83": "Sim",
-      "76": "Sim",
-      "93": "Sim",
-      "88": "Sim",
-      "89": "Sim",
-      "86": "Sim",
-      "87": "Sim",
-      "72": "Sim",
-      "71": "Sim"
-     }
-    },
-    {
-     "titulo": "INDICAÇÃO Nº. 642/2025 DE AUTORIA DO VEREADOR LÚCIO COSTA Indicação Nº. 642/2025 de autoria do Vereador Renato Lúcio da Costa Barboza – “Indica ao Chefe do Poder Executivo Municipal que seja realizado estudo técnico para a instalação de grama sintética na quadra do Jardim Novo Embu”;",
-     "materia": "INDICAÇÃO 642/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:11 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "91": "Sim",
-      "95": "Sim",
-      "76": "Sim",
-      "88": "Sim",
-      "83": "Sim",
-      "89": "Sim",
-      "93": "Sim",
-      "71": "Sim",
-      "72": "Sim",
-      "87": "Sim",
-      "75": "Sim"
-     }
-    },
-    {
-     "titulo": "INDICAÇÃO Nº. 651/2025 DE AUTORIA DO VEREADOR BOBILEL CASTILHO Indicação Nº. 651/2025 de autoria do Vereador Flávio Pereira Lima – “Indica ao Chefe do poder executivo municipal que seja feito uma academia e um parquinho em torno do campo do Magali, localizado na Rua Sebastião Aniceto Jesus Lins, 77-167 - Jardim Magali”;",
-     "materia": "INDICAÇÃO 651/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:12 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "88": "Sim",
-      "91": "Sim",
-      "93": "Sim",
-      "87": "Sim",
-      "86": "Sim",
-      "83": "Sim",
-      "95": "Sim",
-      "75": "Sim",
-      "71": "Sim",
-      "89": "Sim",
-      "76": "Sim",
-      "72": "Sim"
-     }
-    },
-    {
-     "titulo": "INDICAÇÕES Nº. 653 E 654/2025 DE AUTORIA DO VEREADOR DIEGO PAIXÃO Indicação Nº. 653/2025 de autoria dos Vereadores Diego Lopes da Paixão, Leonel Augusto de Novais Filho e Renato Lúcio da Costa Barboza – “Indica ao Excelentíssimo Senhor Prefeito Municipal a implantação de uma linha de ônibus municipal que conecte a região da Servidão, no Bairro Vista Alegre, ao Bairro Jardim Mimas, no município de ",
-     "materia": "INDICAÇÃO 653/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:12 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "93": "Sim",
-      "89": "Sim",
-      "88": "Sim",
-      "91": "Sim",
-      "76": "Sim",
-      "83": "Sim",
-      "86": "Sim",
-      "72": "Sim",
-      "95": "Sim",
-      "87": "Sim",
-      "75": "Sim",
-      "71": "Sim"
-     }
-    },
-    {
-     "titulo": "INDICAÇÃO Nº. 655/2025 DE AUTORIA DOS VEREADORES JUNECA E LEO NOVAIS Indicação Nº. 655/2025 de autoria dos Vereadores Edivaldo Floriano dos Santos Filho e Leonel Augusto de Novais Filho – “Indica ao Chefe do Poder Executivo Municipal a realização de estudo de viabilidade para a construção de uma praça com parque infantil no terreno situado ao lado da Escola Municipal Vazame, no encontro entre a ru",
-     "materia": "INDICAÇÃO 655/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:12 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "89": "Sim",
-      "93": "Sim",
-      "88": "Sim",
-      "95": "Sim",
-      "76": "Sim",
-      "86": "Sim",
-      "83": "Sim",
-      "87": "Sim",
-      "72": "Sim",
-      "71": "Sim",
-      "91": "Sim",
-      "90": "Sim"
-     }
-    },
-    {
-     "titulo": "INDICAÇÕES Nº. 659/2025 DE AUTORIA DA VEREADORA SANDRA MANENTE Indicação Nº. 659/2025 de autoria da Vereadora Sandra Dias do Nascimento – “Indica ao Chefe do poder executivo municipal a implantação de academia pública ao ar livre, reforma do parquinho infantil, instalação de bancos e reforma da quadra poliesportiva, ambos na Rua Chico Mendes”.",
-     "materia": "INDICAÇÃO 659/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:12 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "89": "Sim",
-      "76": "Sim",
-      "87": "Sim",
-      "91": "Sim",
-      "83": "Sim",
-      "88": "Sim",
-      "95": "Sim",
-      "93": "Sim",
-      "72": "Sim",
-      "90": "Sim",
-      "71": "Sim",
-      "86": "Sim"
-     }
-    }
-   ],
-   "presenca": {
-    "62": "Presente",
-    "63": "Presente",
-    "75": "Presente",
-    "88": "Presente",
-    "91": "Presente",
-    "72": "Presente",
-    "89": "Presente",
-    "71": "Presente",
-    "84": "Presente",
-    "90": "Presente",
-    "76": "Presente",
-    "95": "---",
-    "94": "Presente",
-    "83": "Presente",
-    "93": "Presente",
-    "87": "Presente",
-    "86": "Presente"
-   },
-   "url_votacao": "https://nopapercloud.cmembu.sp.gov.br/Arquivo/Documents/SES/308/sessao_308_2025082715012009754812IUYV.pdf?identificador=30003A005300"
+   "erro": "erro: Stream has ended unexpectedly",
+   "url_votacao": "https://nopapercloud.cmembu.sp.gov.br/Arquivo/Documents/SES/308/sessao_308_202508271501308789639S51TE.doc"
   },
   {
    "id": "307",
    "titulo": "Ordinária N° 24",
    "data": "2025-08-20",
    "tem_votacao": true,
-   "votacoes": [
-    {
-     "titulo": "ATA 23ª SESSÃO ORDINÁRIA - 20/08/2025",
-     "materia": "",
-     "quorum": "Maioria Simples",
-     "placar": "S:9 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "91": "Sim",
-      "86": "Sim",
-      "93": "Sim",
-      "76": "Sim",
-      "84": "Sim",
-      "71": "Sim",
-      "90": "Sim",
-      "94": "Sim",
-      "87": "Sim"
-     }
-    },
-    {
-     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO PROJETO DE LEI Nº. 91/2025",
-     "materia": "REQUERIMENTO 91/2025",
-     "quorum": "Maioria Absoluta",
-     "placar": "S:18 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "75": "Sim",
-      "76": "Sim",
-      "63": "Sim",
-      "93": "Sim",
-      "85": "Sim",
-      "95": "Sim",
-      "86": "Sim",
-      "90": "Sim",
-      "92": "Sim",
-      "87": "Sim",
-      "89": "Sim",
-      "94": "Sim",
-      "71": "Sim",
-      "72": "Sim",
-      "83": "Sim",
-      "91": "Sim",
-      "84": "Sim",
-      "62": "Sim"
-     }
-    },
-    {
-     "titulo": "PROJETO DE LEI Nº. 91/2025 DE AUTORIA DO PREFEITO HUGO PRADO Proíbe a participação e exposição de Crianças e Adolescentes em espaços públicos e privados em eventos com Vieses Eróticos ou Sensuais",
-     "materia": "PROJETO DE LEI 91/2025",
-     "quorum": "Maioria Absoluta",
-     "placar": "S:17 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "76": "Sim",
-      "92": "Sim",
-      "85": "Sim",
-      "89": "Sim",
-      "67": "Sim",
-      "95": "Sim",
-      "93": "Sim",
-      "87": "Sim",
-      "94": "Sim",
-      "86": "Sim",
-      "90": "Sim",
-      "75": "Sim",
-      "83": "Sim",
-      "91": "Sim",
-      "72": "Sim",
-      "63": "Sim",
-      "71": "Sim"
-     }
-    },
-    {
-     "titulo": "PROJETO DE DECRETO LEGISLATIVO Nº. 17/2025 DE AUTORIA DOS VEREADORES BOBILEL CASTILHO E ÍNDIO SILVA “Dispõe sobre a concessão de Título de Cidadão Embuense das Artes ao Senhor Daniel Plana Bogalho.”",
-     "materia": "PROJETO DE DECRETO LEGISLATIVO 17/2025",
-     "quorum": "Maioria Qualiﬁcada 2/3",
-     "placar": "S:15 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "76": "Sim",
-      "92": "Sim",
-      "87": "Sim",
-      "95": "Sim",
-      "86": "Sim",
-      "63": "Sim",
-      "89": "Sim",
-      "85": "Sim",
-      "94": "Sim",
-      "83": "Sim",
-      "91": "Sim",
-      "71": "Sim",
-      "84": "Sim",
-      "90": "Sim",
-      "67": "Sim"
-     }
-    },
-    {
-     "titulo": "MOÇÕES DE APELO Nº. 57, 58 E 59/2025 DE AUTORIA DA VEREADORA SANDRA MANENTE Moção de Apelo Nº. 57/2025 - MOÇÃO DE APELO dirigida à Agência Paulista de Águas de São Paulo, para que adote, com a máxima urgência, as providências necessárias e eﬁcazes diante da grave e recorrente falta de abastecimento de água no Município de Embu das Artes, situação que vem submetendo a população a dias inteiros – e ",
-     "materia": "MOÇÃO 57/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:18 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "75": "Sim",
-      "85": "Sim",
-      "76": "Sim",
-      "95": "Sim",
-      "86": "Sim",
-      "83": "Sim",
-      "90": "Sim",
-      "72": "Sim",
-      "87": "Sim",
-      "92": "Sim",
-      "63": "Sim",
-      "89": "Sim",
-      "93": "Sim",
-      "67": "Sim",
-      "94": "Sim",
-      "84": "Sim",
-      "91": "Sim",
-      "71": "Sim"
-     }
-    },
-    {
-     "titulo": "MOÇÃO DE REPÚDIO Nº. 60/2025 DE AUTORIA DO VEREADOR LÚCIO COSTA Moção de Repúdio contra o caso de maus-tratos a um cavalo que morreu após ser mutilado em uma área rural de Bananal, no interior de São Paulo.",
-     "materia": "MOÇÃO 60/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:18 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "92": "Sim",
-      "67": "Sim",
-      "75": "Sim",
-      "84": "Sim",
-      "83": "Sim",
-      "86": "Sim",
-      "72": "Sim",
-      "87": "Sim",
-      "76": "Sim",
-      "63": "Sim",
-      "93": "Sim",
-      "85": "Sim",
-      "71": "Sim",
-      "90": "Sim",
-      "91": "Sim",
-      "95": "Sim",
-      "89": "Sim",
-      "94": "Sim"
-     }
-    },
-    {
-     "titulo": "INDICAÇÕES Nº. 248, 249, 250 E 251/2025 DE AUTORIA DO VEREADOR GIDEON JÚNIOR Indicação Nº. 248/2025 de autoria do Vereador Gideon Santos do Nascimento Júnior – “Indica ao Chefe do Poder Executivo Municipal, estudos para a substituição das lâmpadas de halogêneo por lâmpadas de LED nos postes do Bairro Chácaras Caxingui, Embu das Artes. (Estrada Bremen, Estrada Jerusalém, Estrada Messina, Estrada Sa",
-     "materia": "INDICAÇÃO 248/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:0 | N:0 | A:0",
-     "resultado": "",
-     "votos": {}
-    },
-    {
-     "titulo": "INDICAÇÕES Nº. 248, 249, 250 E 251/2025 DE AUTORIA DO VEREADOR GIDEON JÚNIOR Indicação Nº. 248/2025 de autoria do Vereador Gideon Santos do Nascimento Júnior – “Indica ao Chefe do Poder Executivo Municipal, estudos para a substituição das lâmpadas de halogêneo por lâmpadas de LED nos postes do Bairro Chácaras Caxingui, Embu das Artes. (Estrada Bremen, Estrada Jerusalém, Estrada Messina, Estrada Sa",
-     "materia": "INDICAÇÃO 248/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:13 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "76": "Sim",
-      "93": "Sim",
-      "85": "Sim",
-      "89": "Sim",
-      "75": "Sim",
-      "91": "Sim",
-      "72": "Sim",
-      "94": "Sim",
-      "86": "Sim",
-      "84": "Sim",
-      "87": "Sim",
-      "95": "Sim",
-      "90": "Sim"
-     }
-    },
-    {
-     "titulo": "INDICAÇÕES Nº. 262, 489, 490, 491 E 492/2025 DE AUTORIA DO VEREADOR ROCHINHA Indicação Nº. 262/2025 de autoria dos Vereadores Reginaldo Rocha Santana, Diego Lopes da Paixão e Renato Lúcio da Costa Barboza – “Indica ao chefe do Poder Executivo Municipal a instalação de gramado sintético no campo de futebol, Rua Mato Grosso, 1013, no bairro Jardim Sílvia”; Indicação Nº. 489/2025 de autoria do Veread",
-     "materia": "INDICAÇÃO 262/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:13 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "89": "Sim",
-      "85": "Sim",
-      "76": "Sim",
-      "93": "Sim",
-      "94": "Sim",
-      "87": "Sim",
-      "86": "Sim",
-      "91": "Sim",
-      "72": "Sim",
-      "84": "Sim",
-      "95": "Sim",
-      "75": "Sim",
-      "90": "Sim"
-     }
-    },
-    {
-     "titulo": "INDICAÇÕES Nº. 592, 595, 596, 597 E 599/2025 DE AUTORIA DO VEREADOR LÚCIO COSTA Indicação Nº. 592/2025 de autoria do Vereador Renato Lúcio da Costa Barboza – “Indica ao Chefe do Poder Executivo Municipal, que seja realizado o estudo para a implantação de lâmpadas de LED por toda a extensão da \"comunidade Santo Antônio” - Bairro Santo Antônio - Embu das Artes”; Indicação Nº. 595/2025 de autoria do ",
-     "materia": "INDICAÇÃO 592/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:13 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "76": "Sim",
-      "85": "Sim",
-      "87": "Sim",
-      "91": "Sim",
-      "86": "Sim",
-      "72": "Sim",
-      "95": "Sim",
-      "94": "Sim",
-      "75": "Sim",
-      "90": "Sim",
-      "84": "Sim",
-      "89": "Sim",
-      "93": "Sim"
-     }
-    },
-    {
-     "titulo": "INDICAÇÕES Nº. 619, 627 E 628/2025 DE AUTORIA DO VEREADOR DIEGO PAIXÃO Indicação Nº. 619/2025 de autoria dos Vereadores Diego Lopes da Paixão e Reginaldo Rocha Santana – “Indica ao Chefe do Poder Executivo Municipal que sejam realizados estudos técnicos para a implantação ou manutenção de pavimentação em bloquetes, asfaltamento, recapeamento e implantação de guias e sarjetas nas seguintes vias do ",
-     "materia": "INDICAÇÃO 619/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:12 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "76": "Sim",
-      "91": "Sim",
-      "89": "Sim",
-      "94": "Sim",
-      "84": "Sim",
-      "93": "Sim",
-      "95": "Sim",
-      "87": "Sim",
-      "72": "Sim",
-      "90": "Sim",
-      "85": "Sim",
-      "75": "Sim"
-     }
-    },
-    {
-     "titulo": "INDICAÇÃO Nº. 622/2025 DE AUTORIA DA VEREADORA ALINE SANTOS Indicação Nº. 622/2025 de autoria da Vereadora Aline Lima dos Santos – “Indica ao Poder executivo que sejam feitos estudos para a instalação de tubulação para escoamento de águas pluviais no ﬁnal da Rua Anésia Molina Ribeiro – Chácaras Maria Alice – Embu das Artes - SP”;",
-     "materia": "INDICAÇÃO 622/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:12 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "89": "Sim",
-      "91": "Sim",
-      "85": "Sim",
-      "75": "Sim",
-      "72": "Sim",
-      "93": "Sim",
-      "87": "Sim",
-      "95": "Sim",
-      "92": "Sim",
-      "86": "Sim",
-      "90": "Sim",
-      "94": "Sim"
-     }
-    },
-    {
-     "titulo": "INDICAÇÕES Nº. 629, 630, 631, 647 E 648/2025 DE AUTORIA DA VEREADORA VANESSA DA SAÚDE Indicação Nº. 629/2025 de autoria da Vereadora Vanessa Isabel Teodoro da Silva – “Indica ao Chefe do Poder Executivo Municipal a reforma e Manutenção do Parquinho localizado na praça Alexandre Baptista de Oliveira conhecida Como “praça Maringá”; Indicação Nº. 630/2025 de autoria da Vereadora Vanessa Isabel Teodor",
-     "materia": "INDICAÇÃO 629/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:14 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "84": "Sim",
-      "75": "Sim",
-      "89": "Sim",
-      "93": "Sim",
-      "76": "Sim",
-      "94": "Sim",
-      "92": "Sim",
-      "95": "Sim",
-      "86": "Sim",
-      "72": "Sim",
-      "85": "Sim",
-      "91": "Sim",
-      "87": "Sim",
-      "90": "Sim"
-     }
-    },
-    {
-     "titulo": "INDICAÇÕES Nº. 632, 639 E 649/2025 DE AUTORIA DO VEREADOR JUNECA Indicação Nº. 632/2025 de autoria dos Vereadores Edivaldo Floriano dos Santos Filho e Leonel Augusto de Novais Filho– “Indica ao Chefe do Poder Executivo Municipal o recapeamento de toda a extensão da rua São Carlos, no bairro Chácaras São Marcos, em Embu das Artes/SP”; Indicação Nº. 639/2025 de autoria dos Vereadores Edivaldo Floria",
-     "materia": "INDICAÇÃO 632/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:11 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "76": "Sim",
-      "75": "Sim",
-      "84": "Sim",
-      "72": "Sim",
-      "93": "Sim",
-      "87": "Sim",
-      "95": "Sim",
-      "86": "Sim",
-      "90": "Sim",
-      "92": "Sim",
-      "91": "Sim"
-     }
-    },
-    {
-     "titulo": "INDICAÇÃO Nº. 640/2025 DE AUTORIA DOS VEREADORES MARCÃO DO POVO E ALINE SANTOS Indicação Nº. 640/2025 de autoria dos Vereadores Marcos Antônio Bezerra Florêncio e Aline Lima dos Santos – “Indica ao Prefeito a construção de unidade básica de saúde (UBS) no Parque Pirajussara”.",
-     "materia": "INDICAÇÃO 640/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:14 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "76": "Sim",
-      "95": "Sim",
-      "84": "Sim",
-      "93": "Sim",
-      "75": "Sim",
-      "85": "Sim",
-      "94": "Sim",
-      "89": "Sim",
-      "90": "Sim",
-      "72": "Sim",
-      "86": "Sim",
-      "91": "Sim",
-      "87": "Sim",
-      "92": "Sim"
-     }
-    },
-    {
-     "titulo": "INDICAÇÕES Nº. 644 E 645/2025 DE AUTORIA DO VEREADOR ABEL ARANTES Indicação Nº. 644/2025 de autoria do Vereador Abel Rodrigues Arantes – INDICA ao Chefe do Poder Executivo Municipal o recapeamento das seguintes Ruas: Nossa Senhora de Fátima, Santa Maria e Santa Rosa, no bairro Jardim Pinheirinho. Indicação Nº. 645/2025 de autoria do Vereador Abel Rodrigues Arantes – INDICA ao Chefe do Poder Execut",
-     "materia": "INDICAÇÃO 644/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:14 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "89": "Sim",
-      "75": "Sim",
-      "95": "Sim",
-      "92": "Sim",
-      "87": "Sim",
-      "91": "Sim",
-      "86": "Sim",
-      "72": "Sim",
-      "76": "Sim",
-      "84": "Sim",
-      "93": "Sim",
-      "85": "Sim",
-      "90": "Sim",
-      "94": "Sim"
-     }
-    }
-   ],
-   "presenca": {
-    "62": "Presente",
-    "63": "Presente",
-    "75": "Presente",
-    "67": "Presente",
-    "88": "---",
-    "91": "Presente",
-    "72": "Presente",
-    "89": "Presente",
-    "71": "---",
-    "92": "Presente",
-    "84": "Presente",
-    "90": "Presente",
-    "76": "Presente",
-    "95": "Presente",
-    "94": "Presente",
-    "85": "Presente",
-    "83": "Presente",
-    "93": "Presente",
-    "87": "Presente",
-    "86": "Presente"
-   },
-   "url_votacao": "https://nopapercloud.cmembu.sp.gov.br/Arquivo/Documents/SES/307/sessao_307_202508201348182303272UOIFM.pdf?identificador=30003A005300"
+   "votacoes": [],
+   "presenca": {},
+   "url_votacao": "https://nopapercloud.cmembu.sp.gov.br/Arquivo/Documents/SES/307/sessao_307_202508201349301521712HQLEB.pdf?identificador=30003A005300"
   },
   {
    "id": "306",
@@ -91629,9 +91258,412 @@
    "titulo": "Ordinária N° 13",
    "data": "2025-04-30",
    "tem_votacao": true,
-   "votacoes": [],
-   "presenca": {},
-   "url_votacao": "https://nopapercloud.cmembu.sp.gov.br/Arquivo/Documents/SES/294/sessao_294_202504301453337401804ZE9D5.pdf?identificador=30003A005300"
+   "votacoes": [
+    {
+     "titulo": "ATA DA 12ª (DÉCIMA SEGUNDA) SESSÃO ORDINÁRIA - 23/04/2025",
+     "materia": "",
+     "quorum": "Maioria Simples",
+     "placar": "S:16 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "93": "Sim",
+      "91": "Sim",
+      "88": "Sim",
+      "71": "Sim",
+      "89": "Sim",
+      "67": "Sim",
+      "72": "Sim",
+      "63": "Sim",
+      "66": "Sim",
+      "87": "Sim",
+      "90": "Sim",
+      "84": "Sim",
+      "92": "Sim",
+      "85": "Sim",
+      "83": "Sim",
+      "74": "Sim"
+     }
+    },
+    {
+     "titulo": "REQUERIMENTO DE TRAMITAÇÃO EM REGIME DE URGÊNCIA ESPECIAL PROJETO DE LEI COMPLEMENTAR Nº. 07/2025",
+     "materia": "PROJETO DE LEI COMPLEMENTAR 07/2025",
+     "quorum": "Maioria Absoluta",
+     "placar": "S:19 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "91": "Sim",
+      "67": "Sim",
+      "77": "Sim",
+      "65": "Sim",
+      "86": "Sim",
+      "71": "Sim",
+      "89": "Sim",
+      "84": "Sim",
+      "66": "Sim",
+      "74": "Sim",
+      "87": "Sim",
+      "92": "Sim",
+      "90": "Sim",
+      "83": "Sim",
+      "72": "Sim",
+      "85": "Sim",
+      "63": "Sim",
+      "93": "Sim",
+      "88": "Sim"
+     }
+    },
+    {
+     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO PROJETO DE LEI N°. 56/2025",
+     "materia": "REQUERIMENTO 56/2025",
+     "quorum": "Maioria Absoluta",
+     "placar": "S:18 | N:0 | A:1",
+     "resultado": "APROVADO",
+     "votos": {
+      "91": "Sim",
+      "66": "Sim",
+      "72": "Sim",
+      "93": "Sim",
+      "74": "Sim",
+      "71": "Sim",
+      "92": "Sim",
+      "77": "Sim",
+      "83": "Sim",
+      "89": "Sim",
+      "90": "Sim",
+      "63": "Absteve",
+      "85": "Sim",
+      "65": "Sim",
+      "88": "Sim",
+      "86": "Sim",
+      "84": "Sim",
+      "67": "Sim",
+      "87": "Sim"
+     }
+    },
+    {
+     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO PROJETO DE DECRETO LEGISLATIVO Nº. 09/2025",
+     "materia": "PROJETO DE DECRETO LEGISLATIVO 09/2025",
+     "quorum": "Maioria Absoluta",
+     "placar": "S:18 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "63": "Sim",
+      "67": "Sim",
+      "88": "Sim",
+      "89": "Sim",
+      "72": "Sim",
+      "93": "Sim",
+      "91": "Sim",
+      "83": "Sim",
+      "77": "Sim",
+      "71": "Sim",
+      "85": "Sim",
+      "87": "Sim",
+      "86": "Sim",
+      "84": "Sim",
+      "90": "Sim",
+      "74": "Sim",
+      "92": "Sim",
+      "65": "Sim"
+     }
+    },
+    {
+     "titulo": "PROJETO DE EMENDA À LEI ORGÂNICA Nº. 01/2025 DE AUTORIA DA MESA DA CÂMARA – 2ª DISCUSSÃO E VOTAÇÃO Acrescenta o Art. 142-A a Lei Orgânica, que disciplina as emendas parlamentares individuais impositivas ao Projeto de Lei Orçamentária Anual – LOA.",
+     "materia": "EMENDA 01/2025",
+     "quorum": "Maioria Absoluta",
+     "placar": "S:19 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "91": "Sim",
+      "74": "Sim",
+      "65": "Sim",
+      "77": "Sim",
+      "63": "Sim",
+      "67": "Sim",
+      "89": "Sim",
+      "84": "Sim",
+      "90": "Sim",
+      "93": "Sim",
+      "86": "Sim",
+      "85": "Sim",
+      "88": "Sim",
+      "87": "Sim",
+      "92": "Sim",
+      "71": "Sim",
+      "83": "Sim",
+      "72": "Sim",
+      "66": "Sim"
+     }
+    },
+    {
+     "titulo": "PROCESSO TC 007295.989.20-6 - PARECER DO TRIBUNAL DE CONTAS DO ESTADO DE SÃO PAULO REFERENTE ÀS CONTAS DO PODER EXECUTIVO DA ESTÂNCIA TURÍSTICA DE EMBU DAS ARTES NO EXERCÍCIO DE 2021 Processo TC 007295.989.20-6 – Parecer do Tribunal de Contas do Estado de São Paulo referente às Contas do Poder Executivo da Estância Turística de Embu das Artes no exercício de 2021 de autoria do Tribunal de Contas d",
+     "materia": "",
+     "quorum": "Maioria Qualiﬁcada 2/3",
+     "placar": "S:1 | N:0 | A:0",
+     "resultado": "",
+     "votos": {
+      "89": "Sim"
+     }
+    },
+    {
+     "titulo": "PROJETO DE LEI COMPLEMENTAR Nº. 07/2025 “Altera o anexo III da Lei Complementar 356 de 9 de fevereiro de 2018”.",
+     "materia": "PROJETO DE LEI COMPLEMENTAR 07/2025",
+     "quorum": "Maioria Absoluta",
+     "placar": "S:18 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "71": "Sim",
+      "65": "Sim",
+      "88": "Sim",
+      "67": "Sim",
+      "86": "Sim",
+      "83": "Sim",
+      "90": "Sim",
+      "77": "Sim",
+      "72": "Sim",
+      "66": "Sim",
+      "93": "Sim",
+      "89": "Sim",
+      "92": "Sim",
+      "74": "Sim",
+      "84": "Sim",
+      "63": "Sim",
+      "87": "Sim",
+      "85": "Sim"
+     }
+    },
+    {
+     "titulo": "PROJETO DE LEI N°. 56/2025 DE AUTORIA DO VEREADOR JOSÉ DE SOUZA SANTOS “ALTERA O ART. 1º, §§ 1º E 2º, ADICIONA O ART 1º - A §§ 1º E 2º, E ALTERA OS ANEXOS DA LEI 3378 DE 02 DE MARÇO DE 2023 E DÁ OUTRAS PROVIDÊNCIAS”.",
+     "materia": "PROJETO DE LEI 56/2025",
+     "quorum": "Maioria Qualiﬁcada 2/3",
+     "placar": "S:16 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "74": "Sim",
+      "93": "Sim",
+      "63": "Sim",
+      "77": "Sim",
+      "86": "Sim",
+      "66": "Sim",
+      "85": "Sim",
+      "83": "Sim",
+      "67": "Sim",
+      "88": "Sim",
+      "65": "Sim",
+      "71": "Sim",
+      "87": "Sim",
+      "92": "Sim",
+      "89": "Sim",
+      "84": "Sim"
+     }
+    },
+    {
+     "titulo": "PROJETO DE DECRETO LEGISLATIVO N°. 09/2025 DE AUTORIA DO VEREADOR JOSÉ DE SOUZA SANTOS “Dispõe sobre a concessão de Título de Cidadão Embuense das Artes ao Senhor Rosalvo Salgueiro Silva.”.",
+     "materia": "PROJETO DE DECRETO LEGISLATIVO 09/2025",
+     "quorum": "Maioria Qualiﬁcada 2/3",
+     "placar": "S:18 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "74": "Sim",
+      "63": "Sim",
+      "84": "Sim",
+      "93": "Sim",
+      "65": "Sim",
+      "72": "Sim",
+      "71": "Sim",
+      "86": "Sim",
+      "77": "Sim",
+      "85": "Sim",
+      "67": "Sim",
+      "83": "Sim",
+      "89": "Sim",
+      "66": "Sim",
+      "88": "Sim",
+      "92": "Sim",
+      "90": "Sim",
+      "87": "Sim"
+     }
+    },
+    {
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
+     "materia": "VETO 3864/2025",
+     "quorum": "Maioria Absoluta",
+     "placar": "S:2 | N:17 | A:0",
+     "resultado": "REPROVADO",
+     "votos": {
+      "89": "Não",
+      "83": "Sim",
+      "63": "Não",
+      "67": "Não",
+      "92": "Não",
+      "86": "Não",
+      "87": "Não",
+      "93": "Não",
+      "65": "Não",
+      "74": "Não",
+      "66": "Não",
+      "71": "Não",
+      "85": "Não",
+      "77": "Não",
+      "88": "Não",
+      "91": "Não",
+      "72": "Sim",
+      "84": "Não",
+      "90": "Não"
+     }
+    },
+    {
+     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
+     "materia": "VETO 3865/2025",
+     "quorum": "Maioria Absoluta",
+     "placar": "S:0 | N:19 | A:0",
+     "resultado": "REPROVADO",
+     "votos": {
+      "63": "Não",
+      "88": "Não",
+      "65": "Não",
+      "91": "Não",
+      "71": "Não",
+      "67": "Não",
+      "92": "Não",
+      "83": "Não",
+      "77": "Não",
+      "86": "Não",
+      "90": "Não",
+      "89": "Não",
+      "93": "Não",
+      "87": "Não",
+      "72": "Não",
+      "66": "Não",
+      "85": "Não",
+      "84": "Não",
+      "74": "Não"
+     }
+    },
+    {
+     "titulo": "MOÇÃO DE APLAUSOS Nº. 27/2025 DE AUTORIA DO VEREADOR JOÃO PAULO Moção de Aplausos ao Servidor Sr. Gabriel Fidelis, que tem prestado serviços relevantes à cidade de Embu das Artes.",
+     "materia": "MOÇÃO 27/2025",
+     "quorum": "Maioria Simples",
+     "placar": "S:17 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "89": "Sim",
+      "65": "Sim",
+      "86": "Sim",
+      "77": "Sim",
+      "67": "Sim",
+      "92": "Sim",
+      "74": "Sim",
+      "93": "Sim",
+      "66": "Sim",
+      "90": "Sim",
+      "83": "Sim",
+      "84": "Sim",
+      "91": "Sim",
+      "85": "Sim",
+      "88": "Sim",
+      "72": "Sim",
+      "71": "Sim"
+     }
+    },
+    {
+     "titulo": "MOÇÃO DE APOIO Nº. 28/2025 DE AUTORIA DO VEREADOR LEO NOVAIS MOÇÃO DE APOIO ao Projeto de Decreto Legislativo 3/2025, que susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024, do Conselho Nacional dos Direitos da Criança e do Adolescente, e ao Projeto de Lei 1904/2024 que tramita no Congresso Nacional, que visa impedir que o aborto seja reconhecido como direito, sem previsão de limite d",
+     "materia": "MOÇÃO 28/2025",
+     "quorum": "Maioria Simples",
+     "placar": "S:3 | N:0 | A:0",
+     "resultado": "",
+     "votos": {
+      "65": "Sim",
+      "83": "Sim",
+      "85": "Sim"
+     }
+    },
+    {
+     "titulo": "MOÇÃO DE APLAUSOS Nº. 29/2025 DE AUTORIA DO VEREADOR GILSON OLIVEIRA Moção de Aplausos para Adilson Vitor de Jesus, pastor da congregação de Jardim da Luz, pela sua trajetória marcada pelo serviço à comunidade e pela liderança espiritual.",
+     "materia": "MOÇÃO 29/2025",
+     "quorum": "Maioria Simples",
+     "placar": "S:16 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "67": "Sim",
+      "65": "Sim",
+      "86": "Sim",
+      "72": "Sim",
+      "77": "Sim",
+      "85": "Sim",
+      "89": "Sim",
+      "93": "Sim",
+      "84": "Sim",
+      "66": "Sim",
+      "74": "Sim",
+      "91": "Sim",
+      "87": "Sim",
+      "71": "Sim",
+      "90": "Sim",
+      "83": "Sim"
+     }
+    },
+    {
+     "titulo": "INDICAÇÃO DE AUTORIA DO VEREADOR BOBILEL CASTILHO E DEMAIS VEREADORES Indicação nº. 402/2025 de autoria dos Vereadores Flávio Pereira Lima, Edivaldo Floriano dos Santos Filho, Gilberto Oliveira da Silva, Leonel Augusto de Novais Filho e Reginaldo Rocha Santana – “INDICA ao Chefe do poder executivo municipal que seja realizado um estudo técnico e administrativo para a criação do \"Poupatempo do Empr",
+     "materia": "INDICAÇÃO 402/2025",
+     "quorum": "Maioria Simples",
+     "placar": "S:1 | N:0 | A:0",
+     "resultado": "",
+     "votos": {
+      "65": "Sim"
+     }
+    },
+    {
+     "titulo": "INDICAÇÃO DE AUTORIA DO VEREADOR BOBILEL CASTILHO E DEMAIS VEREADORES Indicação nº. 402/2025 de autoria dos Vereadores Flávio Pereira Lima, Edivaldo Floriano dos Santos Filho, Gilberto Oliveira da Silva, Leonel Augusto de Novais Filho e Reginaldo Rocha Santana – “INDICA ao Chefe do poder executivo municipal que seja realizado um estudo técnico e administrativo para a criação do \"Poupatempo do Empr",
+     "materia": "INDICAÇÃO 402/2025",
+     "quorum": "Maioria Simples",
+     "placar": "S:18 | N:0 | A:0",
+     "resultado": "APROVADO",
+     "votos": {
+      "77": "Sim",
+      "93": "Sim",
+      "83": "Sim",
+      "65": "Sim",
+      "74": "Sim",
+      "88": "Sim",
+      "67": "Sim",
+      "92": "Sim",
+      "63": "Sim",
+      "71": "Sim",
+      "87": "Sim",
+      "72": "Sim",
+      "91": "Sim",
+      "86": "Sim",
+      "66": "Sim",
+      "89": "Sim",
+      "84": "Sim",
+      "90": "Sim"
+     }
+    }
+   ],
+   "presenca": {
+    "62": "Presente",
+    "63": "---",
+    "65": "---",
+    "66": "Presente",
+    "67": "Presente",
+    "74": "---",
+    "88": "Presente",
+    "91": "Presente",
+    "72": "Presente",
+    "89": "---",
+    "71": "Presente",
+    "92": "Presente",
+    "84": "Presente",
+    "90": "Presente",
+    "85": "Presente",
+    "77": "Presente",
+    "83": "---",
+    "93": "Presente",
+    "87": "Presente",
+    "86": "Presente"
+   },
+   "url_votacao": "https://nopapercloud.cmembu.sp.gov.br/Arquivo/Documents/SES/294/sessao_294_202504301451022379563JHLS2.pdf?identificador=30003A005300"
   },
   {
    "id": "293",
@@ -95754,17 +95786,17 @@
   }
  ],
  "catot": {
-  "b": 1541,
+  "b": 1547,
   "o": 162,
-  "h": 333,
+  "h": 334,
   "c": 37,
   "l": 274
  },
  "tipos": {
-  "Indicação": 1541,
+  "Indicação": 1547,
   "Moção": 199,
   "Requerimento": 37,
-  "Projeto de Lei": 305,
+  "Projeto de Lei": 306,
   "Projeto de Lei Complementar": 39,
   "Projeto de Decreto Legislativo": 125,
   "Projeto de Resolução": 21,
@@ -95819,15 +95851,19 @@
    21
   ],
   [
+   "Jardim Vazame",
+   21
+  ],
+  [
    "Jardim Magali",
    20
   ],
   [
-   "Jardim Vazame",
-   19
+   "Jardim Batista",
+   18
   ],
   [
-   "Jardim Batista",
+   "Chácaras Caxingui",
    18
   ],
   [
@@ -95836,10 +95872,6 @@
   ],
   [
    "Jardim Independência",
-   17
-  ],
-  [
-   "Chácaras Caxingui",
    17
   ],
   [
@@ -95871,15 +95903,15 @@
    13
   ],
   [
+   "Jardim Santa Emília",
+   13
+  ],
+  [
    "Jardim Mimás",
    13
   ],
   [
    "Vila Maria Auxiliadora",
-   12
-  ],
-  [
-   "Jardim Santa Emília",
    12
   ],
   [
@@ -95979,6 +96011,10 @@
    6
   ],
   [
+   "Jardim Novo Embu",
+   6
+  ],
+  [
    "Chácaras Ana Lúcia",
    6
   ],
@@ -96052,10 +96088,6 @@
   ],
   [
    "Jardim Flórida",
-   4
-  ],
-  [
-   "Jardim Novo Embu",
    4
   ],
   [
@@ -96577,12 +96609,12 @@
    ]
   }
  ],
- "n_votacoes": 1041,
- "unanimes": 911,
+ "n_votacoes": 1026,
+ "unanimes": 895,
  "valores_voto": {
-  "Sim": 14720,
-  "Não": 450,
-  "Absteve": 34
+  "Sim": 14507,
+  "Não": 484,
+  "Absteve": 35
  },
  "sessoes_sem_registro": [
   {
@@ -96594,12 +96626,16 @@
    "titulo": "Ordinária N° 37"
   },
   {
-   "data": "2025-06-11",
-   "titulo": "Ordinária N° 19"
+   "data": "2025-08-27",
+   "titulo": "Ordinária N° 25"
   },
   {
-   "data": "2025-04-30",
-   "titulo": "Ordinária N° 13"
+   "data": "2025-08-20",
+   "titulo": "Ordinária N° 24"
+  },
+  {
+   "data": "2025-06-11",
+   "titulo": "Ordinária N° 19"
   },
   {
    "data": "2025-04-16",
