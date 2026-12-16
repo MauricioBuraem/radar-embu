@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15T16:08-03:00",
+ "gerado_em": "2026-12-16T15:01-03:00",
  "fonte": "https://nopapercloud.cmembu.sp.gov.br/spl/",
  "posse": "2025-01-01",
  "salario": {
@@ -44,9 +44,9 @@
     "c": 19,
     "l": 35
    },
-   "P": 66,
+   "P": 65,
    "F": 7,
-   "sessoes": 73,
+   "sessoes": 72,
    "sim": 79,
    "nao": 11,
    "abst": 0,
@@ -131,12 +131,12 @@
     "l": 36,
     "o": 40
    },
-   "P": 66,
+   "P": 65,
    "F": 5,
-   "sessoes": 71,
-   "sim": 325,
-   "nao": 54,
-   "abst": 7,
+   "sessoes": 70,
+   "sim": 317,
+   "nao": 52,
+   "abst": 6,
    "outros_votos": {},
    "naos": [
     {
@@ -370,21 +370,6 @@
      "voto": "abstencao"
     },
     {
-     "data": "2025-04-30",
-     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO PROJETO DE LEI N°. 56/2025",
-     "voto": "abstencao"
-    },
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
-     "voto": "nao"
-    },
-    {
      "data": "2025-04-02",
      "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3858/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao autógrafo nº3858 referente ao Projeto de Lei 22/2025 que teria como matéria \"Autoriza a criação da escola de formação de Educadores da Rede de ensino Municipal de Embu das Artes e dá outras providências\", de autoria do eminente Vereador Abidan Henrique da Silva.",
      "voto": "nao"
@@ -496,24 +481,14 @@
     "l": 2,
     "h": 1
    },
-   "P": 12,
+   "P": 11,
    "F": 0,
-   "sessoes": 12,
-   "sim": 85,
-   "nao": 20,
+   "sessoes": 11,
+   "sim": 73,
+   "nao": 18,
    "abst": 0,
    "outros_votos": {},
    "naos": [
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
-     "voto": "nao"
-    },
     {
      "data": "2025-04-07",
      "titulo": "ATA DA 09ª SESSÃO ORDINÁRIA - 02/04/2025",
@@ -628,24 +603,14 @@
     "c": 1,
     "l": 11
    },
-   "P": 48,
+   "P": 47,
    "F": 0,
-   "sessoes": 48,
-   "sim": 528,
-   "nao": 15,
+   "sessoes": 47,
+   "sim": 518,
+   "nao": 13,
    "abst": 1,
    "outros_votos": {},
    "naos": [
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
-     "voto": "nao"
-    },
     {
      "data": "2025-04-07",
      "titulo": "ATA DA 09ª SESSÃO ORDINÁRIA - 02/04/2025",
@@ -881,27 +846,17 @@
     "l": 22,
     "o": 5
    },
-   "P": 71,
+   "P": 70,
    "F": 1,
-   "sessoes": 72,
-   "sim": 646,
-   "nao": 15,
+   "sessoes": 71,
+   "sim": 635,
+   "nao": 13,
    "abst": 0,
    "outros_votos": {},
    "naos": [
     {
      "data": "2025-06-18",
      "titulo": "INDICAÇÕES Nº. 558, 563, 569, 570 E 571/2025 DE AUTORIA DO VEREADOR LÚCIO COSTA Indicação Nº. 558/2025 de autoria do Vereador Renato Lúcio da Costa Barboza – “INDICA que seja realizado estudo para a instalação de radar eletrônico de velocidade na Rua Guaiuba altura do número 50, no Bairro Jardim Vista Alegre”; Indicação Nº. 563/2025 de autoria do Vereador Renato Lúcio da Costa Barboza – “INDICA ao",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
      "voto": "nao"
     },
     {
@@ -988,24 +943,14 @@
     "l": 30,
     "o": 24
    },
-   "P": 71,
+   "P": 70,
    "F": 0,
-   "sessoes": 71,
-   "sim": 799,
-   "nao": 14,
+   "sessoes": 70,
+   "sim": 789,
+   "nao": 12,
    "abst": 0,
    "outros_votos": {},
    "naos": [
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
-     "voto": "nao"
-    },
     {
      "data": "2025-04-02",
      "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3858/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao autógrafo nº3858 referente ao Projeto de Lei 22/2025 que teria como matéria \"Autoriza a criação da escola de formação de Educadores da Rede de ensino Municipal de Embu das Artes e dá outras providências\", de autoria do eminente Vereador Abidan Henrique da Silva.",
@@ -1090,27 +1035,17 @@
     "l": 32,
     "o": 23
    },
-   "P": 60,
+   "P": 59,
    "F": 1,
-   "sessoes": 61,
-   "sim": 665,
-   "nao": 15,
+   "sessoes": 60,
+   "sim": 657,
+   "nao": 13,
    "abst": 0,
    "outros_votos": {},
    "naos": [
     {
      "data": "2026-09-23",
      "titulo": "INDICAÇÃO Nº. 518/2026 DE AUTORIA DO VEREADOR ÍNDIO SILVA Indicação Nº. 518/2026 de autoria do Senhor Vereador Gilberto Oliveira da Silva: “Indica ao Chefe do Poder Executivo Municipal, estudos para a implementação de um campo de futebol denominado “Arena Guerra”, na Praça Maria Luiza, conhecida como Bosque do Batista”;",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
      "voto": "nao"
     },
     {
@@ -1196,19 +1131,14 @@
     "l": 3,
     "o": 2
    },
-   "P": 65,
+   "P": 64,
    "F": 0,
-   "sessoes": 65,
-   "sim": 783,
-   "nao": 19,
+   "sessoes": 64,
+   "sim": 772,
+   "nao": 18,
    "abst": 0,
    "outros_votos": {},
    "naos": [
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
-     "voto": "nao"
-    },
     {
      "data": "2025-04-07",
      "titulo": "ATA DA 09ª SESSÃO ORDINÁRIA - 02/04/2025",
@@ -1322,24 +1252,14 @@
     "o": 3,
     "l": 3
    },
-   "P": 49,
+   "P": 48,
    "F": 0,
-   "sessoes": 49,
-   "sim": 531,
-   "nao": 35,
+   "sessoes": 48,
+   "sim": 519,
+   "nao": 33,
    "abst": 0,
    "outros_votos": {},
    "naos": [
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
-     "voto": "nao"
-    },
     {
      "data": "2025-04-07",
      "titulo": "ATA DA 09ª SESSÃO ORDINÁRIA - 02/04/2025",
@@ -1529,24 +1449,14 @@
     "c": 20,
     "l": 32
    },
-   "P": 73,
+   "P": 72,
    "F": 0,
-   "sessoes": 73,
-   "sim": 815,
-   "nao": 13,
+   "sessoes": 72,
+   "sim": 804,
+   "nao": 11,
    "abst": 0,
    "outros_votos": {},
    "naos": [
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
-     "voto": "nao"
-    },
     {
      "data": "2025-04-02",
      "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3860/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo nº 3860 referente ao Projeto de Lei 28/2025 que teria como matéria \"Autoriza o Poder Executivo Municipal a celebrar convênios com Empresas e Organizações da Sociedade Civil para viabilizar a instalação de pontos de apoio para motoboys\"",
@@ -1625,24 +1535,14 @@
     "l": 13,
     "o": 2
    },
-   "P": 57,
+   "P": 56,
    "F": 2,
-   "sessoes": 59,
-   "sim": 609,
-   "nao": 22,
+   "sessoes": 58,
+   "sim": 599,
+   "nao": 20,
    "abst": 0,
    "outros_votos": {},
    "naos": [
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
-     "voto": "nao"
-    },
     {
      "data": "2025-04-07",
      "titulo": "ATA DA 09ª SESSÃO ORDINÁRIA - 02/04/2025",
@@ -1767,27 +1667,17 @@
     "l": 25,
     "o": 3
    },
-   "P": 67,
+   "P": 66,
    "F": 0,
-   "sessoes": 67,
-   "sim": 706,
-   "nao": 14,
+   "sessoes": 66,
+   "sim": 695,
+   "nao": 12,
    "abst": 0,
    "outros_votos": {},
    "naos": [
     {
      "data": "2026-09-23",
      "titulo": "INDICAÇÃO Nº. 521/2026 DE AUTORIA DO VEREADOR LEO NOVAIS Indicação Nº. 521/2026 de autoria do Senhor Vereador Leo Novais: “Indica ao Chefe do Poder Executivo Municipal a realização de estudos e ampliação do horário de atendimento em período integral da Escola Municipal Jeanete Beauchamp, localizada na Rua Oliveira, nº 371, bairro Santo Eduardo, estendendo o horário de encerramento do expediente da",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
      "voto": "nao"
     },
     {
@@ -1869,24 +1759,14 @@
     "c": 19,
     "l": 47
    },
-   "P": 68,
+   "P": 67,
    "F": 0,
-   "sessoes": 68,
-   "sim": 762,
-   "nao": 14,
+   "sessoes": 67,
+   "sim": 752,
+   "nao": 12,
    "abst": 0,
    "outros_votos": {},
    "naos": [
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
-     "voto": "nao"
-    },
     {
      "data": "2025-04-02",
      "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3858/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao autógrafo nº3858 referente ao Projeto de Lei 22/2025 que teria como matéria \"Autoriza a criação da escola de formação de Educadores da Rede de ensino Municipal de Embu das Artes e dá outras providências\", de autoria do eminente Vereador Abidan Henrique da Silva.",
@@ -2001,27 +1881,17 @@
     "l": 27,
     "o": 1
    },
-   "P": 39,
+   "P": 38,
    "F": 0,
-   "sessoes": 39,
-   "sim": 325,
-   "nao": 14,
+   "sessoes": 38,
+   "sim": 315,
+   "nao": 12,
    "abst": 0,
    "outros_votos": {},
    "naos": [
     {
      "data": "2026-09-02",
      "titulo": "INDICAÇÕES Nº. 415, 416, 420 E 462/2026 DE AUTORIA DO VEREADOR JUNECA Indicação Nº. 415/2026 de autoria do Senhor Vereador Edivaldo Floriano dos Santos Filho: “Indica ao Chefe do Poder Executivo Municipal o recapeamento de toda a extensão da Estrada Jerusalém, no bairro Chácaras Caxingui, em Embu das Artes, estado de São Paulo”; Indicação Nº. 416/2026 de autoria do Senhor Vereador Edivaldo Florian",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
      "voto": "nao"
     },
     {
@@ -2103,19 +1973,14 @@
     "c": 2,
     "l": 21
    },
-   "P": 66,
+   "P": 65,
    "F": 2,
-   "sessoes": 68,
-   "sim": 752,
-   "nao": 24,
+   "sessoes": 67,
+   "sim": 739,
+   "nao": 23,
    "abst": 3,
    "outros_votos": {},
    "naos": [
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
-     "voto": "nao"
-    },
     {
      "data": "2025-04-07",
      "titulo": "ATA DA 09ª SESSÃO ORDINÁRIA - 02/04/2025",
@@ -2270,24 +2135,14 @@
     "c": 1,
     "l": 32
    },
-   "P": 68,
+   "P": 67,
    "F": 0,
-   "sessoes": 68,
-   "sim": 793,
-   "nao": 31,
+   "sessoes": 67,
+   "sim": 782,
+   "nao": 29,
    "abst": 2,
    "outros_votos": {},
    "naos": [
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
-     "voto": "nao"
-    },
     {
      "data": "2025-04-07",
      "titulo": "ATA DA 09ª SESSÃO ORDINÁRIA - 02/04/2025",
@@ -2467,24 +2322,14 @@
     "c": 2,
     "l": 40
    },
-   "P": 63,
+   "P": 62,
    "F": 0,
-   "sessoes": 63,
-   "sim": 755,
-   "nao": 32,
+   "sessoes": 62,
+   "sim": 745,
+   "nao": 30,
    "abst": 4,
    "outros_votos": {},
    "naos": [
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
-     "voto": "nao"
-    },
     {
      "data": "2025-04-07",
      "titulo": "ATA DA 09ª SESSÃO ORDINÁRIA - 02/04/2025",
@@ -2679,24 +2524,14 @@
     "c": 19,
     "l": 23
    },
-   "P": 70,
+   "P": 69,
    "F": 1,
-   "sessoes": 71,
-   "sim": 846,
-   "nao": 14,
+   "sessoes": 70,
+   "sim": 836,
+   "nao": 12,
    "abst": 0,
    "outros_votos": {},
    "naos": [
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
-     "voto": "nao"
-    },
     {
      "data": "2025-04-02",
      "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3858/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao autógrafo nº3858 referente ao Projeto de Lei 22/2025 que teria como matéria \"Autoriza a criação da escola de formação de Educadores da Rede de ensino Municipal de Embu das Artes e dá outras providências\", de autoria do eminente Vereador Abidan Henrique da Silva.",
@@ -2808,24 +2643,14 @@
     "h": 2,
     "l": 2
    },
-   "P": 10,
+   "P": 9,
    "F": 0,
-   "sessoes": 10,
-   "sim": 87,
-   "nao": 27,
+   "sessoes": 9,
+   "sim": 76,
+   "nao": 25,
    "abst": 1,
    "outros_votos": {},
    "naos": [
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
-     "voto": "nao"
-    },
     {
      "data": "2025-04-07",
      "titulo": "ATA DA 09ª SESSÃO ORDINÁRIA - 02/04/2025",
@@ -3104,11 +2929,11 @@
     "c": 22,
     "l": 30
    },
-   "P": 67,
+   "P": 66,
    "F": 0,
-   "sessoes": 67,
-   "sim": 706,
-   "nao": 59,
+   "sessoes": 66,
+   "sim": 695,
+   "nao": 57,
    "abst": 16,
    "outros_votos": {},
    "naos": [
@@ -3416,16 +3241,6 @@
      "data": "2025-05-07",
      "titulo": "INDICAÇÕES Nº. 426 A 429/2025 E 431, 434, 436, 437 E 438/2025 DE AUTORIA DO VEREADOR DEDÉ Indicação Nº. 426/2025 de autoria dos Vereadores José de Sousa Santos e Ricardo Almeida dos Santos – “Indicam ao Chefe do Poder Executivo Municipal que seja realizado estudos para a implantação de ponto de ônibus (ponto de ônibus com cobertura) no conjunto habitacional FAMA, R. José Salgueiro - Jardim São Lui",
      "voto": "abstencao"
-    },
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
-     "voto": "nao"
-    },
-    {
-     "data": "2025-04-30",
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
-     "voto": "nao"
     },
     {
      "data": "2025-04-02",
@@ -39581,7 +39396,7 @@
     "Betinho Souza"
    ],
    "data": "2026-12-11",
-   "fase": "Verificação da Propositura",
+   "fase": "Reunião da Comissão",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 734/2026",
@@ -39610,7 +39425,7 @@
     "Betinho Souza"
    ],
    "data": "2026-12-11",
-   "fase": "Verificação da Propositura",
+   "fase": "Reunião da Comissão",
    "setor": "Diretoria de Serviços Legislativos",
    "situacao": "Tramitando",
    "codigo": "Indicação 733/2026",
@@ -64334,8 +64149,8 @@
     "Vanessa Silva"
    ],
    "data": "2026-12-15",
-   "fase": "Verificação da Propositura",
-   "setor": "Diretoria de Serviços Legislativos",
+   "fase": "Emissão de Manifestação",
+   "setor": "Procuradoria Legislativa",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei 166/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34735",
@@ -64359,8 +64174,8 @@
     "Hugo Prado"
    ],
    "data": "2026-12-02",
-   "fase": "Reunião da Comissão",
-   "setor": "Diretoria de Serviços Legislativos",
+   "fase": "Sanção ou Veto",
+   "setor": "Diretoria Geral",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei 165/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34582",
@@ -64382,8 +64197,8 @@
     "Sandra Manente"
    ],
    "data": "2026-12-01",
-   "fase": "Reunião da Comissão",
-   "setor": "Diretoria de Serviços Legislativos",
+   "fase": "Sanção ou Veto",
+   "setor": "Diretoria Geral",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei 164/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34554",
@@ -68508,8 +68323,8 @@
     "Hugo Prado"
    ],
    "data": "2026-12-02",
-   "fase": "Reunião da Comissão",
-   "setor": "Diretoria de Serviços Legislativos",
+   "fase": "Sanção ou Veto",
+   "setor": "Diretoria Geral",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei Complementar 12/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34581",
@@ -68531,8 +68346,8 @@
     "Hugo Prado"
    ],
    "data": "2026-12-02",
-   "fase": "Reunião da Comissão",
-   "setor": "Diretoria de Serviços Legislativos",
+   "fase": "Sanção ou Veto",
+   "setor": "Diretoria Geral",
    "situacao": "Tramitando",
    "codigo": "Projeto de Lei Complementar 11/2026",
    "url": "https://nopapercloud.cmembu.sp.gov.br/spl/processo.aspx?id=34580",
@@ -91258,412 +91073,9 @@
    "titulo": "Ordinária N° 13",
    "data": "2025-04-30",
    "tem_votacao": true,
-   "votacoes": [
-    {
-     "titulo": "ATA DA 12ª (DÉCIMA SEGUNDA) SESSÃO ORDINÁRIA - 23/04/2025",
-     "materia": "",
-     "quorum": "Maioria Simples",
-     "placar": "S:16 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "93": "Sim",
-      "91": "Sim",
-      "88": "Sim",
-      "71": "Sim",
-      "89": "Sim",
-      "67": "Sim",
-      "72": "Sim",
-      "63": "Sim",
-      "66": "Sim",
-      "87": "Sim",
-      "90": "Sim",
-      "84": "Sim",
-      "92": "Sim",
-      "85": "Sim",
-      "83": "Sim",
-      "74": "Sim"
-     }
-    },
-    {
-     "titulo": "REQUERIMENTO DE TRAMITAÇÃO EM REGIME DE URGÊNCIA ESPECIAL PROJETO DE LEI COMPLEMENTAR Nº. 07/2025",
-     "materia": "PROJETO DE LEI COMPLEMENTAR 07/2025",
-     "quorum": "Maioria Absoluta",
-     "placar": "S:19 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "91": "Sim",
-      "67": "Sim",
-      "77": "Sim",
-      "65": "Sim",
-      "86": "Sim",
-      "71": "Sim",
-      "89": "Sim",
-      "84": "Sim",
-      "66": "Sim",
-      "74": "Sim",
-      "87": "Sim",
-      "92": "Sim",
-      "90": "Sim",
-      "83": "Sim",
-      "72": "Sim",
-      "85": "Sim",
-      "63": "Sim",
-      "93": "Sim",
-      "88": "Sim"
-     }
-    },
-    {
-     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO PROJETO DE LEI N°. 56/2025",
-     "materia": "REQUERIMENTO 56/2025",
-     "quorum": "Maioria Absoluta",
-     "placar": "S:18 | N:0 | A:1",
-     "resultado": "APROVADO",
-     "votos": {
-      "91": "Sim",
-      "66": "Sim",
-      "72": "Sim",
-      "93": "Sim",
-      "74": "Sim",
-      "71": "Sim",
-      "92": "Sim",
-      "77": "Sim",
-      "83": "Sim",
-      "89": "Sim",
-      "90": "Sim",
-      "63": "Absteve",
-      "85": "Sim",
-      "65": "Sim",
-      "88": "Sim",
-      "86": "Sim",
-      "84": "Sim",
-      "67": "Sim",
-      "87": "Sim"
-     }
-    },
-    {
-     "titulo": "REQUERIMENTO DE URGÊNCIA ESPECIAL AO PROJETO DE DECRETO LEGISLATIVO Nº. 09/2025",
-     "materia": "PROJETO DE DECRETO LEGISLATIVO 09/2025",
-     "quorum": "Maioria Absoluta",
-     "placar": "S:18 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "63": "Sim",
-      "67": "Sim",
-      "88": "Sim",
-      "89": "Sim",
-      "72": "Sim",
-      "93": "Sim",
-      "91": "Sim",
-      "83": "Sim",
-      "77": "Sim",
-      "71": "Sim",
-      "85": "Sim",
-      "87": "Sim",
-      "86": "Sim",
-      "84": "Sim",
-      "90": "Sim",
-      "74": "Sim",
-      "92": "Sim",
-      "65": "Sim"
-     }
-    },
-    {
-     "titulo": "PROJETO DE EMENDA À LEI ORGÂNICA Nº. 01/2025 DE AUTORIA DA MESA DA CÂMARA – 2ª DISCUSSÃO E VOTAÇÃO Acrescenta o Art. 142-A a Lei Orgânica, que disciplina as emendas parlamentares individuais impositivas ao Projeto de Lei Orçamentária Anual – LOA.",
-     "materia": "EMENDA 01/2025",
-     "quorum": "Maioria Absoluta",
-     "placar": "S:19 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "91": "Sim",
-      "74": "Sim",
-      "65": "Sim",
-      "77": "Sim",
-      "63": "Sim",
-      "67": "Sim",
-      "89": "Sim",
-      "84": "Sim",
-      "90": "Sim",
-      "93": "Sim",
-      "86": "Sim",
-      "85": "Sim",
-      "88": "Sim",
-      "87": "Sim",
-      "92": "Sim",
-      "71": "Sim",
-      "83": "Sim",
-      "72": "Sim",
-      "66": "Sim"
-     }
-    },
-    {
-     "titulo": "PROCESSO TC 007295.989.20-6 - PARECER DO TRIBUNAL DE CONTAS DO ESTADO DE SÃO PAULO REFERENTE ÀS CONTAS DO PODER EXECUTIVO DA ESTÂNCIA TURÍSTICA DE EMBU DAS ARTES NO EXERCÍCIO DE 2021 Processo TC 007295.989.20-6 – Parecer do Tribunal de Contas do Estado de São Paulo referente às Contas do Poder Executivo da Estância Turística de Embu das Artes no exercício de 2021 de autoria do Tribunal de Contas d",
-     "materia": "",
-     "quorum": "Maioria Qualiﬁcada 2/3",
-     "placar": "S:1 | N:0 | A:0",
-     "resultado": "",
-     "votos": {
-      "89": "Sim"
-     }
-    },
-    {
-     "titulo": "PROJETO DE LEI COMPLEMENTAR Nº. 07/2025 “Altera o anexo III da Lei Complementar 356 de 9 de fevereiro de 2018”.",
-     "materia": "PROJETO DE LEI COMPLEMENTAR 07/2025",
-     "quorum": "Maioria Absoluta",
-     "placar": "S:18 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "71": "Sim",
-      "65": "Sim",
-      "88": "Sim",
-      "67": "Sim",
-      "86": "Sim",
-      "83": "Sim",
-      "90": "Sim",
-      "77": "Sim",
-      "72": "Sim",
-      "66": "Sim",
-      "93": "Sim",
-      "89": "Sim",
-      "92": "Sim",
-      "74": "Sim",
-      "84": "Sim",
-      "63": "Sim",
-      "87": "Sim",
-      "85": "Sim"
-     }
-    },
-    {
-     "titulo": "PROJETO DE LEI N°. 56/2025 DE AUTORIA DO VEREADOR JOSÉ DE SOUZA SANTOS “ALTERA O ART. 1º, §§ 1º E 2º, ADICIONA O ART 1º - A §§ 1º E 2º, E ALTERA OS ANEXOS DA LEI 3378 DE 02 DE MARÇO DE 2023 E DÁ OUTRAS PROVIDÊNCIAS”.",
-     "materia": "PROJETO DE LEI 56/2025",
-     "quorum": "Maioria Qualiﬁcada 2/3",
-     "placar": "S:16 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "74": "Sim",
-      "93": "Sim",
-      "63": "Sim",
-      "77": "Sim",
-      "86": "Sim",
-      "66": "Sim",
-      "85": "Sim",
-      "83": "Sim",
-      "67": "Sim",
-      "88": "Sim",
-      "65": "Sim",
-      "71": "Sim",
-      "87": "Sim",
-      "92": "Sim",
-      "89": "Sim",
-      "84": "Sim"
-     }
-    },
-    {
-     "titulo": "PROJETO DE DECRETO LEGISLATIVO N°. 09/2025 DE AUTORIA DO VEREADOR JOSÉ DE SOUZA SANTOS “Dispõe sobre a concessão de Título de Cidadão Embuense das Artes ao Senhor Rosalvo Salgueiro Silva.”.",
-     "materia": "PROJETO DE DECRETO LEGISLATIVO 09/2025",
-     "quorum": "Maioria Qualiﬁcada 2/3",
-     "placar": "S:18 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "74": "Sim",
-      "63": "Sim",
-      "84": "Sim",
-      "93": "Sim",
-      "65": "Sim",
-      "72": "Sim",
-      "71": "Sim",
-      "86": "Sim",
-      "77": "Sim",
-      "85": "Sim",
-      "67": "Sim",
-      "83": "Sim",
-      "89": "Sim",
-      "66": "Sim",
-      "88": "Sim",
-      "92": "Sim",
-      "90": "Sim",
-      "87": "Sim"
-     }
-    },
-    {
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3864/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3864, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 25/2025 que: “Dispõe sobre a proteção e bem-estar animal no Município de Embu das Artes e dá outras providências”",
-     "materia": "VETO 3864/2025",
-     "quorum": "Maioria Absoluta",
-     "placar": "S:2 | N:17 | A:0",
-     "resultado": "REPROVADO",
-     "votos": {
-      "89": "Não",
-      "83": "Sim",
-      "63": "Não",
-      "67": "Não",
-      "92": "Não",
-      "86": "Não",
-      "87": "Não",
-      "93": "Não",
-      "65": "Não",
-      "74": "Não",
-      "66": "Não",
-      "71": "Não",
-      "85": "Não",
-      "77": "Não",
-      "88": "Não",
-      "91": "Não",
-      "72": "Sim",
-      "84": "Não",
-      "90": "Não"
-     }
-    },
-    {
-     "titulo": "VETO TOTAL AO AUTÓGRAFO Nº. 3865/2025 DE AUTORIA DO PREFEITO HUGO PRADO Veto Total ao Autógrafo Nº. 3865, de 19 de março de 2025 de autoria do Prefeito Municipal Hugo do Prado Santos – Referente ao Projeto de Lei nº 36/2025, que: “Dispõe sobre a denominação da Escola Municipal Professora Cleusa Oliveira Costa”",
-     "materia": "VETO 3865/2025",
-     "quorum": "Maioria Absoluta",
-     "placar": "S:0 | N:19 | A:0",
-     "resultado": "REPROVADO",
-     "votos": {
-      "63": "Não",
-      "88": "Não",
-      "65": "Não",
-      "91": "Não",
-      "71": "Não",
-      "67": "Não",
-      "92": "Não",
-      "83": "Não",
-      "77": "Não",
-      "86": "Não",
-      "90": "Não",
-      "89": "Não",
-      "93": "Não",
-      "87": "Não",
-      "72": "Não",
-      "66": "Não",
-      "85": "Não",
-      "84": "Não",
-      "74": "Não"
-     }
-    },
-    {
-     "titulo": "MOÇÃO DE APLAUSOS Nº. 27/2025 DE AUTORIA DO VEREADOR JOÃO PAULO Moção de Aplausos ao Servidor Sr. Gabriel Fidelis, que tem prestado serviços relevantes à cidade de Embu das Artes.",
-     "materia": "MOÇÃO 27/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:17 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "89": "Sim",
-      "65": "Sim",
-      "86": "Sim",
-      "77": "Sim",
-      "67": "Sim",
-      "92": "Sim",
-      "74": "Sim",
-      "93": "Sim",
-      "66": "Sim",
-      "90": "Sim",
-      "83": "Sim",
-      "84": "Sim",
-      "91": "Sim",
-      "85": "Sim",
-      "88": "Sim",
-      "72": "Sim",
-      "71": "Sim"
-     }
-    },
-    {
-     "titulo": "MOÇÃO DE APOIO Nº. 28/2025 DE AUTORIA DO VEREADOR LEO NOVAIS MOÇÃO DE APOIO ao Projeto de Decreto Legislativo 3/2025, que susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024, do Conselho Nacional dos Direitos da Criança e do Adolescente, e ao Projeto de Lei 1904/2024 que tramita no Congresso Nacional, que visa impedir que o aborto seja reconhecido como direito, sem previsão de limite d",
-     "materia": "MOÇÃO 28/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:3 | N:0 | A:0",
-     "resultado": "",
-     "votos": {
-      "65": "Sim",
-      "83": "Sim",
-      "85": "Sim"
-     }
-    },
-    {
-     "titulo": "MOÇÃO DE APLAUSOS Nº. 29/2025 DE AUTORIA DO VEREADOR GILSON OLIVEIRA Moção de Aplausos para Adilson Vitor de Jesus, pastor da congregação de Jardim da Luz, pela sua trajetória marcada pelo serviço à comunidade e pela liderança espiritual.",
-     "materia": "MOÇÃO 29/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:16 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "67": "Sim",
-      "65": "Sim",
-      "86": "Sim",
-      "72": "Sim",
-      "77": "Sim",
-      "85": "Sim",
-      "89": "Sim",
-      "93": "Sim",
-      "84": "Sim",
-      "66": "Sim",
-      "74": "Sim",
-      "91": "Sim",
-      "87": "Sim",
-      "71": "Sim",
-      "90": "Sim",
-      "83": "Sim"
-     }
-    },
-    {
-     "titulo": "INDICAÇÃO DE AUTORIA DO VEREADOR BOBILEL CASTILHO E DEMAIS VEREADORES Indicação nº. 402/2025 de autoria dos Vereadores Flávio Pereira Lima, Edivaldo Floriano dos Santos Filho, Gilberto Oliveira da Silva, Leonel Augusto de Novais Filho e Reginaldo Rocha Santana – “INDICA ao Chefe do poder executivo municipal que seja realizado um estudo técnico e administrativo para a criação do \"Poupatempo do Empr",
-     "materia": "INDICAÇÃO 402/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:1 | N:0 | A:0",
-     "resultado": "",
-     "votos": {
-      "65": "Sim"
-     }
-    },
-    {
-     "titulo": "INDICAÇÃO DE AUTORIA DO VEREADOR BOBILEL CASTILHO E DEMAIS VEREADORES Indicação nº. 402/2025 de autoria dos Vereadores Flávio Pereira Lima, Edivaldo Floriano dos Santos Filho, Gilberto Oliveira da Silva, Leonel Augusto de Novais Filho e Reginaldo Rocha Santana – “INDICA ao Chefe do poder executivo municipal que seja realizado um estudo técnico e administrativo para a criação do \"Poupatempo do Empr",
-     "materia": "INDICAÇÃO 402/2025",
-     "quorum": "Maioria Simples",
-     "placar": "S:18 | N:0 | A:0",
-     "resultado": "APROVADO",
-     "votos": {
-      "77": "Sim",
-      "93": "Sim",
-      "83": "Sim",
-      "65": "Sim",
-      "74": "Sim",
-      "88": "Sim",
-      "67": "Sim",
-      "92": "Sim",
-      "63": "Sim",
-      "71": "Sim",
-      "87": "Sim",
-      "72": "Sim",
-      "91": "Sim",
-      "86": "Sim",
-      "66": "Sim",
-      "89": "Sim",
-      "84": "Sim",
-      "90": "Sim"
-     }
-    }
-   ],
-   "presenca": {
-    "62": "Presente",
-    "63": "---",
-    "65": "---",
-    "66": "Presente",
-    "67": "Presente",
-    "74": "---",
-    "88": "Presente",
-    "91": "Presente",
-    "72": "Presente",
-    "89": "---",
-    "71": "Presente",
-    "92": "Presente",
-    "84": "Presente",
-    "90": "Presente",
-    "85": "Presente",
-    "77": "Presente",
-    "83": "---",
-    "93": "Presente",
-    "87": "Presente",
-    "86": "Presente"
-   },
-   "url_votacao": "https://nopapercloud.cmembu.sp.gov.br/Arquivo/Documents/SES/294/sessao_294_202504301451022379563JHLS2.pdf?identificador=30003A005300"
+   "votacoes": [],
+   "presenca": {},
+   "url_votacao": "https://nopapercloud.cmembu.sp.gov.br/Arquivo/Documents/SES/294/sessao_294_202504301453337401804ZE9D5.pdf?identificador=30003A005300"
   },
   {
    "id": "293",
@@ -96609,12 +96021,12 @@
    ]
   }
  ],
- "n_votacoes": 1026,
- "unanimes": 895,
+ "n_votacoes": 1010,
+ "unanimes": 881,
  "valores_voto": {
-  "Sim": 14507,
-  "Não": 484,
-  "Absteve": 35
+  "Sim": 14307,
+  "Não": 448,
+  "Absteve": 34
  },
  "sessoes_sem_registro": [
   {
@@ -96636,6 +96048,10 @@
   {
    "data": "2025-06-11",
    "titulo": "Ordinária N° 19"
+  },
+  {
+   "data": "2025-04-30",
+   "titulo": "Ordinária N° 13"
   },
   {
    "data": "2025-04-16",
